@@ -1,0 +1,235 @@
+{
+  "video_id": "kids_004_little_dragon_no_fire",
+  "title": "The Little Dragon Who Couldn't Breathe Fire | A Story About Being Yourself",
+  "description": "Doodle is a little dragon who cannot breathe fire like the others. With help from a new friend, he discovers his own special talent and learns that being different is wonderful.",
+  "category": "kids_story",
+  "language": "en-US",
+  "aspect_ratio": "16:9",
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "captions_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "visual_style": "Colorful cinematic 3D children's storybook animation",
+  "voice_profiles": {
+    "narrator_female": {
+      "provider": "edge_tts",
+      "voice": "en-US-EmmaNeural",
+      "rate": "-8%",
+      "pitch": "+2Hz",
+      "direction": "Warm, expressive, friendly female storyteller. Natural conversational delivery with gentle emotional variation, wonder and excitement."
+    },
+    "twinkle_bright": {
+      "provider": "edge_tts",
+      "voice": "en-US-BrianNeural",
+      "rate": "-8%",
+      "pitch": "-3Hz",
+      "direction": "Warm, friendly, expressive character voice with natural conversational delivery, clear emotion and gentle playful energy."
+    }
+  },
+  "characters": [
+    {
+      "id": "doodle",
+      "name": "Doodle",
+      "visual_profile": "Doodle is a small friendly mint-green dragon with a rounded body, soft teal belly, tiny curved golden horns, two little wings with coral-pink membranes, large violet eyes, rounded snout and a short tail with a heart-shaped tip. He has no sharp or frightening features.",
+      "consistency_rules": "Always depict Doodle with exactly the same defining appearance, colors, proportions, clothing and facial features described in the visual_profile. Do not redesign, humanize or substitute the character. Maintain the same premium cinematic 3D children's storybook style in every scene.",
+      "personality": "Sensitive, imaginative, gentle and determined.",
+      "voice_profile_id": "narrator_female",
+      "reference_generation_prompt": "Create a full-body character reference of Doodle, a cute small mint-green dragon with a soft teal belly, tiny curved golden horns, little wings with coral-pink membranes, large violet eyes, rounded friendly snout and short heart-tipped tail. No frightening spikes or sharp teeth. Show the entire dragon standing in a three-quarter pose, clean softly lit background, premium 3D children's storybook animation."
+    },
+    {
+      "id": "luma",
+      "name": "Luma",
+      "visual_profile": "Luma is a small lavender-blue bird with a pale yellow chest, round dark eyes, a tiny orange beak and soft feather crest. She has short wings and delicate feet.",
+      "consistency_rules": "Always depict Luma with exactly the same defining appearance, colors, proportions, clothing and facial features described in the visual_profile. Do not redesign, humanize or substitute the character. Maintain the same premium cinematic 3D children's storybook style in every scene.",
+      "personality": "Patient, cheerful and supportive.",
+      "voice_profile_id": "twinkle_bright",
+      "reference_generation_prompt": "Create a full-body reference of Luma, a small lavender-blue bird with pale yellow chest, round dark eyes, tiny orange beak, soft feather crest, short wings and delicate feet. Show complete bird in a friendly perched pose, clean softly lit background, premium 3D children's storybook animation."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "image_generated": false,
+      "image_prompt": "A bright dragon village nestled among rounded green hills and colorful flowers, young dragons practice tiny harmless puffs of flame in a safe open meadow, Doodle watches from a grassy hill. Character identity must match the supplied reference images exactly: Doodle is a small friendly mint-green dragon with a rounded body, soft teal belly, tiny curved golden horns, two little wings with coral-pink membranes, large violet eyes, rounded snout and a short tail with a heart-shaped tip. He has no sharp or frightening features.. Compose as a polished, colorful cinematic 3D children's storybook animation frame, expressive readable faces, appealing soft rounded shapes, rich environmental detail, beautiful natural cinematic lighting, layered foreground and background, clear focal subject, balanced wide 16:9 landscape composition. No text, no letters, no captions, no logo, no watermark.",
+      "characters": [
+        "doodle"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "In a sunny valley lived a little dragon named Doodle. Every young dragon in the village could breathe a little puff of fire.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 2,
+      "image_generated": false,
+      "image_prompt": "Doodle stands on a smooth practice rock, cheeks puffed and eyes squeezed shut, but only a few harmless bubbles float from his mouth, other dragons remain distant and friendly. Character identity must match the supplied reference images exactly: Doodle is a small friendly mint-green dragon with a rounded body, soft teal belly, tiny curved golden horns, two little wings with coral-pink membranes, large violet eyes, rounded snout and a short tail with a heart-shaped tip. He has no sharp or frightening features.. Compose as a polished, colorful cinematic 3D children's storybook animation frame, expressive readable faces, appealing soft rounded shapes, rich environmental detail, beautiful natural cinematic lighting, layered foreground and background, clear focal subject, balanced wide 16:9 landscape composition. No text, no letters, no captions, no logo, no watermark.",
+      "characters": [
+        "doodle"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Doodle tried and tried. But whenever he puffed his cheeks, out came bubbles instead of fire.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 3,
+      "image_generated": false,
+      "image_prompt": "Doodle sits beside a clear pond looking down sadly at his reflection, tiny bubbles drift across the water, soft flowers and reeds frame the quiet moment. Character identity must match the supplied reference images exactly: Doodle is a small friendly mint-green dragon with a rounded body, soft teal belly, tiny curved golden horns, two little wings with coral-pink membranes, large violet eyes, rounded snout and a short tail with a heart-shaped tip. He has no sharp or frightening features.. Compose as a polished, colorful cinematic 3D children's storybook animation frame, expressive readable faces, appealing soft rounded shapes, rich environmental detail, beautiful natural cinematic lighting, layered foreground and background, clear focal subject, balanced wide 16:9 landscape composition. No text, no letters, no captions, no logo, no watermark.",
+      "characters": [
+        "doodle"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "He began to wonder if something was wrong with him.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 4,
+      "image_generated": false,
+      "image_prompt": "Luma the lavender-blue bird lands on a branch near Doodle and tilts her head kindly, Doodle looks up with a surprised expression, warm afternoon light. Character identity must match the supplied reference images exactly: Doodle is a small friendly mint-green dragon with a rounded body, soft teal belly, tiny curved golden horns, two little wings with coral-pink membranes, large violet eyes, rounded snout and a short tail with a heart-shaped tip. He has no sharp or frightening features.; Luma is a small lavender-blue bird with a pale yellow chest, round dark eyes, a tiny orange beak and soft feather crest. She has short wings and delicate feet.. Compose as a polished, colorful cinematic 3D children's storybook animation frame, expressive readable faces, appealing soft rounded shapes, rich environmental detail, beautiful natural cinematic lighting, layered foreground and background, clear focal subject, balanced wide 16:9 landscape composition. No text, no letters, no captions, no logo, no watermark.",
+      "characters": [
+        "doodle",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "A little bird named Luma noticed Doodle sitting alone and came to say hello.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 5,
+      "image_generated": false,
+      "image_prompt": "Doodle shows Luma the bubbles floating from his mouth, Luma playfully taps one with her beak as it shimmers in the sunlight, both characters smile. Character identity must match the supplied reference images exactly: Doodle is a small friendly mint-green dragon with a rounded body, soft teal belly, tiny curved golden horns, two little wings with coral-pink membranes, large violet eyes, rounded snout and a short tail with a heart-shaped tip. He has no sharp or frightening features.; Luma is a small lavender-blue bird with a pale yellow chest, round dark eyes, a tiny orange beak and soft feather crest. She has short wings and delicate feet.. Compose as a polished, colorful cinematic 3D children's storybook animation frame, expressive readable faces, appealing soft rounded shapes, rich environmental detail, beautiful natural cinematic lighting, layered foreground and background, clear focal subject, balanced wide 16:9 landscape composition. No text, no letters, no captions, no logo, no watermark.",
+      "characters": [
+        "doodle",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "luma",
+          "text": "Those bubbles are beautiful, Doodle. Have you ever thought about what they could do?",
+          "voice_profile_id": "twinkle_bright"
+        }
+      ]
+    },
+    {
+      "scene_id": 6,
+      "image_generated": false,
+      "image_prompt": "Doodle and Luma watch bubbles float through the meadow, each bubble catches tiny rainbow reflections, a gentle breeze carries them between flowers. Character identity must match the supplied reference images exactly: Doodle is a small friendly mint-green dragon with a rounded body, soft teal belly, tiny curved golden horns, two little wings with coral-pink membranes, large violet eyes, rounded snout and a short tail with a heart-shaped tip. He has no sharp or frightening features.; Luma is a small lavender-blue bird with a pale yellow chest, round dark eyes, a tiny orange beak and soft feather crest. She has short wings and delicate feet.. Compose as a polished, colorful cinematic 3D children's storybook animation frame, expressive readable faces, appealing soft rounded shapes, rich environmental detail, beautiful natural cinematic lighting, layered foreground and background, clear focal subject, balanced wide 16:9 landscape composition. No text, no letters, no captions, no logo, no watermark.",
+      "characters": [
+        "doodle",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Together, they watched the bubbles drift. They were not fire, but they were full of color and wonder.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 7,
+      "image_generated": false,
+      "image_prompt": "A gentle shower begins over the meadow, Doodle blows a stream of bubbles that float above the flowers like tiny shining umbrellas, Luma watches with delight. Character identity must match the supplied reference images exactly: Doodle is a small friendly mint-green dragon with a rounded body, soft teal belly, tiny curved golden horns, two little wings with coral-pink membranes, large violet eyes, rounded snout and a short tail with a heart-shaped tip. He has no sharp or frightening features.; Luma is a small lavender-blue bird with a pale yellow chest, round dark eyes, a tiny orange beak and soft feather crest. She has short wings and delicate feet.. Compose as a polished, colorful cinematic 3D children's storybook animation frame, expressive readable faces, appealing soft rounded shapes, rich environmental detail, beautiful natural cinematic lighting, layered foreground and background, clear focal subject, balanced wide 16:9 landscape composition. No text, no letters, no captions, no logo, no watermark.",
+      "characters": [
+        "doodle",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "When a soft rain began, Doodle discovered that his bubbles could catch the sunlight and sparkle like little rainbows.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 8,
+      "image_generated": false,
+      "image_prompt": "Doodle carefully blows a trail of bubbles toward a muddy path, the bubbles reflect bright colors and help a group of tiny lost beetles follow the safe route home. Character identity must match the supplied reference images exactly: Doodle is a small friendly mint-green dragon with a rounded body, soft teal belly, tiny curved golden horns, two little wings with coral-pink membranes, large violet eyes, rounded snout and a short tail with a heart-shaped tip. He has no sharp or frightening features.. Compose as a polished, colorful cinematic 3D children's storybook animation frame, expressive readable faces, appealing soft rounded shapes, rich environmental detail, beautiful natural cinematic lighting, layered foreground and background, clear focal subject, balanced wide 16:9 landscape composition. No text, no letters, no captions, no logo, no watermark.",
+      "characters": [
+        "doodle"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Soon, his special bubbles helped some tiny beetles find their way through the tall grass.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 9,
+      "image_generated": false,
+      "image_prompt": "The village dragons gather around as Doodle makes a beautiful arch of rainbow bubbles, their faces filled with amazement, joyful colorful village celebration. Character identity must match the supplied reference images exactly: Doodle is a small friendly mint-green dragon with a rounded body, soft teal belly, tiny curved golden horns, two little wings with coral-pink membranes, large violet eyes, rounded snout and a short tail with a heart-shaped tip. He has no sharp or frightening features.. Compose as a polished, colorful cinematic 3D children's storybook animation frame, expressive readable faces, appealing soft rounded shapes, rich environmental detail, beautiful natural cinematic lighting, layered foreground and background, clear focal subject, balanced wide 16:9 landscape composition. No text, no letters, no captions, no logo, no watermark.",
+      "characters": [
+        "doodle"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The other young dragons gathered to watch. They had never seen anything quite like Doodle's rainbow bubbles.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 10,
+      "image_generated": false,
+      "image_prompt": "Doodle and Luma sit together on a hill at sunset, rainbow bubbles drift into the pastel sky, Doodle looks peaceful and proud, warm heartfelt ending. Character identity must match the supplied reference images exactly: Doodle is a small friendly mint-green dragon with a rounded body, soft teal belly, tiny curved golden horns, two little wings with coral-pink membranes, large violet eyes, rounded snout and a short tail with a heart-shaped tip. He has no sharp or frightening features.; Luma is a small lavender-blue bird with a pale yellow chest, round dark eyes, a tiny orange beak and soft feather crest. She has short wings and delicate feet.. Compose as a polished, colorful cinematic 3D children's storybook animation frame, expressive readable faces, appealing soft rounded shapes, rich environmental detail, beautiful natural cinematic lighting, layered foreground and background, clear focal subject, balanced wide 16:9 landscape composition. No text, no letters, no captions, no logo, no watermark.",
+      "characters": [
+        "doodle",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Doodle finally understood. He did not need to be like everyone else. His own special gift was wonderful.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    }
+  ],
+  "image_generation": {
+    "provider": "cloudflare",
+    "model": "@cf/black-forest-labs/flux-1-schnell",
+    "generate_character_references": true,
+    "reuse_character_references": true,
+    "regenerate_references_on_profile_change": true,
+    "use_character_references_in_scenes": true,
+    "maximum_references_per_scene": 8,
+    "maintain_character_identity": true,
+    "maintain_visual_style": true,
+    "follow_scene_actions": true,
+    "no_text": true,
+    "no_watermark": true,
+    "composition": "Follow the top-level aspect_ratio value for every generated image.",
+    "reference_image_quality": "high",
+    "scene_image_quality": "high"
+  },
+  "timing_generated": false
+}
