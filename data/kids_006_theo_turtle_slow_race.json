@@ -1,0 +1,653 @@
+{
+  "video_id": "kids_006_theo_turtle_slow_race",
+  "title": "Theo the Turtle and the Great Meadow Race | A Story About Never Giving Up",
+  "description": "Theo the little turtle enters a friendly meadow race with much faster animals. Along the way, he discovers that steady effort, kindness and enjoying the journey matter more than being first.",
+  "category": "kids_story",
+  "language": "en-US",
+  "aspect_ratio": "16:9",
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "captions_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "visual_style": "Colorful cinematic 3D children's storybook animation",
+  "voice_profiles": {
+    "narrator_female": {
+      "provider": "edge_tts",
+      "voice": "en-US-EmmaNeural",
+      "rate": "-8%",
+      "pitch": "+2Hz",
+      "direction": "Warm, expressive, friendly female storyteller. Natural conversational delivery with gentle emotional variation, wonder and excitement."
+    },
+    "leo_young": {
+      "provider": "edge_tts",
+      "voice": "en-US-AndrewNeural",
+      "rate": "+0%",
+      "pitch": "+3Hz",
+      "direction": "Natural, warm, friendly male character voice. Curious, playful, brave and enthusiastic."
+    },
+    "twinkle_bright": {
+      "provider": "edge_tts",
+      "voice": "en-US-AvaNeural",
+      "rate": "-3%",
+      "pitch": "+4Hz",
+      "direction": "Soft, sweet, expressive female character voice. Gentle, hopeful, innocent and slightly playful."
+    },
+    "oliver_old_male": {
+      "provider": "edge_tts",
+      "voice": "en-US-BrianNeural",
+      "rate": "-12%",
+      "pitch": "-8Hz",
+      "direction": "Warm, calm, friendly, mature male voice. Speaks gently and naturally, like a wise old owl."
+    }
+  },
+  "characters": [
+    {
+      "id": "theo",
+      "name": "Theo",
+      "visual_profile": "Theo is always the same small cheerful green turtle with mint-green skin, a rounded forest-green shell with lighter spiral patterns, large kind brown eyes and a tiny orange neckerchief.",
+      "consistency_rules": "Keep Theo's mint-green skin, forest-green shell with light spiral patterns, brown eyes and orange neckerchief identical. He is always a turtle with four legs and a shell.",
+      "personality": "Patient, determined, thoughtful and kind.",
+      "voice_profile_id": "leo_young",
+      "reference_generation_prompt": "Full-body character reference of Theo, a small cheerful green turtle with mint-green skin, rounded forest-green shell with lighter spiral patterns, large kind brown eyes and tiny orange neckerchief. Show all four legs and shell clearly in a friendly three-quarter pose, simple softly lit background, colorful cinematic 3D children's storybook animation."
+    },
+    {
+      "id": "zippy",
+      "name": "Zippy",
+      "visual_profile": "Zippy is always the same young orange fox with bright russet fur, a cream muzzle and chest, white tail tip, pointed ears and lively green eyes.",
+      "consistency_rules": "Always depict Zippy as an orange fox with cream muzzle, white tail tip and green eyes; never as a dog or wolf.",
+      "personality": "Energetic, playful, competitive at first and good-hearted.",
+      "voice_profile_id": "twinkle_bright",
+      "reference_generation_prompt": "Full-body reference of Zippy, a young orange fox with bright russet fur, cream muzzle and chest, white tail tip, pointed ears and lively green eyes. Friendly standing pose, simple softly lit background, colorful cinematic 3D storybook animation."
+    },
+    {
+      "id": "poppy",
+      "name": "Poppy",
+      "visual_profile": "Poppy is always the same small white-and-brown spotted fawn with soft tan fur, white spots along her back, large gentle eyes and delicate legs.",
+      "consistency_rules": "Keep Poppy a young fawn with tan fur and white back spots, four delicate legs and no clothing.",
+      "personality": "Encouraging, friendly, graceful and fair.",
+      "voice_profile_id": "oliver_old_male",
+      "reference_generation_prompt": "Full-body reference of Poppy, a small white-and-brown spotted fawn with soft tan fur, white spots along her back, large gentle eyes and delicate legs, standing in a calm three-quarter pose, simple softly lit background, colorful cinematic 3D storybook animation."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "image_generated": false,
+      "image_prompt": "Theo walking through a sunny green meadow with daisies and butterflies, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "In a bright green meadow lived Theo, a little turtle who loved exploring at his own pace.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 2,
+      "image_generated": false,
+      "image_prompt": "Theo observing a butterfly and tiny flowers beside a winding meadow path, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "He was not the fastest animal, but he noticed wonderful things along every path.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 3,
+      "image_generated": false,
+      "image_prompt": "Woodland animals gathering at a starting line in a meadow, large oak tree far away, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "One morning, the animals announced a friendly race to the big oak tree.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 4,
+      "image_generated": false,
+      "image_prompt": "Zippy the orange fox smiling confidently at the starting line, Theo nearby, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo",
+        "zippy"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Zippy the fox boasted that he could reach the oak tree in no time.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "zippy",
+          "text": "I bet I can reach the oak tree before anyone else!",
+          "voice_profile_id": "twinkle_bright"
+        }
+      ]
+    },
+    {
+      "scene_id": 5,
+      "image_generated": false,
+      "image_prompt": "Poppy the spotted fawn encouraging the gathered animals, bright meadow, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "poppy",
+        "theo"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Poppy the fawn smiled and said that everyone was welcome to join.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 6,
+      "image_generated": false,
+      "image_prompt": "Theo looking thoughtfully at the distant oak tree, other animals preparing, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Theo wondered whether a little turtle like him should enter the race.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 7,
+      "image_generated": false,
+      "image_prompt": "Theo lifting his head with a hopeful smile, sunlight shining on his shell, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Then he remembered that trying something new could be an adventure too.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 8,
+      "image_generated": false,
+      "image_prompt": "Theo standing at the starting line beside Zippy and Poppy, confident gentle smile, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo",
+        "zippy",
+        "poppy"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "'I would like to race,' Theo said, standing proudly beside his friends.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "theo",
+          "text": "I may be slow, but I would like to give it a try!",
+          "voice_profile_id": "leo_young"
+        }
+      ]
+    },
+    {
+      "scene_id": 9,
+      "image_generated": false,
+      "image_prompt": "Animals starting a friendly meadow race, cheerful energy, no danger, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo",
+        "zippy",
+        "poppy"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The meadow friends cheered, and the race began with a cheerful signal.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 10,
+      "image_generated": false,
+      "image_prompt": "Zippy running ahead along the path while Theo walks steadily behind, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo",
+        "zippy"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Zippy dashed ahead while Theo began with one steady step after another.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 11,
+      "image_generated": false,
+      "image_prompt": "Poppy trotting along a flower-lined meadow trail, bright sunshine, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "poppy"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Poppy trotted along the middle of the path, enjoying the sunny morning.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 12,
+      "image_generated": false,
+      "image_prompt": "Theo noticing a tiny beetle carrying a leaf on the race trail, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Theo passed a tiny beetle struggling to move a leaf across the path.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 13,
+      "image_generated": false,
+      "image_prompt": "Theo carefully helping a tiny beetle move a leaf off the path, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "He paused and gently helped the beetle move the leaf to safety.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 14,
+      "image_generated": false,
+      "image_prompt": "Beetle waving goodbye as Theo resumes his slow steady walk, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The beetle thanked him, and Theo continued with a happy heart.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 15,
+      "image_generated": false,
+      "image_prompt": "Zippy stopping at two branching meadow paths, looking confused, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "zippy"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Far ahead, Zippy reached a fork in the trail and chose the wrong path.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 16,
+      "image_generated": false,
+      "image_prompt": "Poppy calling toward Zippy at the distant fork, open meadow scene, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "poppy",
+        "zippy"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Poppy noticed the mistake and called out, but Zippy was already far away.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 17,
+      "image_generated": false,
+      "image_prompt": "Theo examining a wooden signpost at the fork in the meadow path, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Theo arrived at the fork and carefully studied the small wooden direction signs.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 18,
+      "image_generated": false,
+      "image_prompt": "Theo following the oak-leaf-marked path through tall grass and flowers, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "He chose the path marked with an oak leaf and continued at his steady pace.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 19,
+      "image_generated": false,
+      "image_prompt": "Zippy gently caught in harmless soft vines beside the trail, Theo approaching, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo",
+        "zippy"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Soon, Theo heard a rustling sound and found Zippy tangled in soft trailing vines.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 20,
+      "image_generated": false,
+      "image_prompt": "Theo carefully helping Zippy untangle his white-tipped tail from soft vines, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo",
+        "zippy"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Theo did not laugh; he patiently helped Zippy free his fluffy tail.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "theo",
+          "text": "Hold still, Zippy. I'll help you get free.",
+          "voice_profile_id": "leo_young"
+        }
+      ]
+    },
+    {
+      "scene_id": 21,
+      "image_generated": false,
+      "image_prompt": "Zippy standing free and grateful beside Theo on the trail, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo",
+        "zippy"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Zippy thanked Theo and admitted that rushing had made him careless.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "zippy",
+          "text": "Thank you, Theo. I should have looked where I was going.",
+          "voice_profile_id": "twinkle_bright"
+        }
+      ]
+    },
+    {
+      "scene_id": 22,
+      "image_generated": false,
+      "image_prompt": "Theo and Zippy walking side by side along a beautiful flower-filled path, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo",
+        "zippy"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The two friends continued together, noticing birds, flowers and butterflies along the way.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 23,
+      "image_generated": false,
+      "image_prompt": "Poppy joining Theo and Zippy at a small wooden bridge over a stream, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo",
+        "zippy",
+        "poppy"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Poppy caught up with them near a little wooden bridge.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 24,
+      "image_generated": false,
+      "image_prompt": "Three friends crossing a safe wooden bridge, giant oak tree visible beyond, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo",
+        "zippy",
+        "poppy"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "They crossed the bridge carefully and saw the great oak tree just ahead.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 25,
+      "image_generated": false,
+      "image_prompt": "Zippy looking toward Theo with a friendly offer, Theo smiling warmly, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo",
+        "zippy"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Zippy offered to run ahead, but Theo smiled and said they could finish together.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "theo",
+          "text": "Let's reach the finish together. The journey is more fun with friends.",
+          "voice_profile_id": "leo_young"
+        }
+      ]
+    },
+    {
+      "scene_id": 26,
+      "image_generated": false,
+      "image_prompt": "Theo, Zippy and Poppy approaching the large oak tree together in sunshine, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo",
+        "zippy",
+        "poppy"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The three friends walked and trotted toward the oak tree side by side.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 27,
+      "image_generated": false,
+      "image_prompt": "Woodland animals cheering beneath the huge oak tree as the three friends arrive, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo",
+        "zippy",
+        "poppy"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The other animals cheered as the friends reached the finish beneath the oak tree.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 28,
+      "image_generated": false,
+      "image_prompt": "Friendly meadow gathering under the oak tree, animals celebrating together, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo",
+        "zippy",
+        "poppy"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The race leader announced that everyone had done wonderfully, especially those who helped others.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 29,
+      "image_generated": false,
+      "image_prompt": "Zippy speaking appreciatively while Theo and Poppy listen, beetle nearby, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo",
+        "zippy",
+        "poppy"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Zippy told everyone how Theo had helped him and the little beetle along the way.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "zippy",
+          "text": "Theo showed me that being a good friend matters more than being first.",
+          "voice_profile_id": "twinkle_bright"
+        }
+      ]
+    },
+    {
+      "scene_id": 30,
+      "image_generated": false,
+      "image_prompt": "Theo smiling proudly beneath the oak tree, warm afternoon sunlight, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Theo realized that his steady steps had taken him farther than he had imagined.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 31,
+      "image_generated": false,
+      "image_prompt": "Theo walking home through a golden meadow sunset, peaceful flowers and long shadows, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "theo"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "As the sun set, Theo headed home happy, knowing that every small step counts.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    }
+  ],
+  "image_generation": {
+    "provider": "cloudflare",
+    "model": "@cf/black-forest-labs/flux-1-schnell",
+    "generate_character_references": false,
+    "reuse_character_references": false,
+    "regenerate_references_on_profile_change": false,
+    "use_character_references_in_scenes": false,
+    "maximum_references_per_scene": 8,
+    "maintain_character_identity": false,
+    "maintain_visual_style": false,
+    "follow_scene_actions": false,
+    "no_text": false,
+    "no_watermark": false,
+    "composition": "Follow the top-level aspect_ratio value for every generated image.",
+    "reference_image_quality": "high",
+    "scene_image_quality": "high"
+  },
+  "timing_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

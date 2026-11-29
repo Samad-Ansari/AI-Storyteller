@@ -1,0 +1,638 @@
+{
+  "video_id": "kids_003_mira_rabbit_rainbow_garden",
+  "title": "Mira the Rabbit and the Rainbow Garden | A Magical Story for Kids",
+  "description": "Mira the little rabbit dreams of growing the brightest garden in the meadow. With help from a tiny ladybug, she learns that wonderful things take time, care and patience.",
+  "category": "kids_story",
+  "language": "en-US",
+  "aspect_ratio": "16:9",
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "captions_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "visual_style": "Colorful cinematic 3D children's storybook animation",
+  "voice_profiles": {
+    "narrator_female": {
+      "provider": "edge_tts",
+      "voice": "en-US-EmmaNeural",
+      "rate": "-8%",
+      "pitch": "+2Hz",
+      "direction": "Warm, expressive, friendly female storyteller. Natural conversational delivery with gentle emotional variation, wonder and excitement."
+    },
+    "leo_young": {
+      "provider": "edge_tts",
+      "voice": "en-US-AndrewNeural",
+      "rate": "+0%",
+      "pitch": "+3Hz",
+      "direction": "Natural, warm, friendly male character voice. Curious, playful, brave and enthusiastic."
+    },
+    "twinkle_bright": {
+      "provider": "edge_tts",
+      "voice": "en-US-AvaNeural",
+      "rate": "-3%",
+      "pitch": "+4Hz",
+      "direction": "Soft, sweet, expressive female character voice. Gentle, hopeful, innocent and slightly playful."
+    },
+    "oliver_old_male": {
+      "provider": "edge_tts",
+      "voice": "en-US-BrianNeural",
+      "rate": "-12%",
+      "pitch": "-8Hz",
+      "direction": "Warm, calm, friendly, mature male voice. Speaks gently and naturally, like a wise old owl."
+    }
+  },
+  "characters": [
+    {
+      "id": "mira",
+      "name": "Mira",
+      "visual_profile": "Mira is always the same adorable young rabbit with soft warm-white fur, a pale peach nose, long upright ears with blush-pink inner fur, large hazel eyes, and a small sky-blue gardening apron with a front pocket.",
+      "consistency_rules": "Keep Mira's white fur, pink inner ears, hazel eyes and blue apron identical in every scene. She is always a rabbit, never a human child or another animal.",
+      "personality": "Hopeful, energetic, caring and eager to learn.",
+      "voice_profile_id": "leo_young",
+      "reference_generation_prompt": "Full-body character reference of Mira, an adorable young white rabbit with long upright ears with blush-pink inner fur, pale peach nose, large hazel eyes and a sky-blue gardening apron. Show her standing in a friendly three-quarter pose holding a tiny garden trowel, simple softly lit background, colorful cinematic 3D children's storybook animation."
+    },
+    {
+      "id": "dot",
+      "name": "Dot",
+      "visual_profile": "Dot is always the same tiny ladybug with a bright red rounded shell, exactly seven neat black spots, a small black head, delicate antennae and expressive dark eyes.",
+      "consistency_rules": "Always show Dot as a tiny red ladybug with exactly seven black shell spots and six small legs. Never add clothing or change the spot count.",
+      "personality": "Cheerful, practical, patient and encouraging.",
+      "voice_profile_id": "twinkle_bright",
+      "reference_generation_prompt": "Character reference of Dot, a tiny friendly ladybug with a bright red rounded shell, exactly seven black spots, small black head, delicate antennae and expressive dark eyes. Full insect visible, simple softly lit background, colorful cinematic 3D storybook animation."
+    },
+    {
+      "id": "bee",
+      "name": "Bumble",
+      "visual_profile": "Bumble is the same gentle round bumblebee with a fuzzy golden-yellow body, two dark brown stripes, translucent wings, tiny feet and kind blue eyes.",
+      "consistency_rules": "Keep Bumble a round yellow-and-brown bumblebee with two dark stripes, translucent wings and blue eyes; never depict as a wasp.",
+      "personality": "Helpful, calm, friendly and hardworking.",
+      "voice_profile_id": "oliver_old_male",
+      "reference_generation_prompt": "Full-body reference of Bumble, a gentle round bumblebee with fuzzy golden-yellow body, two dark brown stripes, translucent wings, tiny feet and kind blue eyes, hovering in a three-quarter view on a softly lit simple background, colorful 3D children's storybook animation."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "image_generated": false,
+      "image_prompt": "Mira standing in a bright meadow full of wildflowers, cozy burrow in the background, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "In a sunny meadow lived Mira, a little rabbit who loved flowers more than anything.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 2,
+      "image_generated": false,
+      "image_prompt": "Mira imagining a rainbow-colored garden, colorful flowers floating in a dreamy thought-like scene, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "She dreamed of growing a garden filled with every color of the rainbow.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 3,
+      "image_generated": false,
+      "image_prompt": "Mira discovering a neat patch of dark soil beside a charming rabbit burrow, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "One morning, she found a small empty patch of earth beside her home.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 4,
+      "image_generated": false,
+      "image_prompt": "Mira hopping excitedly beside the empty garden patch, warm morning sunlight, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "'This will be my rainbow garden!' she announced with a happy hop.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "mira",
+          "text": "I am going to grow the most beautiful garden in the meadow!",
+          "voice_profile_id": "leo_young"
+        }
+      ]
+    },
+    {
+      "scene_id": 5,
+      "image_generated": false,
+      "image_prompt": "Mira arranging colorful seed packets, small trowel and blue watering can on the grass, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Mira gathered seeds, a tiny trowel and a little blue watering can.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 6,
+      "image_generated": false,
+      "image_prompt": "Mira carefully planting seeds in neat rows in the garden bed, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "She planted the seeds in tidy rows and covered each one with soft soil.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 7,
+      "image_generated": false,
+      "image_prompt": "Mira gently watering the garden rows with a small blue watering can, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Then she watered the earth until it was dark and damp.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 8,
+      "image_generated": false,
+      "image_prompt": "Mira peeking closely at the soil, no sprouts visible, curious expression, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Mira waited for a little while, but nothing appeared above the soil.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 9,
+      "image_generated": false,
+      "image_prompt": "Mira watering the same garden repeatedly under the bright afternoon sun, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "She watered again and again, hoping the flowers would grow faster.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 10,
+      "image_generated": false,
+      "image_prompt": "Mira sitting beside the garden with drooping ears, empty soil in front, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "By the next morning, Mira felt disappointed when the soil still looked empty.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 11,
+      "image_generated": false,
+      "image_prompt": "Dot the red seven-spotted ladybug landing on Mira's blue apron, close friendly view, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira",
+        "dot"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "A tiny ladybug named Dot landed gently on her apron.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 12,
+      "image_generated": false,
+      "image_prompt": "Dot talking kindly to Mira beside the garden patch, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira",
+        "dot"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "'A garden needs time, sunshine and gentle care,' Dot explained.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "dot",
+          "text": "Seeds grow quietly before we can see their little leaves.",
+          "voice_profile_id": "twinkle_bright"
+        }
+      ]
+    },
+    {
+      "scene_id": 13,
+      "image_generated": false,
+      "image_prompt": "Mira looking at Dot and then at the soil, thoughtful and impatient expression, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira",
+        "dot"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Mira listened, but she still wished the flowers would appear right away.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 14,
+      "image_generated": false,
+      "image_prompt": "Dot pointing toward the soil as Mira gently touches it with one paw, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira",
+        "dot"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Dot showed her how to check the soil so it stayed moist, but not too wet.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 15,
+      "image_generated": false,
+      "image_prompt": "Mira carefully pouring a small amount of water around the planted rows, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Mira learned to water only when the earth needed it.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 16,
+      "image_generated": false,
+      "image_prompt": "Mira removing a small weed from the garden, neat rows and sunny meadow, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Each day, she pulled tiny weeds and kept the garden tidy.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 17,
+      "image_generated": false,
+      "image_prompt": "Mira placing a small blank wooden garden sign beside the patch, no readable text, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "She also made a little sign so everyone would know this was a garden growing with love.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 18,
+      "image_generated": false,
+      "image_prompt": "Close-up of one fresh green sprout emerging from dark soil as Mira watches in wonder, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "A warm breeze passed through the meadow, and the first tiny green sprout appeared.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 19,
+      "image_generated": false,
+      "image_prompt": "Mira pointing excitedly at the first sprout while Dot flies closer, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira",
+        "dot"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Mira gasped with joy and called Dot over to see it.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "mira",
+          "text": "Look, Dot! A little green leaf!",
+          "voice_profile_id": "leo_young"
+        }
+      ]
+    },
+    {
+      "scene_id": 20,
+      "image_generated": false,
+      "image_prompt": "Dot hovering beside the tiny sprout, Mira smiling, gentle morning light, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira",
+        "dot"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Dot smiled and reminded her that every flower begins as something small.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 21,
+      "image_generated": false,
+      "image_prompt": "Several tiny green seedlings emerging across the garden rows, Mira watching happily, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Soon, more sprouts appeared in neat little rows.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 22,
+      "image_generated": false,
+      "image_prompt": "Mira tending the seedlings under soft cloudy skies, carrying her blue watering can, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Mira kept caring for them, even on cloudy days when the garden looked quiet.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 23,
+      "image_generated": false,
+      "image_prompt": "Bumble the round yellow-and-brown bee hovering above Mira's growing garden, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira",
+        "bee"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Bumble the friendly bee visited and offered to help pollinate the young flowers when they bloomed.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 24,
+      "image_generated": false,
+      "image_prompt": "Mira planting a few small wildflowers near the garden while Bumble watches, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira",
+        "bee"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Mira thanked Bumble and made sure there were flowers nearby for the bees too.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "mira",
+          "text": "Thank you, Bumble. There will be flowers for you to visit too!",
+          "voice_profile_id": "leo_young"
+        }
+      ]
+    },
+    {
+      "scene_id": 25,
+      "image_generated": false,
+      "image_prompt": "Garden plants growing taller with colorful flower buds, bright spring meadow, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The days grew warmer, and the garden filled with buds of many shapes.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 26,
+      "image_generated": false,
+      "image_prompt": "A beautiful purple flower blooming in Mira's garden, Mira smiling beside it, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "One sunny morning, the first purple flower opened its petals to the sky.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 27,
+      "image_generated": false,
+      "image_prompt": "Mira's garden bursting with yellow daisies, pink tulips and orange flowers, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira",
+        "dot",
+        "bee"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Then came yellow daisies, pink tulips and bright orange blossoms.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 28,
+      "image_generated": false,
+      "image_prompt": "Wide view of a vibrant rainbow garden with Mira, Dot and Bumble celebrating, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira",
+        "dot",
+        "bee"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Mira's rainbow garden had finally come to life, one patient day at a time.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 29,
+      "image_generated": false,
+      "image_prompt": "Mira welcoming butterflies and bees among the colorful flowers, joyful meadow, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira",
+        "dot",
+        "bee"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Mira shared the flowers with her meadow friends and made a cozy place for butterflies and bees.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 30,
+      "image_generated": false,
+      "image_prompt": "Mira, Dot and Bumble together in the glowing garden at sunset, warm heartwarming scene, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira",
+        "dot",
+        "bee"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "As the sun set, Mira thanked Dot and Bumble for teaching her that good things grow with patience.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "mira",
+          "text": "I learned that caring a little every day can grow something wonderful.",
+          "voice_profile_id": "leo_young"
+        }
+      ]
+    },
+    {
+      "scene_id": 31,
+      "image_generated": false,
+      "image_prompt": "Mira sleeping peacefully in her cozy burrow, moonlight and a small flowerpot nearby, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "mira"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "That night, Mira fell asleep dreaming of the next flowers her garden might bring.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    }
+  ],
+  "image_generation": {
+    "provider": "cloudflare",
+    "model": "@cf/black-forest-labs/flux-1-schnell",
+    "generate_character_references": false,
+    "reuse_character_references": false,
+    "regenerate_references_on_profile_change": false,
+    "use_character_references_in_scenes": false,
+    "maximum_references_per_scene": 8,
+    "maintain_character_identity": false,
+    "maintain_visual_style": false,
+    "follow_scene_actions": false,
+    "no_text": false,
+    "no_watermark": false,
+    "composition": "Follow the top-level aspect_ratio value for every generated image.",
+    "reference_image_quality": "high",
+    "scene_image_quality": "high"
+  },
+  "timing_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}
