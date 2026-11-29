@@ -1,0 +1,633 @@
+{
+  "video_id": "kids_001_leo_magical_star",
+  "title": "Leo and the Magical Star | A Bedtime Story for Kids",
+  "description": "Join Leo, a little lion cub, on a magical adventure to help a fallen star return home. A heartwarming bedtime story about kindness, friendship, and courage.",
+  "category": "kids_story",
+  "language": "en-US",
+  "aspect_ratio": "16:9",
+  "voiceover_generated": true,
+  "slides_generated": true,
+  "captions_generated": true,
+  "video_generated": false,
+  "uploaded": false,
+  "visual_style": "Colorful cinematic 3D children's storybook animation",
+  "voice_profiles": {
+    "narrator_female": {
+      "provider": "edge_tts",
+      "voice": "en-US-EmmaNeural",
+      "rate": "-8%",
+      "pitch": "+2Hz",
+      "direction": "Warm, expressive, friendly female storyteller. Natural conversational delivery with gentle emotional variation, wonder and excitement."
+    },
+    "leo_young": {
+      "provider": "edge_tts",
+      "voice": "en-US-AndrewNeural",
+      "rate": "+0%",
+      "pitch": "+3Hz",
+      "direction": "Natural, warm, friendly male character voice. Curious, playful, brave and enthusiastic."
+    },
+    "twinkle_bright": {
+      "provider": "edge_tts",
+      "voice": "en-US-AvaNeural",
+      "rate": "-3%",
+      "pitch": "+4Hz",
+      "direction": "Soft, sweet, expressive female character voice. Gentle, hopeful, innocent and slightly playful."
+    },
+    "oliver_old_male": {
+      "provider": "edge_tts",
+      "voice": "en-US-BrianNeural",
+      "rate": "-12%",
+      "pitch": "-8Hz",
+      "direction": "Warm, calm, friendly, mature male voice. Speaks gently and naturally, like a wise old owl."
+    }
+  },
+  "characters": [
+    {
+      "id": "leo",
+      "name": "Leo",
+      "visual_profile": "Leo is always the exact same adorable young male lion cub. He has bright golden-yellow fur, a fluffy orange-brown mane surrounding his head and cheeks, a cream-colored muzzle and chest, large expressive amber-brown eyes, a small rounded dark brown nose, and small rounded ears. He has a cute compact lion cub body, four legs and four lion paws, and a short fluffy tail with a darker tuft at the end. His face is friendly, innocent and expressive.",
+      "consistency_rules": "Leo must ALWAYS be depicted as a young lion cub, never as a human child, mouse, dog, cat, adult lion or any other animal. Maintain exactly the same fur color, mane color, facial features, body proportions, eyes, ears and overall character design in every scene.",
+      "personality": "Curious, brave, kind-hearted and eager to help others.",
+      "voice_profile_id": "leo_young",
+      "reference_generation_prompt": "Create a clean full-body character reference sheet image of Leo, an adorable young male lion cub. He has bright golden-yellow fur, a fluffy orange-brown mane framing his head and cheeks, a cream-colored muzzle and chest, large expressive amber-brown eyes, a small rounded dark-brown nose, small rounded ears, a compact cute lion-cub body, exactly four legs with four lion paws, and a short fluffy tail with a darker tuft at the end. Friendly innocent expression. Show the entire character clearly, standing in a neutral three-quarter pose, isolated against a simple clean softly lit background. Premium colorful cinematic 3D children's storybook animation. This exact design must be reused in every scene."
+    },
+    {
+      "id": "star",
+      "name": "Twinkle",
+      "visual_profile": "Twinkle is always the same small magical golden five-pointed star. It has a bright golden glowing body, two large expressive blue eyes, tiny cute arms, and a soft warm golden magical aura. It has no legs and no human body.",
+      "consistency_rules": "Always maintain the same five-pointed star shape, golden color, blue eyes, tiny arms and glowing appearance. Never depict Twinkle as a human, animal or ordinary star without a face.",
+      "personality": "Gentle, hopeful, sensitive and grateful.",
+      "voice_profile_id": "twinkle_bright",
+      "reference_generation_prompt": "Create a clean character reference image of Twinkle, a small magical golden five-pointed star. Twinkle has one clearly defined five-pointed star-shaped golden body, two large expressive blue eyes, tiny cute arms, and a soft warm golden magical glow. Twinkle has no legs, no feet, no human body, and no extra appendages. Show the complete star clearly, facing slightly toward the viewer, against a simple clean softly lit background. Premium colorful cinematic 3D children's storybook animation. This exact shape, face, proportions, and golden appearance must be reused in every scene."
+    },
+    {
+      "id": "owl",
+      "name": "Oliver",
+      "visual_profile": "Oliver is always the same friendly elderly brown owl. He has soft medium-brown feathers, a lighter cream-colored chest, large round golden eyes, distinctive round spectacles with thin frames, small feather tufts above his head and a short curved beak.",
+      "consistency_rules": "Always depict Oliver as the same elderly brown owl wearing round glasses. Never depict him as a human or another bird species. Maintain identical feather colors, glasses, eyes and facial features.",
+      "personality": "Wise, patient, friendly and reassuring.",
+      "voice_profile_id": "oliver_old_male",
+      "reference_generation_prompt": "Create a clean full-body character reference image of Oliver, a friendly elderly brown owl. He has soft medium-brown feathers, a lighter cream-colored chest, large round golden eyes, distinctive round spectacles with thin frames, small feather tufts above his head, and a short curved beak. Show his complete owl body, wings, and feet clearly in a calm three-quarter perched pose against a simple clean softly lit background. Premium colorful cinematic 3D children's storybook animation. This exact design, feather colors, glasses, and facial features must be reused in every scene."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "image_generated": true,
+      "image_prompt": "Leo, an adorable golden-yellow lion cub with a fluffy orange-brown mane and large brown eyes, standing in a beautiful colorful magical forest filled with flowers, warm morning sunlight, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Deep inside a beautiful green forest, where colorful flowers danced in the breeze, lived a little lion cub named Leo.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 2,
+      "image_generated": true,
+      "image_prompt": "Leo the same golden-yellow lion cub happily chasing colorful butterflies through a bright green meadow, beautiful flowers and singing birds, joyful magical atmosphere, consistent character design, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Leo was a curious little cub. He loved exploring the forest, chasing butterflies, and listening to the birds sing.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 3,
+      "image_generated": true,
+      "image_prompt": "Leo sitting outside a cozy little wooden forest den beneath a magnificent starry night sky, looking upward with wonder, glowing fireflies, peaceful blue moonlight, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Every night, Leo would sit outside his cozy little home and count the stars shining high above the trees.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 4,
+      "image_generated": true,
+      "image_prompt": "Leo looking up in surprise as a glowing golden shooting star travels across a deep blue night sky above the magical forest, dramatic sparkling light trail, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "One quiet evening, Leo noticed something strange. A bright little light was falling from the sky.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 5,
+      "image_generated": true,
+      "image_prompt": "A glowing golden star streaking down from the night sky toward distant forest trees and blue mountains, magical sparkling trail, wide horizontal cinematic composition, 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "star"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The little light traveled past the clouds, over the mountains, and disappeared behind the tallest trees.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 6,
+      "image_generated": true,
+      "image_prompt": "Leo standing excitedly outside his den, looking toward a distant glowing light between the forest trees, determined expression, moonlit magical forest, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Leo quickly jumped to his feet. He had to find out where that mysterious light had gone.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 7,
+      "image_generated": true,
+      "image_prompt": "Leo walking along a winding moonlit forest path surrounded by giant trees, sleeping colorful flowers and sparkling fireflies, mysterious but friendly atmosphere, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "He walked along a winding forest path, past sleeping flowers and tall trees whispering in the wind.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 8,
+      "image_generated": true,
+      "image_prompt": "Leo stopping beside a leafy bush after hearing a tiny mysterious voice, looking curious and concerned, faint golden glow emerging from behind the leaves, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Suddenly, he heard a tiny voice coming from behind a bush. It sounded as if someone was crying.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 9,
+      "image_generated": true,
+      "image_prompt": "Leo discovering Twinkle, a small glowing golden five-pointed star with big blue eyes and tiny arms, sitting among green leaves and grass, magical golden illumination, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo",
+        "star"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Leo gently moved the leaves aside. To his surprise, he found a little golden star sitting on the grass.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 10,
+      "image_generated": true,
+      "image_prompt": "Leo kneeling kindly beside Twinkle the small golden star, speaking gently to the sad star on the forest grass, expressive faces and warm magical lighting, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo",
+        "star"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Leo gently knelt beside the little star and asked,",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "leo",
+          "text": "Hello, little star. Why are you crying all alone in the forest?",
+          "voice_profile_id": "leo_young"
+        }
+      ]
+    },
+    {
+      "scene_id": 11,
+      "image_generated": true,
+      "image_prompt": "Close-up of Twinkle the glowing golden star with large blue eyes and tiny arms looking sad while Leo listens carefully beside it, beautiful forest background, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo",
+        "star"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The little star sniffled and replied,",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "star",
+          "text": "My name is Twinkle. I fell from the sky, and now I cannot find my way home.",
+          "voice_profile_id": "twinkle_bright"
+        }
+      ]
+    },
+    {
+      "scene_id": 12,
+      "image_generated": true,
+      "image_prompt": "Leo smiling reassuringly at Twinkle the little glowing golden star, the star beginning to look hopeful, warm golden magical lighting surrounding both friends, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo",
+        "star"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "leo",
+          "text": "Do not worry, Twinkle. I will help you find your way back home.",
+          "voice_profile_id": "leo_young"
+        }
+      ]
+    },
+    {
+      "scene_id": 13,
+      "image_generated": true,
+      "image_prompt": "Leo walking happily beside the small floating golden star Twinkle along a magical forest trail, friendship and adventure, beautiful moonlit trees, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo",
+        "star"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Twinkle was happy to hear that. Together, the new friends began their journey through the forest.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 14,
+      "image_generated": true,
+      "image_prompt": "Leo and Twinkle standing before a wide sparkling river flowing through the moonlit forest, rocks and small waterfalls, looking for a safe crossing, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo",
+        "star"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "After walking for a while, they reached a sparkling river. The water was deep, and the current was very strong.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 15,
+      "image_generated": true,
+      "image_prompt": "Leo looking thoughtfully at the rushing river with Twinkle floating beside his shoulder, moonlight reflecting on water, distant forest trees, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo",
+        "star"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Leo looked left and right, but there was no bridge anywhere. How would they cross the river?",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 16,
+      "image_generated": true,
+      "image_prompt": "Twinkle pointing toward a large fallen tree stretching across the sparkling river, Leo looking excitedly at the natural bridge, magical moonlit forest, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo",
+        "star"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Just then, Twinkle noticed a fallen tree lying across the river. It looked like a perfect little bridge.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 17,
+      "image_generated": true,
+      "image_prompt": "Leo carefully crossing a fallen tree over a sparkling river while Twinkle floats beside him providing warm golden light, adventurous magical atmosphere, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo",
+        "star"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Carefully, Leo walked across the tree while Twinkle floated beside him, lighting the way.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 18,
+      "image_generated": true,
+      "image_prompt": "Leo and Twinkle meeting Oliver, a friendly elderly brown owl wearing round glasses, perched on a tree branch in a beautiful moonlit forest, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo",
+        "star",
+        "owl"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "On the other side, they met Oliver, a wise old owl sitting on a branch.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 19,
+      "image_generated": true,
+      "image_prompt": "Oliver the wise brown owl with round glasses speaking kindly to Leo and Twinkle from a large tree branch, thoughtful friendly expression, magical forest night, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo",
+        "star",
+        "owl"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Oliver adjusted his glasses and said,",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "owl",
+          "text": "I know a way to help your little friend return to the sky.",
+          "voice_profile_id": "oliver_old_male"
+        }
+      ]
+    },
+    {
+      "scene_id": 20,
+      "image_generated": true,
+      "image_prompt": "Oliver pointing toward a distant tall mountain visible beyond the magical forest, Leo and Twinkle looking toward it with hope, beautiful starry night sky, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo",
+        "star",
+        "owl"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Oliver pointed beyond the mountains and explained,",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "owl",
+          "text": "Beyond the mountains stands the tallest hill in the forest. From there, Twinkle may be able to reach the stars.",
+          "voice_profile_id": "oliver_old_male"
+        }
+      ]
+    },
+    {
+      "scene_id": 21,
+      "image_generated": true,
+      "image_prompt": "Leo climbing a winding rocky mountain trail with Twinkle floating beside him, determined expression, distant forest below and starry sky above, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo",
+        "star"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Leo thanked Oliver and continued toward the distant hill. The path became steeper, but he did not give up.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 22,
+      "image_generated": true,
+      "image_prompt": "Leo and Twinkle standing on top of a tall grassy hill overlooking a vast magical forest filled with moonlight, countless stars shining above, breathtaking cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo",
+        "star"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "At last, they reached the top of the tallest hill. The entire forest sparkled beneath the beautiful night sky.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 23,
+      "image_generated": true,
+      "image_prompt": "Twinkle the golden star floating above Leo and glowing more brightly, golden magical sparkles filling the air, magnificent starry sky, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo",
+        "star"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Twinkle looked up at the sky. Its golden light began to shine brighter and brighter.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 24,
+      "image_generated": true,
+      "image_prompt": "Twinkle glowing brightly while looking lovingly at Leo, the little lion cub smiling with happiness and a little sadness, beautiful golden light and stars, emotional cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo",
+        "star"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Twinkle looked lovingly at Leo and whispered,",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "star",
+          "text": "I can feel my home calling me. Thank you for helping me, Leo.",
+          "voice_profile_id": "twinkle_bright"
+        }
+      ]
+    },
+    {
+      "scene_id": 25,
+      "image_generated": true,
+      "image_prompt": "Leo waving happily at Twinkle as the little star begins floating upward, emotional friendship moment, magical mountain summit under the starry sky, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo",
+        "star"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Leo smiled and replied,",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "leo",
+          "text": "I am glad I could help. I will never forget our adventure together.",
+          "voice_profile_id": "leo_young"
+        }
+      ]
+    },
+    {
+      "scene_id": 26,
+      "image_generated": true,
+      "image_prompt": "Twinkle floating high into the deep blue night sky toward a constellation of shining golden stars, Leo watching from the hill below, magical glowing trail, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo",
+        "star"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Slowly, Twinkle rose higher and higher. Its golden light joined the beautiful stars above.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 27,
+      "image_generated": true,
+      "image_prompt": "A beautiful golden sparkle falling gently from the sky toward Leo on the hill, Twinkle visible as a tiny shining star above, magical emotional atmosphere, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo",
+        "star"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Before disappearing among the stars, Twinkle sent Leo one final sparkling golden light.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 28,
+      "image_generated": true,
+      "image_prompt": "Leo walking happily back toward his cozy forest den under a beautiful starry sky, peaceful glowing flowers and fireflies, warm magical atmosphere, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Leo returned home with a happy heart. He had discovered that even a small act of kindness could make a big difference.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 29,
+      "image_generated": true,
+      "image_prompt": "Leo sitting outside his cozy den looking up at the brightest golden star in the night sky, peaceful smile, magical fireflies and soft moonlight, heartwarming cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo",
+        "star"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "From that night onward, whenever Leo looked at the stars, he remembered his little friend Twinkle.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 30,
+      "image_generated": true,
+      "image_prompt": "Leo sleeping peacefully inside a cozy warm forest den, soft moonlight entering through a little window, the golden star Twinkle shining in the distant sky, beautiful dreamy bedtime atmosphere, cinematic 3D children's storybook illustration, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "leo",
+        "star"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "And as the little lion closed his eyes and fell asleep, the stars twinkled gently above him. Good night, little dreamers.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    }
+  ],
+  "image_generation": {
+    "provider": "cloudflare",
+    "model": "@cf/black-forest-labs/flux-1-schnell",
+    "generate_character_references": true,
+    "reuse_character_references": true,
+    "regenerate_references_on_profile_change": true,
+    "use_character_references_in_scenes": true,
+    "maximum_references_per_scene": 8,
+    "maintain_character_identity": true,
+    "maintain_visual_style": true,
+    "follow_scene_actions": true,
+    "no_text": true,
+    "no_watermark": true,
+    "composition": "Follow the top-level aspect_ratio value for every generated image.",
+    "reference_image_quality": "high",
+    "scene_image_quality": "high"
+  },
+  "timing_generated": true
+}

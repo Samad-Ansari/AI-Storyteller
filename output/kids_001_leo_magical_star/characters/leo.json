@@ -1,0 +1,7 @@
+{
+  "character_id": "leo",
+  "character_name": "Leo",
+  "signature": "0ba5fd041ba626a9c83cd0798944b10fa7af846cf4ed21e3bcc7b0e56ad8fe8a",
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "reference_image": "leo.jpg"
+}

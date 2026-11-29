@@ -1,0 +1,7 @@
+{
+  "character_id": "star",
+  "character_name": "Twinkle",
+  "signature": "4ccb099a26b2518eaef779317fd14dc3f4cf6a33a19d0791f68abd834f79dbf9",
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "reference_image": "star.jpg"
+}

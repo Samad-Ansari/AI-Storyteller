@@ -1,0 +1,9 @@
+requests
+Pillow
+edge-tts
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+google-auth
+dotenv
+mutagen
