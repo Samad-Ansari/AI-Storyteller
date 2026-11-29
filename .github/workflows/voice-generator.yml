@@ -58,6 +58,10 @@ jobs:
             echo "======================================"
 
             python scripts/voice_generator.py --input "$file"
+
+            echo ""
+            echo "Successfully processed one story. Stopping this run."
+            break
           done
 
       - name: Commit voiceovers and timing data
