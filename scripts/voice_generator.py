@@ -2,7 +2,6 @@ import argparse
 import asyncio
 import json
 import re
-import shutil
 import sys
 from pathlib import Path
 from typing import Any
@@ -129,12 +128,9 @@ def add_dialogue_word_timings(
     if not words:
         return
 
-    # Edge TTS does not expose word timestamps through this audio-save flow.
-    # Allocate each dialogue's measured audio duration across its words,
-    # weighted by word length, to create useful approximate timings.
     weights = [max(1, len(word)) for word in words]
     total_weight = sum(weights)
-    cursor = 0
+    cursor = 0.0
 
     for word, weight in zip(words, weights):
         start_ms = offset_ms + cursor
@@ -149,6 +145,7 @@ def add_dialogue_word_timings(
             "dialogue_id": dialogue_id,
         })
 
+
 async def run(args: argparse.Namespace) -> None:
     json_path = Path(args.input)
     if not json_path.is_absolute():
@@ -162,7 +159,91 @@ async def run(args: argparse.Namespace) -> None:
     if story.get("voiceover_generated", False) and not args.overwrite:
         print(f"[SKIP] Voiceover already generated: {story.get('title', json_path.stem)}")
         return
-    
+
+    voice_profiles: dict[str, dict] = story.get("voice_profiles", {})
+    default_profile_id = next(iter(voice_profiles), None)
+    if not default_profile_id:
+        raise ValueError("No voice profiles defined in story JSON.")
+
+    video_slug = safe_name(story.get("video_id"), json_path.stem)
+    story_out_dir = OUTPUT_DIR / video_slug / "audio"
+    dialogues_dir = story_out_dir / "dialogues"
+    scenes_dir = story_out_dir / "scenes"
+
+    timings: list[dict] = []
+    scene_audio_files: list[Path] = []
+    cursor_ms = 0
+
+    for scene in story.get("scenes", []):
+        scene_id = scene.get("scene_id", 0)
+        scene_tag = f"scene_{int(scene_id):03d}" if str(scene_id).isdigit() else safe_name(scene_id, "scene")
+        dialogue_files: list[Path] = []
+
+        for idx, dialogue in enumerate(scene.get("dialogues", []), start=1):
+            text = str(dialogue.get("text", "")).strip()
+            if not text:
+                continue
+
+            profile_id = dialogue.get("voice_profile_id") or default_profile_id
+            profile = voice_profiles.get(profile_id)
+            if not profile:
+                raise KeyError(f"Voice profile '{profile_id}' not found in voice_profiles.")
+
+            dialogue_id = safe_name(dialogue.get("dialogue_id"), f"dialogue_{idx:03d}")
+            dialogue_path = dialogues_dir / f"{scene_tag}_{dialogue_id}.mp3"
+
+            await generate_dialogue_audio(
+                text=text,
+                profile=profile,
+                output_path=dialogue_path,
+                overwrite=args.overwrite,
+                retries=args.retries,
+            )
+
+            duration_ms = audio_duration_ms(dialogue_path)
+            add_dialogue_word_timings(
+                timings=timings,
+                dialogue_text=text,
+                dialogue_duration_ms=duration_ms,
+                offset_ms=cursor_ms,
+                scene_id=scene_id,
+                dialogue_id=dialogue.get("dialogue_id", dialogue_id),
+            )
+
+            dialogue_files.append(dialogue_path)
+            cursor_ms += duration_ms + max(0, args.dialogue_pause_ms)
+
+        if dialogue_files:
+            scene_combined_path = scenes_dir / f"{scene_tag}.mp3"
+            combine_audio_files(
+                input_files=dialogue_files,
+                output_file=scene_combined_path,
+                pause_ms=args.dialogue_pause_ms,
+            )
+            scene_audio_files.append(scene_combined_path)
+
+            if args.dialogue_pause_ms > 0:
+                cursor_ms -= args.dialogue_pause_ms
+            cursor_ms += max(0, args.scene_pause_ms)
+
+    if not scene_audio_files:
+        raise RuntimeError("No dialogue audio was generated; check scene dialogues.")
+
+    full_audio_path = story_out_dir / f"{video_slug}_full.mp3"
+    combine_audio_files(
+        input_files=scene_audio_files,
+        output_file=full_audio_path,
+        pause_ms=args.scene_pause_ms,
+    )
+
+    timing_path = story_out_dir / "timings.json"
+    save_timing(timing_path, timings)
+    print(f"[OK] Saved timings to {timing_path}")
+
+    story["voiceover_generated"] = True
+    save_story(json_path, story)
+    print(f"[OK] Updated voiceover_generated=true in {json_path.name}")
+
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
@@ -173,7 +254,7 @@ def parse_args() -> argparse.Namespace:
     group.add_argument(
         "--auto",
         action="store_true",
-        help="Automatically find and process pending stories."
+        help="Automatically find and process pending stories.",
     )
     parser.add_argument("--max-stories", type=int, default=1)
     parser.add_argument("--dialogue-pause-ms", type=int, default=350)
@@ -182,7 +263,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--overwrite",
         action="store_true",
-        help="Regenerate existing dialogue audio files."
+        help="Regenerate existing dialogue audio files.",
     )
     args = parser.parse_args()
 
@@ -195,8 +276,8 @@ def parse_args() -> argparse.Namespace:
     return args
 
 
-def find_pending_stories():
-    pending = []
+def find_pending_stories() -> list[Path]:
+    pending: list[Path] = []
 
     for file in sorted(DATA_DIR.glob("kids_*.json")):
         story = load_story(file)
@@ -210,7 +291,7 @@ def find_pending_stories():
     return pending
 
 
-async def main():
+async def main() -> None:
     args = parse_args()
 
     if args.auto:
@@ -220,7 +301,7 @@ async def main():
             print("[INFO] No pending stories found.")
             return
 
-        print(f"Found {len(pending)} pending story/stories.")
+        print(f"Found {len(pending)} pending story/stories (processing up to {args.max_stories}).")
 
         for file in pending:
             print("\n" + "=" * 50)
@@ -243,20 +324,3 @@ if __name__ == "__main__":
     except Exception as error:
         print(f"\nERROR: {error}", file=sys.stderr)
         raise SystemExit(1)
-
-
-def find_pending_stories():
-    files = sorted(DATA_DIR.glob("kids_*.json"))
-    pending = []
-
-    for file in files:
-        with open(file, "r", encoding="utf-8") as f:
-            data = json.load(f)
-
-        if data.get("voiceover_generated", False):
-            print(f"[SKIP] Voiceover already generated: {file.name}")
-            continue
-
-        pending.append(file)
-
-    return pending
