@@ -1,16 +1,16 @@
-import os
-import json
+import argparse
 import base64
 import hashlib
-import random
+import json
+import os
 import re
 import time
-import requests
-
 from io import BytesIO
 from pathlib import Path
-from PIL import Image, ImageOps
+
+import requests
 from dotenv import load_dotenv
+from PIL import Image, ImageOps
 
 
 # --------------------------------------------------
@@ -32,29 +32,22 @@ DEFAULT_HEIGHT = 1080
 REFERENCE_SIZE = (1024, 1024)
 IMAGE_QUALITY = 92
 REQUEST_TIMEOUT = 240
-MAX_STORIES_PER_RUN = 1
+DEFAULT_MAX_STORIES = 1
 MAX_PROMPT_LENGTH = 2000
 MAX_REFERENCES_PER_SCENE = 8
 MAX_RETRIES = 3
-
-API_URL = (
-    f"https://api.cloudflare.com/client/v4/accounts/{ACCOUNT_ID}"
-    f"/ai/run/{DEFAULT_MODEL}"
-)
-
-IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp"}
 
 
 # --------------------------------------------------
 # JSON HELPERS
 # --------------------------------------------------
 
-def load_json(path):
+def load_json(path: Path) -> dict:
     with open(path, "r", encoding="utf-8") as f:
         return json.load(f)
 
 
-def save_json(path, data):
+def save_json(path: Path, data: dict) -> None:
     temp_path = path.with_suffix(".tmp")
     with open(temp_path, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
@@ -62,7 +55,7 @@ def save_json(path, data):
     temp_path.replace(path)
 
 
-def get_image_settings(data):
+def get_image_settings(data: dict):
     settings = data.get("image_generation", {})
     model = settings.get("model", DEFAULT_MODEL)
     return settings, model
@@ -72,7 +65,7 @@ def get_image_settings(data):
 # IMAGE DIMENSIONS
 # --------------------------------------------------
 
-def get_image_dimensions(data):
+def get_image_dimensions(data: dict):
     ratio = str(data.get("aspect_ratio", "16:9")).strip().lower()
     match = re.match(r"^(\d+(?:\.\d+)?)\s*:\s*(\d+(?:\.\d+)?)$", ratio)
 
@@ -93,7 +86,6 @@ def get_image_dimensions(data):
     else:
         width = height = 1440
 
-    # Keep dimensions within the model's supported maximum.
     width = max(256, min(2048, width))
     height = max(256, min(2048, height))
     return width, height
@@ -103,28 +95,28 @@ def get_image_dimensions(data):
 # SCENE HELPERS
 # --------------------------------------------------
 
-def get_scene_id(scene, index):
+def get_scene_id(scene: dict, index: int):
     return scene.get("scene_id", scene.get("scene_number", index))
 
 
-def get_scene_number(scene, index):
+def get_scene_number(scene: dict, index: int) -> int:
     try:
         return int(get_scene_id(scene, index))
     except (TypeError, ValueError):
         return index
 
 
-def get_image_path(video_output, scene, index):
+def get_image_path(video_output: Path, scene: dict, index: int) -> Path:
     return video_output / f"scene_{get_scene_number(scene, index):03d}.jpg"
 
 
-def get_character_paths(video_output, character):
+def get_character_paths(video_output: Path, character: dict):
     character_id = str(character.get("id", "character")).strip()
     safe_id = re.sub(r"[^a-zA-Z0-9_-]+", "_", character_id)
     character_dir = video_output / "characters"
     return (
         character_dir / f"{safe_id}.jpg",
-        character_dir / f"{safe_id}.json"
+        character_dir / f"{safe_id}.json",
     )
 
 
@@ -132,7 +124,7 @@ def get_character_paths(video_output, character):
 # CLOUDFLARE IMAGE API
 # --------------------------------------------------
 
-def image_to_data_uri(image_path, max_side=1600):
+def image_to_data_uri(image_path: Path, max_side: int = 1600) -> str:
     with Image.open(image_path) as source:
         image = ImageOps.exif_transpose(source).convert("RGB")
         image.thumbnail((max_side, max_side), Image.Resampling.LANCZOS)
@@ -144,7 +136,7 @@ def image_to_data_uri(image_path, max_side=1600):
     return f"data:image/jpeg;base64,{encoded}"
 
 
-def decode_image_result(result):
+def decode_image_result(result) -> Image.Image:
     if not isinstance(result, dict):
         raise RuntimeError(f"Invalid Cloudflare result: {str(result)[:1000]}")
 
@@ -169,7 +161,14 @@ def decode_image_result(result):
 
     raise RuntimeError("Unsupported Cloudflare image response format.")
 
-def generate_image(prompt, width, height, model, reference_images=None):
+
+def generate_image(
+    prompt: str,
+    width: int,
+    height: int,
+    model: str,
+    reference_images=None,
+) -> Image.Image:
     if not ACCOUNT_ID or not API_TOKEN:
         raise RuntimeError(
             "Missing CLOUDFLARE_ACCOUNT_ID or CLOUDFLARE_API_TOKEN in .env."
@@ -181,13 +180,14 @@ def generate_image(prompt, width, height, model, reference_images=None):
     )
 
     payload = {
-        "prompt": prompt
+        "prompt": prompt,
+        "width": width,
+        "height": height,
     }
-
 
     headers = {
         "Authorization": f"Bearer {API_TOKEN}",
-        "Content-Type": "application/json"
+        "Content-Type": "application/json",
     }
 
     for attempt in range(1, MAX_RETRIES + 1):
@@ -196,14 +196,13 @@ def generate_image(prompt, width, height, model, reference_images=None):
                 url,
                 headers=headers,
                 json=payload,
-                timeout=REQUEST_TIMEOUT
+                timeout=REQUEST_TIMEOUT,
             )
 
             if response.status_code == 400:
                 raise RuntimeError(
                     f"Cloudflare rejected the model/request (HTTP 400): "
-                    f"{response.text[:2000]}. Check model availability and "
-                    f"its input schema."
+                    f"{response.text[:2000]}"
                 )
 
             if response.status_code in (401, 403):
@@ -250,25 +249,24 @@ def generate_image(prompt, width, height, model, reference_images=None):
 # CHARACTER REFERENCES
 # --------------------------------------------------
 
-def get_character_signature(data, character):
+def get_character_signature(data: dict, character: dict) -> str:
     signature_data = {
         "id": character.get("id"),
         "name": character.get("name"),
         "visual_profile": character.get("visual_profile", ""),
         "consistency_rules": character.get("consistency_rules", ""),
         "reference_generation_prompt": character.get("reference_generation_prompt", ""),
-        "visual_style": data.get("visual_style", "")
+        "visual_style": data.get("visual_style", ""),
     }
 
     raw = json.dumps(signature_data, sort_keys=True, ensure_ascii=False)
     return hashlib.sha256(raw.encode("utf-8")).hexdigest()
 
 
-def build_reference_prompt(data, character):
-    settings, _ = get_image_settings(data)
+def build_reference_prompt(data: dict, character: dict) -> str:
     visual_style = data.get(
         "visual_style",
-        "Colorful cinematic 3D children's storybook animation"
+        "Colorful cinematic 3D children's storybook animation",
     )
 
     base_prompt = (
@@ -289,7 +287,7 @@ def build_reference_prompt(data, character):
     )[:MAX_PROMPT_LENGTH]
 
 
-def character_reference_is_valid(data, character, video_output):
+def character_reference_is_valid(data: dict, character: dict, video_output: Path) -> bool:
     image_path, metadata_path = get_character_paths(video_output, character)
 
     if not image_path.exists() or image_path.stat().st_size < 1000:
@@ -309,7 +307,7 @@ def character_reference_is_valid(data, character, video_output):
         return False
 
 
-def ensure_character_references(data, video_output, model):
+def ensure_character_references(data: dict, video_output: Path, model: str) -> dict:
     settings, _ = get_image_settings(data)
 
     if not settings.get("generate_character_references", True):
@@ -345,7 +343,7 @@ def ensure_character_references(data, video_output, model):
                 prompt=prompt,
                 width=REFERENCE_SIZE[0],
                 height=REFERENCE_SIZE[1],
-                model=model
+                model=model,
             )
             image.save(image_path, format="JPEG", quality=IMAGE_QUALITY, optimize=True)
 
@@ -354,7 +352,7 @@ def ensure_character_references(data, video_output, model):
                 "character_name": character.get("name", character_id),
                 "signature": get_character_signature(data, character),
                 "model": model,
-                "reference_image": image_path.name
+                "reference_image": image_path.name,
             }
             save_json(metadata_path, metadata)
 
@@ -363,8 +361,6 @@ def ensure_character_references(data, video_output, model):
 
         except Exception as exc:
             print(f"[ERROR] Character reference {character_id}: {exc}")
-            # Do not silently claim identity references were generated.
-            # Scene generation can still continue using written visual profiles.
 
     return references
 
@@ -373,7 +369,7 @@ def ensure_character_references(data, video_output, model):
 # SCENE PROMPTS AND REFERENCE SELECTION
 # --------------------------------------------------
 
-def get_character_descriptions(data, scene):
+def get_character_descriptions(data: dict, scene: dict):
     profiles = {
         character["id"]: character
         for character in data.get("characters", [])
@@ -401,14 +397,14 @@ def get_character_descriptions(data, scene):
     return descriptions
 
 
-def build_image_prompt(data, scene):
+def build_image_prompt(data: dict, scene: dict) -> str:
     scene_prompt = str(scene.get("image_prompt", "")).strip()
 
     scene_prompt = re.sub(
         r",?\s*(vertical\s*9:16|portrait)\s*composition",
         "",
         scene_prompt,
-        flags=re.IGNORECASE
+        flags=re.IGNORECASE,
     )
     scene_prompt = re.sub(r"\s+", " ", scene_prompt).strip(" ,")
 
@@ -423,7 +419,7 @@ def build_image_prompt(data, scene):
 
     visual_style = data.get(
         "visual_style",
-        "Colorful cinematic 3D children's storybook animation"
+        "Colorful cinematic 3D children's storybook animation",
     )
 
     settings, _ = get_image_settings(data)
@@ -431,7 +427,7 @@ def build_image_prompt(data, scene):
 
     style_text = (
         f"\nVISUAL STYLE: {visual_style}. "
-       "Maintain consistent character designs based on the detailed character descriptions. "
+        "Maintain consistent character designs based on the detailed character descriptions. "
         "Preserve each character's exact species, face, colors, proportions, "
         "eyes, accessories and distinctive features. "
         "Follow the scene's described action, emotion, location and camera framing. "
@@ -441,7 +437,7 @@ def build_image_prompt(data, scene):
 
     if no_text:
         style_text += "No text, no letters, no captions, no logos, no watermark."
-    # Keep prompts within the FLUX.1 Schnell 2048-character limit.
+
     max_chars = 2000
     fixed_text = character_text + style_text
     available = max(0, max_chars - len(fixed_text))
@@ -454,7 +450,7 @@ def build_image_prompt(data, scene):
     return (scene_prompt[:available] + fixed_text)[:max_chars]
 
 
-def get_scene_reference_images(data, scene, references):
+def get_scene_reference_images(data: dict, scene: dict, references: dict):
     settings, _ = get_image_settings(data)
 
     if not settings.get("use_character_references_in_scenes", True):
@@ -468,7 +464,7 @@ def get_scene_reference_images(data, scene, references):
 
     max_refs = min(
         MAX_REFERENCES_PER_SCENE,
-        int(settings.get("maximum_references_per_scene", MAX_REFERENCES_PER_SCENE))
+        int(settings.get("maximum_references_per_scene", MAX_REFERENCES_PER_SCENE)),
     )
 
     return [image_to_data_uri(path) for path in selected[:max_refs]]
@@ -478,8 +474,12 @@ def get_scene_reference_images(data, scene, references):
 # PROCESS ONE STORY
 # --------------------------------------------------
 
-def process_story(json_path):
+def process_story(json_path: Path, overwrite: bool = False) -> None:
     data = load_json(json_path)
+
+    if data.get("slides_generated", False) and not overwrite:
+        print(f"[SKIP] Slides already generated: {data.get('title', json_path.stem)}")
+        return
 
     video_id = data.get("video_id")
     if not video_id:
@@ -500,14 +500,13 @@ def process_story(json_path):
         print("[ERROR] No scenes found.")
         return
 
-    # Generate missing character references before scene images.
     references = ensure_character_references(data, video_output, model)
 
     for index, scene in enumerate(scenes, start=1):
         scene_id = get_scene_id(scene, index)
         image_path = get_image_path(video_output, scene, index)
 
-        if scene.get("image_generated") and image_path.exists():
+        if scene.get("image_generated") and image_path.exists() and not overwrite:
             print(f"[SKIP] Scene {scene_id}: Already generated")
             continue
 
@@ -525,7 +524,7 @@ def process_story(json_path):
             reference_images = get_scene_reference_images(
                 data,
                 scene,
-                references
+                references,
             )
 
             if reference_images:
@@ -539,20 +538,20 @@ def process_story(json_path):
                 width=width,
                 height=height,
                 model=model,
-                reference_images=reference_images
+                reference_images=reference_images,
             )
 
             fitted = ImageOps.fit(
                 image,
                 (width, height),
-                method=Image.Resampling.LANCZOS
+                method=Image.Resampling.LANCZOS,
             )
 
             fitted.save(
                 image_path,
                 format="JPEG",
                 quality=IMAGE_QUALITY,
-                optimize=True
+                optimize=True,
             )
 
             scene["image_generated"] = True
@@ -581,31 +580,53 @@ def process_story(json_path):
 # MAIN
 # --------------------------------------------------
 
-def story_has_pending_work(json_path):
-    data = load_json(json_path)
-    video_id = data.get("video_id")
+def find_pending_stories(overwrite: bool = False):
+    pending = []
 
-    if not video_id:
-        return False
+    for json_path in sorted(DATA_DIR.glob("*.json")):
+        data = load_json(json_path)
 
-    video_output = OUTPUT_DIR / video_id
-    scenes = data.get("scenes", [])
+        if data.get("slides_generated", False) and not overwrite:
+            print(f"[SKIP] Slides already generated: {json_path.name}")
+            continue
 
-    for index, scene in enumerate(scenes, start=1):
-        image_path = get_image_path(video_output, scene, index)
-        if not scene.get("image_generated", False) or not image_path.exists():
-            return True
+        pending.append(json_path)
 
-    settings, _ = get_image_settings(data)
-    if settings.get("generate_character_references", True):
-        for character in data.get("characters", []):
-            if not character_reference_is_valid(data, character, video_output):
-                return True
-
-    return False
+    return pending
 
 
-def main():
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        description="Generate story scene images using Cloudflare Workers AI."
+    )
+    parser.add_argument(
+        "--input",
+        help="Process a specific story JSON file.",
+    )
+    parser.add_argument(
+        "--limit",
+        "--max-stories",
+        dest="limit",
+        type=int,
+        default=DEFAULT_MAX_STORIES,
+        help="Maximum number of story JSONs to process per run (default: 1).",
+    )
+    parser.add_argument(
+        "--overwrite",
+        action="store_true",
+        help="Regenerate stories even if slides_generated is true.",
+    )
+    args = parser.parse_args()
+
+    if args.limit < 1:
+        parser.error("--limit must be at least 1.")
+
+    return args
+
+
+def main() -> None:
+    args = parse_args()
+
     if not ACCOUNT_ID or not API_TOKEN:
         raise RuntimeError(
             "Missing CLOUDFLARE_ACCOUNT_ID or CLOUDFLARE_API_TOKEN in .env."
@@ -614,34 +635,28 @@ def main():
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
-    json_files = sorted(DATA_DIR.glob("*.json"))
-    if not json_files:
-        print("[INFO] No JSON files found.")
-        return
-
-    pending_files = []
-
-    for json_path in json_files:
-        try:
-            if story_has_pending_work(json_path):
-                pending_files.append(json_path)
-        except Exception as exc:
-            print(f"[ERROR] {json_path.name}: {exc}")
-
-    selected_files = pending_files[:MAX_STORIES_PER_RUN]
-
-    if not selected_files:
-        print("[INFO] No pending stories found.")
-        return
+    if args.input:
+        json_path = Path(args.input)
+        if not json_path.is_absolute():
+            json_path = BASE_DIR / json_path
+        if not json_path.is_file():
+            raise FileNotFoundError(f"Story JSON not found: {json_path}")
+        selected_files = [json_path]
+    else:
+        pending_files = find_pending_stories(overwrite=args.overwrite)
+        if not pending_files:
+            print("[INFO] No pending stories found.")
+            return
+        selected_files = pending_files[: args.limit]
 
     print(
-        f"[INFO] Processing {len(selected_files)} stories "
-        f"(maximum {MAX_STORIES_PER_RUN} per run)."
+        f"[INFO] Processing {len(selected_files)} story/stories "
+        f"(limit: {args.limit})."
     )
 
     for json_path in selected_files:
         try:
-            process_story(json_path)
+            process_story(json_path, overwrite=args.overwrite)
         except Exception as exc:
             print(f"[ERROR] {json_path.name}: {exc}")
 
