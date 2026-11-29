@@ -39,36 +39,12 @@ jobs:
           pip install -r requirements.txt
 
       - name: Generate voiceovers
-        shell: bash
-        run: |
-          shopt -s nullglob
-          files=(data/kids_*.json)
-
-          if [ ${#files[@]} -eq 0 ]; then
-            echo "No story JSON files found."
-            exit 0
-          fi
-
-          echo "Found ${#files[@]} story files."
-
-          for file in "${files[@]}"; do
-            echo ""
-            echo "======================================"
-            echo "Processing: $file"
-            echo "======================================"
-
-            python scripts/voice_generator.py --input "$file"
-
-            echo ""
-            echo "Successfully processed one story. Stopping this run."
-            break
-          done
+        run: python scripts/voice_generator.py --auto --max-stories 1
 
       - name: Commit voiceovers and timing data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
           git add data/ output/
           git diff --cached --quiet || git commit -m "Generate story voiceovers"
           git push
