@@ -1,8 +1,9 @@
+
 name: YouTube Uploader (09:00 IST)
 
 on:
   schedule:
-    - cron: "30 14 * * *"
+    - cron: "30 3 * * *"
   workflow_dispatch:
 
 permissions:
