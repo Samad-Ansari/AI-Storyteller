@@ -1,0 +1,35 @@
+
+{
+  "voice_profiles": {
+    "andrew": {
+      "provider": "edge_tts",
+      "voice": "en-US-AndrewNeural",
+      "gender": "Male"
+    },
+    "ava": {
+      "provider": "edge_tts",
+      "voice": "en-US-AvaNeural",
+      "gender": "Female"
+    },
+    "brian": {
+      "provider": "edge_tts",
+      "voice": "en-US-BrianNeural",
+      "gender": "Male"
+    },
+    "emma": {
+      "provider": "edge_tts",
+      "voice": "en-US-EmmaNeural",
+      "gender": "Female"
+    },
+    "oliver": {
+      "provider": "edge_tts",
+      "voice": "en-US-OliverNeural",
+      "gender": "Male"
+    },
+    "roger": {
+      "provider": "edge_tts",
+      "voice": "en-US-RogerNeural",
+      "gender": "Male"
+    }
+  }
+}
