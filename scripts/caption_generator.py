@@ -14,7 +14,7 @@ MAX_STORIES_PER_RUN = 3
 MAX_WORDS_PER_CAPTION = 4
 MAX_CAPTION_DURATION = 2.5
 
-CAPTION_VERSION = "landscape-v2"
+CAPTION_VERSION = "landscape-bottom-v3"
 
 FONT_PREFERENCES = [
     "dejavu-sans-bold.ttf",

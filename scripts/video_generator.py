@@ -336,7 +336,7 @@ def generate_ass_file(caption_data, ass_path):
             f"Style: Caption,{font_name},{font_size},"
             f"{white},{white},{outline},&H66000000,"
             f"{bold},{italic},0,0,100,100,0,0,"
-            f"3,14,0,2,120,120,70,1"
+            f"3,14,0,2,120,120,120,1"
         ),
         "",
         "[Events]",
@@ -415,7 +415,7 @@ def generate_ass_file(caption_data, ass_path):
 
             script.append(
                 f"Dialogue: 0,{ass_time(start)},{ass_time(end)},"
-                f"Caption,,120,120,70,,{highlighted_text}"
+                f"Caption,,120,120,120,,{highlighted_text}"
             )
 
     ass_path.parent.mkdir(parents=True, exist_ok=True)

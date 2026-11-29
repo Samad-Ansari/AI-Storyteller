@@ -19,7 +19,7 @@ OUTPUT_DIR = BASE_DIR / "output"
 CONFIG_DIR = BASE_DIR / "config"
 
 CLIENT_SECRET_FILE = CONFIG_DIR / "client_secret.json"
-TOKEN_FILE = CONFIG_DIR / "coldcase_token.json"
+TOKEN_FILE = CONFIG_DIR / "storyteller_token.json"
 
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
 
