@@ -21,24 +21,24 @@
     },
     "leo_young": {
       "provider": "edge_tts",
-      "voice": "en-US-AndrewNeural",
-      "rate": "+0%",
-      "pitch": "+3Hz",
-      "direction": "Natural, warm, friendly male character voice. Curious, playful, brave and enthusiastic."
+      "voice": "en-US-EmmaNeural",
+      "rate": "-8%",
+      "pitch": "+2Hz",
+      "direction": "Use the same warm female voice. Express Pip's dialogue with curiosity, excitement, playfulness and natural enthusiasm."
     },
     "twinkle_bright": {
       "provider": "edge_tts",
-      "voice": "en-US-AvaNeural",
-      "rate": "-3%",
-      "pitch": "+4Hz",
-      "direction": "Soft, sweet, expressive female character voice. Gentle, hopeful, innocent and slightly playful."
+      "voice": "en-US-EmmaNeural",
+      "rate": "-8%",
+      "pitch": "+2Hz",
+      "direction": "Use the same warm female voice. Express Mimi's dialogue with kindness, sweetness, gentleness and encouragement."
     },
     "oliver_old_male": {
       "provider": "edge_tts",
-      "voice": "en-US-BrianNeural",
-      "rate": "-12%",
-      "pitch": "-8Hz",
-      "direction": "Warm, calm, friendly, mature male voice. Speaks gently and naturally, like a wise old owl."
+      "voice": "en-US-EmmaNeural",
+      "rate": "-8%",
+      "pitch": "+2Hz",
+      "direction": "Use the same warm female voice. Express Grandpa Wally's dialogue with wisdom, calmness, reassurance and affection."
     }
   },
   "characters": [
