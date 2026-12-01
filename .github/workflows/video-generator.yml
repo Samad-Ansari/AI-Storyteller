@@ -1,9 +1,7 @@
 
-name: Video Generator (07:00 IST)
+name: Video Generator (API Trigger)
 
 on:
-  schedule:
-    - cron: "30 1 * * *"
   workflow_dispatch:
 
 permissions:
@@ -38,37 +36,8 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Generate one pending video
-        shell: bash
-        run: |
-          shopt -s nullglob
-          files=(data/kids_*.json)
-
-          selected_file=""
-
-          for file in "${files[@]}"; do
-            if python - "$file" <<'PY'
-          import json
-          import sys
-
-          with open(sys.argv[1], encoding="utf-8") as f:
-              story = json.load(f)
-
-          sys.exit(0 if not story.get("video_generated", False) else 1)
-          PY
-            then
-              selected_file="$file"
-              break
-            fi
-          done
-
-          if [ -z "$selected_file" ]; then
-            echo "No pending videos found."
-            exit 0
-          fi
-
-          echo "Processing: $selected_file"
-          python scripts/video_generator.py --input "$selected_file"
+      - name: Generate video
+        run: python scripts/video_generator.py
 
       - name: Commit generated videos and JSON
         run: |

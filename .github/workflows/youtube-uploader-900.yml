@@ -1,9 +1,7 @@
 
-name: YouTube Uploader (09:00 IST)
+name: YouTube Uploader (API Trigger)
 
 on:
-  schedule:
-    - cron: "30 3 * * *"
   workflow_dispatch:
 
 permissions:
