@@ -282,10 +282,13 @@ def find_pending_stories() -> list[Path]:
 
     for file in sorted(DATA_DIR.glob("kids_*.json")):
         story = load_story(file)
-        
-        if story.get("voiceover_generated", False):
-            print(f"[SKIP] Already generated: {file.name}")
+
+        if(story.get("vidoe_id") != "kids_001_leo_magical_star"):
             continue
+
+        # if story.get("voiceover_generated", False):
+        #     print(f"[SKIP] Already generated: {file.name}")
+        #     continue
 
         pending.append(file)
 

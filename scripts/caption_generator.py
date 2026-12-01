@@ -1,8 +1,7 @@
-
 import json
 import random
+import re
 import sys
-
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -10,35 +9,58 @@ DATA_DIR = BASE_DIR / "data"
 OUTPUT_DIR = BASE_DIR / "output"
 FONTS_DIR = BASE_DIR / "fonts"
 
-MAX_STORIES_PER_RUN = 3
-MAX_WORDS_PER_CAPTION = 4
-MAX_CAPTION_DURATION = 2.5
-
-CAPTION_VERSION = "landscape-bottom-v3"
-
-FONT_PREFERENCES = [
-    "dejavu-sans-bold.ttf",
-    "Blankit-8MW2B.ttf",
-    "Cintaly-Eazdl.ttf",
-    "PoemLettersSerifRegular-lgggX.ttf"
-]
+MIN_WORDS_PER_CAPTION = 5
+MAX_WORDS_PER_CAPTION = 7
+MAX_CAPTION_DURATION = 4.6
 
 CAPTION_STYLES = {
-    "clean": {
-        "font_size": 60,
-        "bold": True,
-        "italic": False
+    "cloud_pill": {
+        "style_type": "cloud_pill",
+        "font_size": 74,
+        "text_color": "#FFFFFF",
+        "stroke_color": "#5C4D7D",
+        "stroke_width": 5,
+        "shadow_color": "#3D345B",
+        "shadow_offset": [0, 5],
+        "pill_fill": "#DFF3FF",
+        "pill_border": "#C8B6FF",
+        "pill_border_width": 6,
+        "pill_opacity": 0.92,
+        "y_ratio": 0.78,
+        "fade_in_sec": 0.25,
+        "fade_out_sec": 0.16,
+        "float_px": 10,
+        "float_hz": 1.1,
     },
-    "large": {
-        "font_size": 66,
-        "bold": True,
-        "italic": False
+    "pastel_candy": {
+        "style_type": "pastel_candy",
+        "font_size": 80,
+        "word_colors": ["#FFAFCC", "#B7E4C7", "#A2D2FF", "#FDE4CF"],
+        "stroke_color": "#FFFFFF",
+        "stroke_width": 11,
+        "shadow_color": "#3D2645",
+        "shadow_offset": [0, 6],
+        "y_ratio": 0.78,
+        "fade_in_sec": 0.22,
+        "fade_out_sec": 0.15,
+        "float_px": 11,
+        "float_hz": 1.3,
     },
-    "compact": {
-        "font_size": 54,
-        "bold": True,
-        "italic": False
-    }
+    "karaoke_bounce": {
+        "style_type": "karaoke_bounce",
+        "font_size": 80,
+        "text_color": "#FFFFFF",
+        "active_color": "#FF9F1C",
+        "stroke_color": "#1B4332",
+        "stroke_width": 10,
+        "shadow_color": "#081C15",
+        "shadow_offset": [0, 6],
+        "y_ratio": 0.78,
+        "fade_in_sec": 0.20,
+        "fade_out_sec": 0.15,
+        "float_px": 10,
+        "float_hz": 1.4,
+    },
 }
 
 
@@ -50,51 +72,50 @@ def load_json(path):
 def save_json(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
     temp_path = path.with_suffix(".tmp")
-
     with open(temp_path, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
-
     temp_path.replace(path)
 
 
-def select_font():
-    for filename in FONT_PREFERENCES:
-        path = FONTS_DIR / filename
+def clean_word(word):
+    return re.sub(r"\s+", " ", str(word)).strip()
 
-        if path.exists():
-            return path
 
-    available = list(FONTS_DIR.glob("*.ttf"))
-
-    if available:
-        return random.choice(available)
-
-    raise FileNotFoundError(
-        f"No TTF fonts found in {FONTS_DIR}"
+def format_kids_text(text):
+    cleaned = clean_word(text)
+    return " ".join(
+        part.upper() if part.isupper() and len(part) > 1 else part.capitalize()
+        for part in cleaned.split(" ")
+        if part
     )
 
 
-def select_style():
-    name = random.choice(list(CAPTION_STYLES))
+def select_font():
+    available = sorted(FONTS_DIR.glob("*.ttf"))
+    if available:
+        return random.choice(available)
 
-    return name, CAPTION_STYLES[name].copy()
+    raise FileNotFoundError(f"No TTF fonts found in {FONTS_DIR}")
 
+
+def select_style(preferred=None):
+    if preferred in CAPTION_STYLES:
+        name = preferred
+    else:
+        name = random.choice(list(CAPTION_STYLES))
+    return name, json.loads(json.dumps(CAPTION_STYLES[name]))
 
 
 def load_word_timings(path):
     timings = load_json(path)
-
     if not isinstance(timings, list):
         raise ValueError("timing.json must contain a list.")
 
     words = []
-
     for item in timings:
         if not isinstance(item, dict):
             continue
-
-        word = str(item.get("text", item.get("word", ""))).strip()
-
+        word = clean_word(item.get("text", item.get("word", "")))
         try:
             start = float(item["start"])
             end = float(item["end"])
@@ -102,117 +123,97 @@ def load_word_timings(path):
             continue
 
         if word and start >= 0 and end > start:
-            words.append({
-                "text": word,
-                "start": start,
-                "end": end
-            })
+            words.append({"text": word, "start": start, "end": end})
 
-    words.sort(key=lambda item: item["start"])
-
+    words.sort(key=lambda w: w["start"])
     if not words:
         raise ValueError("No valid word timings found.")
-
     return words
 
 
-def create_caption(words):
-    phrase = " ".join(item["text"] for item in words)
+def create_caption(words, style, word_offset=0):
+    word_colors = style.get("word_colors", [])
+    is_candy = style.get("style_type") == "pastel_candy" and bool(word_colors)
+
+    formatted_words = []
+    for idx, item in enumerate(words):
+        entry = {
+            "text": format_kids_text(item["text"]),
+            "start": round(item["start"], 3),
+            "end": round(item["end"], 3),
+        }
+        if is_candy:
+            entry["color"] = word_colors[(word_offset + idx) % len(word_colors)]
+        formatted_words.append(entry)
 
     return {
         "start": round(words[0]["start"], 3),
         "end": round(words[-1]["end"], 3),
-        "text": phrase.upper(),
-        "words": [
-            {
-                "text": item["text"],
-                "start": round(item["start"], 3),
-                "end": round(item["end"], 3)
-            }
-            for item in words
-        ]
+        "text": " ".join(w["text"] for w in formatted_words),
+        "words": formatted_words,
     }
 
+MIN_WORDS_PER_CAPTION = 5
+MAX_WORDS_PER_CAPTION = 7
+MAX_CAPTION_DURATION = 5.0
 
-def build_captions(words):
+
+def build_captions(words, style):
     captions = []
     current = []
+    offset = 0
 
     for index, item in enumerate(words):
         current.append(item)
-
-        next_word = (
-            words[index + 1]
-            if index + 1 < len(words)
-            else None
-        )
-
+        next_word = words[index + 1] if index + 1 < len(words) else None
         duration = current[-1]["end"] - current[0]["start"]
 
-        sentence_end = current[-1]["text"].endswith(
-            (".", "?", "!", ";", ":")
-        )
-
+        has_min_words = len(current) >= MIN_WORDS_PER_CAPTION
+        sentence_end = has_min_words and current[-1]["text"].endswith((".", "?", "!", ";", ":"))
         word_limit = len(current) >= MAX_WORDS_PER_CAPTION
-
-        duration_limit = (
+        duration_limit = has_min_words and (
             duration >= MAX_CAPTION_DURATION
             or (
-                next_word
-                and next_word["end"] - current[0]["start"]
-                > MAX_CAPTION_DURATION
+                next_word is not None
+                and next_word["end"] - current[0]["start"] > MAX_CAPTION_DURATION
             )
         )
 
-        if (
-            sentence_end
-            or word_limit
-            or duration_limit
-            or next_word is None
-        ):
-            captions.append(create_caption(current))
+        if sentence_end or word_limit or duration_limit or next_word is None:
+            captions.append(create_caption(current, style=style, word_offset=offset))
+            offset += len(current)
             current = []
 
     return captions
-
-
-def generate_caption_data(video_id):
+def generate_caption_data(video_id, preferred_style=None):
     story_dir = OUTPUT_DIR / video_id
     timing_path = story_dir / "timing.json"
     caption_path = story_dir / "captions.json"
 
     if not timing_path.exists():
-        raise FileNotFoundError(
-            f"Missing timing file: {timing_path}"
-        )
+        raise FileNotFoundError(f"Missing timing file: {timing_path}")
 
     words = load_word_timings(timing_path)
-
     font_path = select_font()
-    style_name, style = select_style()
-
-    captions = build_captions(words)
+    style_name, style = select_style(preferred=preferred_style)
+    captions = build_captions(words, style=style)
 
     if not captions:
         raise ValueError("No captions generated.")
 
     result = {
         "video_id": video_id,
-        "format_version": CAPTION_VERSION,
-        "width": 1920,
-        "height": 1080,
         "style_name": style_name,
         "font": {
             "filename": font_path.name,
-            "path": str(font_path.resolve())
+            "path": str(font_path.resolve()),
         },
         "style": style,
         "caption_count": len(captions),
-        "captions": captions
+        "captions": captions,
     }
 
     save_json(caption_path, result)
-
     return result
 
 
@@ -225,8 +226,8 @@ def process_story(json_path):
         return
 
     try:
-        result = generate_caption_data(video_id)
-
+        preferred = data.get("caption_style")
+        result = generate_caption_data(video_id, preferred_style=preferred)
         data["captions_generated"] = True
         save_json(json_path, data)
 
@@ -234,21 +235,14 @@ def process_story(json_path):
         print(f"[STYLE] {result['style_name']}")
         print(f"[FONT] {result['font']['filename']}")
         print(f"[CAPTIONS] {result['caption_count']}")
-
     except Exception as e:
         data["captions_generated"] = False
         save_json(json_path, data)
-
         print(f"[ERROR] {json_path.name}: {e}")
 
 
 def main(filename=None):
-    json_files = (
-        [DATA_DIR / filename]
-        if filename
-        else sorted(DATA_DIR.glob("*.json"))
-    )
-
+    json_files = [DATA_DIR / filename] if filename else sorted(DATA_DIR.glob("*.json"))
     pending = []
 
     for path in json_files:
@@ -259,41 +253,27 @@ def main(filename=None):
         try:
             data = load_json(path)
             video_id = data.get("video_id", path.stem)
-
             if not data.get("voiceover_generated"):
                 continue
 
             caption_path = OUTPUT_DIR / video_id / "captions.json"
-
             if caption_path.exists():
-                caption_data = load_json(caption_path)
-
-                if (
-                    data.get("captions_generated")
-                    and caption_data.get("format_version")
-                    == CAPTION_VERSION
-                ):
+                cap = load_json(caption_path)
+                if data.get("captions_generated") and cap.get("style_name") in CAPTION_STYLES:
                     continue
 
             pending.append(path)
-
         except Exception as e:
             print(f"[ERROR] {path.name}: {e}")
 
     selected = pending[:MAX_STORIES_PER_RUN]
-
     if not selected:
         print("[INFO] No stories waiting for captions.")
         return
 
-    print(
-        f"Processing {len(selected)} stories "
-        f"(maximum {MAX_STORIES_PER_RUN})."
-    )
-
+    print(f"Processing {len(selected)} stories (maximum {MAX_STORIES_PER_RUN}).")
     for path in selected:
         process_story(path)
-
     print("\nCaption generation completed.")
 
 

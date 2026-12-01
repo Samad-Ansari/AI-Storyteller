@@ -1,0 +1,345 @@
+{
+  "video_id": "kids_010_wonderful_birds_and_their_features",
+  "title": "Wonderful Birds! Learn About 15 Birds | Kids Nature Learning",
+  "description": "Discover parrots, owls, penguins, flamingos and more, and learn how birds use their beaks, wings and feet.",
+  "category": "kids_learning",
+  "language": "en-US",
+  "aspect_ratio": "16:9",
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "captions_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "visual_style": "Colorful cinematic 3D children's storybook animation",
+  "voice_profiles": {
+    "narrator_female": {
+      "provider": "edge_tts",
+      "voice": "en-US-EmmaNeural",
+      "rate": "-8%",
+      "pitch": "+2Hz",
+      "direction": "Warm, expressive, friendly female storyteller. Clear educational pronunciation, gentle enthusiasm, natural pauses after each fact."
+    }
+  },
+  "characters": [
+    {
+      "id": "narrator_guide",
+      "name": "Sunny",
+      "visual_profile": "Sunny is a friendly little golden-yellow star character with a soft rounded shape, two bright eyes, a small smile and tiny glowing points.",
+      "consistency_rules": "Keep Sunny the same small golden-yellow smiling star with two eyes and a gentle glow. Never add text or letters to the character.",
+      "personality": "Cheerful, patient, curious and encouraging.",
+      "voice_profile_id": "narrator_female",
+      "reference_generation_prompt": "Full-body character reference of Sunny, a friendly small golden-yellow star with a soft rounded shape, two bright eyes, a small smile and tiny glowing points, colorful cinematic 3D children's storybook animation, simple softly lit background."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "image_generated": false,
+      "image_prompt": "Sunny standing in a leafy garden as birds fly across the morning sky, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Good morning, bird watchers! Let's learn about birds, their feathers, beaks, feet and the places they live.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 2,
+      "image_generated": false,
+      "image_prompt": "A colorful green and red parrot perched on a branch, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Parrots have strong curved beaks. Many parrots are clever and can copy sounds.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 3,
+      "image_generated": false,
+      "image_prompt": "A peacock displaying its beautiful fan-shaped tail, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "A peacock is famous for its colorful tail feathers, which it spreads like a fan.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 4,
+      "image_generated": false,
+      "image_prompt": "A brown owl perched on a branch beneath the moon, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Owls have large eyes and excellent hearing. Many owls are active at night.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 5,
+      "image_generated": false,
+      "image_prompt": "A majestic eagle soaring high above a mountain valley, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Eagles are powerful birds of prey. They use sharp eyesight to spot food from far away.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 6,
+      "image_generated": false,
+      "image_prompt": "A group of penguins waddling across snowy ground, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Penguins are birds, but they cannot fly. Their flippers help them swim.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 7,
+      "image_generated": false,
+      "image_prompt": "Pink flamingos standing in shallow blue water, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Flamingos often stand on one leg. Their pink color comes from pigments in their food.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 8,
+      "image_generated": false,
+      "image_prompt": "A tiny hummingbird hovering beside a bright flower, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Hummingbirds can hover in the air while drinking nectar from flowers.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 9,
+      "image_generated": false,
+      "image_prompt": "A woodpecker clinging to a tree trunk, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Woodpeckers use strong beaks to tap tree trunks while searching for insects.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 10,
+      "image_generated": false,
+      "image_prompt": "A mother duck swimming with ducklings in a pond, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Ducks have webbed feet that help them paddle through water.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 11,
+      "image_generated": false,
+      "image_prompt": "A graceful white swan gliding across a calm lake, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Swans have long curved necks and strong webbed feet.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 12,
+      "image_generated": false,
+      "image_prompt": "An ostrich walking across a grassy open plain, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The ostrich is the largest living bird. It cannot fly, but it can run very fast.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 13,
+      "image_generated": false,
+      "image_prompt": "A bright kingfisher perched above a clear stream, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Kingfishers have long pointed beaks that help them catch fish.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 14,
+      "image_generated": false,
+      "image_prompt": "A clever black crow holding a small twig, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Crows are very intelligent birds. They can solve problems and remember faces.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 15,
+      "image_generated": false,
+      "image_prompt": "A small brown sparrow perched near a garden fence, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Sparrows are small birds often seen near homes and gardens.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 16,
+      "image_generated": false,
+      "image_prompt": "A bird sitting in a carefully built nest with chicks, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Many birds build nests to protect their eggs and keep their chicks safe.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 17,
+      "image_generated": false,
+      "image_prompt": "Different birds flying across a wide sky above forest, pond and mountain habitats, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Birds have different shapes and sizes. Some swim, some run and some soar high in the sky.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 18,
+      "image_generated": false,
+      "image_prompt": "Sunny quietly watching birds from a garden path with binoculars, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Watch birds gently from a distance. Keep trees and gardens healthy so birds can find food and shelter.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    }
+  ],
+  "image_generation": {
+    "provider": "cloudflare",
+    "model": "@cf/black-forest-labs/flux-1-schnell",
+    "generate_character_references": false,
+    "reuse_character_references": false,
+    "regenerate_references_on_profile_change": false,
+    "use_character_references_in_scenes": false,
+    "maximum_references_per_scene": 8,
+    "maintain_character_identity": false,
+    "maintain_visual_style": false,
+    "follow_scene_actions": false,
+    "no_text": true,
+    "no_watermark": true,
+    "composition": "Follow the top-level aspect_ratio value for every generated image.",
+    "reference_image_quality": "high",
+    "scene_image_quality": "high"
+  },
+  "timing_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

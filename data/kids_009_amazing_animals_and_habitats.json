@@ -1,0 +1,345 @@
+{
+  "video_id": "kids_009_amazing_animals_and_habitats",
+  "title": "Amazing Animals! Learn About 15 Animals and Their Homes",
+  "description": "Meet elephants, giraffes, lions, pandas, dolphins and more while learning simple facts about animals and habitats.",
+  "category": "kids_learning",
+  "language": "en-US",
+  "aspect_ratio": "16:9",
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "captions_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "visual_style": "Colorful cinematic 3D children's storybook animation",
+  "voice_profiles": {
+    "narrator_female": {
+      "provider": "edge_tts",
+      "voice": "en-US-EmmaNeural",
+      "rate": "-8%",
+      "pitch": "+2Hz",
+      "direction": "Warm, expressive, friendly female storyteller. Clear educational pronunciation, gentle enthusiasm, natural pauses after each fact."
+    }
+  },
+  "characters": [
+    {
+      "id": "narrator_guide",
+      "name": "Sunny",
+      "visual_profile": "Sunny is a friendly little golden-yellow star character with a soft rounded shape, two bright eyes, a small smile and tiny glowing points.",
+      "consistency_rules": "Keep Sunny the same small golden-yellow smiling star with two eyes and a gentle glow. Never add text or letters to the character.",
+      "personality": "Cheerful, patient, curious and encouraging.",
+      "voice_profile_id": "narrator_female",
+      "reference_generation_prompt": "Full-body character reference of Sunny, a friendly small golden-yellow star with a soft rounded shape, two bright eyes, a small smile and tiny glowing points, colorful cinematic 3D children's storybook animation, simple softly lit background."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "image_generated": false,
+      "image_prompt": "Sunny standing in a sunny wildlife park with distant trees and hills, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Welcome, animal explorers! Today we will meet amazing animals and learn one special fact about each.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 2,
+      "image_generated": false,
+      "image_prompt": "A gentle elephant with a baby elephant walking across a grassy savanna, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Elephants are the largest land animals. They use their long trunks to smell, drink and pick things up.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 3,
+      "image_generated": false,
+      "image_prompt": "A tall giraffe reaching leaves from a tree, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Giraffes have very long necks that help them reach leaves high in trees.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 4,
+      "image_generated": false,
+      "image_prompt": "A lion resting with a lion cub in golden grass, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Lions are big cats. They live in groups called prides.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 5,
+      "image_generated": false,
+      "image_prompt": "A tiger walking through a lush green forest, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Tigers have orange fur with dark stripes. Every tiger's stripe pattern is unique.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 6,
+      "image_generated": false,
+      "image_prompt": "A playful monkey swinging between safe tree branches, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Many monkeys use their hands and feet to climb trees. Some eat fruit, leaves and insects.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 7,
+      "image_generated": false,
+      "image_prompt": "A giant panda sitting and eating bamboo, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Giant pandas eat mostly bamboo. They have strong jaws for chewing tough bamboo stems.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 8,
+      "image_generated": false,
+      "image_prompt": "A kangaroo with a joey peeking from its pouch, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Kangaroos hop using their strong back legs. A baby kangaroo is called a joey.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 9,
+      "image_generated": false,
+      "image_prompt": "A group of zebras grazing together on a plain, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Zebras have black and white stripes. Their stripes help each zebra look different.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 10,
+      "image_generated": false,
+      "image_prompt": "A brown bear catching a fish in a river, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Bears have a strong sense of smell. Different bears eat different foods.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 11,
+      "image_generated": false,
+      "image_prompt": "A dolphin leaping above clear ocean water, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Dolphins are mammals, not fish. They breathe air through a blowhole.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 12,
+      "image_generated": false,
+      "image_prompt": "A rabbit nibbling a leafy plant in a meadow, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Rabbits have long ears and powerful back legs. They can hop very quickly.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 13,
+      "image_generated": false,
+      "image_prompt": "A red fox standing in a woodland clearing, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Foxes have sharp senses and bushy tails. They can live in forests, grasslands and cities.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 14,
+      "image_generated": false,
+      "image_prompt": "A camel walking across a sunny desert, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Camels are well adapted to dry places. Their humps store fat, not water.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 15,
+      "image_generated": false,
+      "image_prompt": "A green frog sitting on a lily pad, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Frogs are amphibians. Many begin life as tadpoles in water.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 16,
+      "image_generated": false,
+      "image_prompt": "A koala resting in the fork of an eucalyptus tree, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Koalas are marsupials and spend much of their time resting in eucalyptus trees.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 17,
+      "image_generated": false,
+      "image_prompt": "Sunny looking at a peaceful landscape where several different animals are visible at a safe distance, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Animals live in many habitats: forests, grasslands, deserts, rivers and oceans.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 18,
+      "image_generated": false,
+      "image_prompt": "Sunny beside a wildlife ranger observing animals from far away, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "We can protect animals by respecting their homes, never teasing wildlife and keeping nature clean. Great learning!",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    }
+  ],
+  "image_generation": {
+    "provider": "cloudflare",
+    "model": "@cf/black-forest-labs/flux-1-schnell",
+    "generate_character_references": false,
+    "reuse_character_references": false,
+    "regenerate_references_on_profile_change": false,
+    "use_character_references_in_scenes": false,
+    "maximum_references_per_scene": 8,
+    "maintain_character_identity": false,
+    "maintain_visual_style": false,
+    "follow_scene_actions": false,
+    "no_text": true,
+    "no_watermark": true,
+    "composition": "Follow the top-level aspect_ratio value for every generated image.",
+    "reference_image_quality": "high",
+    "scene_image_quality": "high"
+  },
+  "timing_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

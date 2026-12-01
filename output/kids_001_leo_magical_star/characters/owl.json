@@ -1,7 +1,0 @@
-{
-  "character_id": "owl",
-  "character_name": "Oliver",
-  "signature": "37afd3d16b95a62b7518e48398f14bac5ca1c2d767106633354c7d4edea92b71",
-  "model": "@cf/black-forest-labs/flux-1-schnell",
-  "reference_image": "owl.jpg"
-}

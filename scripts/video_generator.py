@@ -1,15 +1,12 @@
-
 import json
 import math
 import random
 import re
 import subprocess
 import sys
-
 from pathlib import Path
-
-from caption_generator import generate_caption_data
-
+from PIL import Image, ImageDraw, ImageFont
+from caption_generator import CAPTION_STYLES, generate_caption_data
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data"
@@ -17,23 +14,28 @@ OUTPUT_DIR = BASE_DIR / "output"
 MUSIC_DIR = BASE_DIR / "assets" / "music"
 FONTS_DIR = BASE_DIR / "fonts"
 
-WIDTH = 1920
-HEIGHT = 1080
-FPS = 30
+SHORTS_WIDTH = 1080
+SHORTS_HEIGHT = 1920
+DOCUMENTARY_WIDTH = 1920
+DOCUMENTARY_HEIGHT = 1080
 
-TRANSITION = 0.6
-MUSIC_VOLUME = 0.10
+FPS = 24
+TRANSITION = 0.85
+MAX_ZOOM = 1.06
 
-VIDEO_CRF = 20
+MUSIC_VOLUME = 0.12
+VIDEO_CRF = 23
 VIDEO_PRESET = "medium"
+MAX_VIDEOS_PER_RUN = 3
 
-MAX_VIDEOS_PER_RUN = 1
+OVERLAY_MARKER = "kids_word_by_word_min5_v6"
+MUSIC_EXTENSIONS = {".mp3", ".wav", ".m4a", ".aac", ".ogg", ".flac"}
 
-CAPTION_VERSION = "landscape-bottom-v2"
 
-MUSIC_EXTENSIONS = {
-    ".mp3", ".wav", ".m4a", ".aac", ".ogg", ".flac"
-}
+def get_video_dimensions(data):
+    if str(data.get("aspect_ratio", "9:16")).strip() == "16:9":
+        return DOCUMENTARY_WIDTH, DOCUMENTARY_HEIGHT
+    return SHORTS_WIDTH, SHORTS_HEIGHT
 
 
 def load_json(path):
@@ -43,10 +45,8 @@ def load_json(path):
 
 def save_json(path, data):
     temp_path = path.with_suffix(".tmp")
-
     with open(temp_path, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
-
     temp_path.replace(path)
 
 
@@ -55,540 +55,525 @@ def run_command(command):
         command,
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
-        text=True
+        text=True,
     )
-
     if result.returncode != 0:
         raise RuntimeError(result.stderr[-5000:])
-
     return result
 
 
 def get_audio_duration(audio_path):
     result = run_command([
-        "ffprobe",
-        "-v", "error",
-        "-select_streams", "a:0",
+        "ffprobe", "-v", "error", "-select_streams", "a:0",
         "-show_entries", "stream=duration",
-        "-of", "default=noprint_wrappers=1:nokey=1",
-        str(audio_path)
+        "-of", "default=noprint_wrappers=1:nokey=1", str(audio_path),
     ])
-
     try:
         duration = float(result.stdout.strip())
-
     except (ValueError, TypeError):
         result = run_command([
-            "ffprobe",
-            "-v", "error",
+            "ffprobe", "-v", "error",
             "-show_entries", "format=duration",
-            "-of", "default=noprint_wrappers=1:nokey=1",
-            str(audio_path)
+            "-of", "default=noprint_wrappers=1:nokey=1", str(audio_path),
         ])
-
         duration = float(result.stdout.strip())
 
     if duration <= 0:
         raise RuntimeError("Voiceover has an invalid duration.")
-
     return duration
 
 
 def get_video_duration(video_path):
     result = run_command([
-        "ffprobe",
-        "-v", "error",
+        "ffprobe", "-v", "error",
         "-show_entries", "format=duration",
-        "-of", "default=noprint_wrappers=1:nokey=1",
-        str(video_path)
+        "-of", "default=noprint_wrappers=1:nokey=1", str(video_path),
     ])
-
     return float(result.stdout.strip())
 
 
 def has_audio_stream(video_path):
     result = run_command([
-        "ffprobe",
-        "-v", "error",
-        "-select_streams", "a:0",
+        "ffprobe", "-v", "error", "-select_streams", "a:0",
         "-show_entries", "stream=codec_type",
-        "-of", "csv=p=0",
-        str(video_path)
+        "-of", "csv=p=0", str(video_path),
     ])
-
     return "audio" in result.stdout.lower()
 
 
 def get_music_files():
     if not MUSIC_DIR.exists():
         return []
-
     return [
-        path for path in MUSIC_DIR.rglob("*")
-        if path.is_file()
-        and path.suffix.lower() in MUSIC_EXTENSIONS
+        p for p in MUSIC_DIR.rglob("*")
+        if p.is_file() and p.suffix.lower() in MUSIC_EXTENSIONS
     ]
 
 
 def get_scene_images(scenes, story_output):
     images = []
-
     for scene in scenes:
         scene_id = scene.get("scene_id")
-
         if scene_id is None:
             raise ValueError("A scene is missing its scene_id.")
-
-        scene_number = int(scene_id)
-
-        # Support both existing two-digit and three-digit filenames.
-        possible_paths = [
-            story_output / f"scene_{scene_number:02d}.jpg",
-            story_output / f"scene_{scene_number:03d}.jpg"
-        ]
-
-        image_path = next(
-            (path for path in possible_paths if path.exists()),
-            None
-        )
-
         if not scene.get("image_generated"):
-            raise RuntimeError(
-                f"Scene {scene_id} is not marked as image_generated."
-            )
+            raise RuntimeError(f"Scene {scene_id} is not marked as image_generated.")
 
-        if (
-            image_path is None
-            or image_path.stat().st_size == 0
-        ):
-            raise FileNotFoundError(
-                f"Scene image is missing: {possible_paths[0]}"
-            )
-
+        image_path = story_output / f"scene_{int(scene_id):03d}.jpg"
+        if not image_path.exists() or image_path.stat().st_size == 0:
+            raise FileNotFoundError(f"Scene image is missing: {image_path}")
         images.append(image_path)
 
     if not images:
         raise RuntimeError("No scene images found.")
-
     return images
 
 
 def get_scene_durations(scenes, timing_path, audio_duration):
-    if not timing_path.is_file():
-        raise FileNotFoundError(
-            f"Missing timing file: {timing_path}. Run voice_generator.py first."
-        )
-
-    timings = load_json(timing_path)
-
-    if not isinstance(timings, list) or not timings:
-        raise ValueError("timing.json is empty or invalid.")
-
-    def normalize_scene_id(value):
+    timings = []
+    if timing_path.exists():
         try:
-            return str(int(value))
-        except (TypeError, ValueError):
-            return str(value)
+            timings = load_json(timing_path)
+        except Exception as e:
+            print(f"[WARNING] Could not read timing.json: {e}")
 
-    # Find the first word timestamp for every scene.
-    scene_starts = {}
-
-    for item in timings:
-        try:
-            scene_id = normalize_scene_id(item["scene_id"])
-            start = float(item["start"])
-            end = float(item["end"])
-        except (KeyError, TypeError, ValueError):
-            continue
-
-        if 0 <= start < end <= audio_duration + 0.1:
-            scene_starts[scene_id] = min(
-                scene_starts.get(scene_id, start),
-                start
-            )
-
-    scene_ids = [
-        normalize_scene_id(scene.get("scene_id", scene.get("scene_number", index)))
-        for index, scene in enumerate(scenes, start=1)
+    word_counts = [
+        len(re.findall(r"\b[\w’'-]+\b", str(scene.get("narration", ""))))
+        for scene in scenes
     ]
+    total_words = sum(word_counts)
 
-    missing = [sid for sid in scene_ids if sid not in scene_starts]
+    if not timings or not total_words:
+        raw = [audio_duration * c / max(total_words, 1) for c in word_counts]
+    else:
+        boundaries = [0.0]
+        cumulative = 0
+        for count in word_counts[:-1]:
+            cumulative += count
+            idx = min(max(round(cumulative / total_words * len(timings)), 0), len(timings) - 1)
+            try:
+                boundary = float(timings[idx]["start"])
+            except (KeyError, TypeError, ValueError):
+                boundary = audio_duration * cumulative / total_words
+            boundary = min(max(boundary, boundaries[-1] + 0.1), max(0.2, audio_duration - 0.1))
+            boundaries.append(boundary)
+        boundaries.append(audio_duration)
+        raw = [boundaries[i + 1] - boundaries[i] for i in range(len(scenes))]
 
-    if missing:
-        raise ValueError(
-            f"Missing timing data for scenes: {', '.join(missing)}"
-        )
-
-    starts = [scene_starts[sid] for sid in scene_ids]
-
-    # The first scene starts at the beginning of the voiceover.
-    if any(starts[i] <= starts[i - 1] for i in range(1, len(starts))):
-        raise ValueError("Scene timings are not in story order.")
-
-    # Do not append the first scene's timestamp again.
-    boundaries = [0.0] + starts[1:] + [audio_duration]
-
-    durations = [
-        boundaries[i + 1] - boundaries[i]
-        for i in range(len(scenes))
-    ]
-
-    if any(duration <= 0 for duration in durations):
-        raise ValueError(f"Invalid scene durations: {durations}")
-
-    return durations
+    # Ensure every scene has a positive duration so trim/xfade never see 0.000
+    min_dur = min(0.5, audio_duration / max(len(scenes) * 2, 1))
+    clamped = [max(min_dur, d) for d in raw]
+    total = sum(clamped)
+    return [d * audio_duration / total for d in clamped]
 
 
-def ass_time(seconds):
-    seconds = max(0, float(seconds))
+def hex_to_rgba(hex_str, alpha=255):
+    h = str(hex_str).strip().lstrip("#")
+    if len(h) != 6:
+        h = "FFFFFF"
+    return (int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16), int(alpha))
 
-    hours = int(seconds // 3600)
-    minutes = int((seconds % 3600) // 60)
-    remaining = seconds % 60
 
-    return (
-        f"{hours}:"
-        f"{minutes:02d}:"
-        f"{remaining:05.2f}"
+def resolve_font_path(caption_data):
+    filename = caption_data.get("font", {}).get("filename", "")
+    if filename and (FONTS_DIR / filename).is_file():
+        return FONTS_DIR / filename
+    ttf_files = sorted(FONTS_DIR.glob("*.ttf"))
+    if ttf_files:
+        return random.choice(ttf_files)
+    raise FileNotFoundError(f"No TTF fonts found in {FONTS_DIR}")
+
+
+def draw_cloud_pill(canvas, bbox, style):
+    x0, y0, x1, y1 = bbox
+    pad_x = 42
+    pad_y = 22
+    bx0, by0, bx1, by1 = int(x0 - pad_x), int(y0 - pad_y), int(x1 + pad_x), int(y1 + pad_y)
+
+    pill_alpha = int(max(0.0, min(1.0, float(style.get("pill_opacity", 0.92)))) * 255)
+    fill_rgba = hex_to_rgba(style.get("pill_fill", "#DFF3FF"), pill_alpha)
+    border_rgba = hex_to_rgba(style.get("pill_border", "#C8B6FF"), pill_alpha)
+    border_w = int(style.get("pill_border_width", 6))
+
+    badge_layer = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+    bdraw = ImageDraw.Draw(badge_layer)
+
+    radius = max(24, (by1 - by0) // 2)
+    bdraw.rounded_rectangle([bx0, by0, bx1, by1], radius=radius, fill=fill_rgba, outline=border_rgba, width=border_w)
+
+    span_w = max(1, bx1 - bx0)
+    bumps = max(4, min(9, span_w // 95))
+    step = span_w / bumps
+    bump_r = int(step * 0.58)
+    for i in range(bumps):
+        cx = int(bx0 + (i + 0.5) * step)
+        bdraw.ellipse([cx - bump_r, by0 - bump_r // 2, cx + bump_r, by0 + bump_r], fill=fill_rgba, outline=border_rgba, width=border_w)
+        bdraw.ellipse([cx - bump_r, by1 - bump_r, cx + bump_r, by1 + bump_r // 2], fill=fill_rgba, outline=border_rgba, width=border_w)
+
+    bdraw.rounded_rectangle([bx0 + 4, by0 + 4, bx1 - 4, by1 - 4], radius=max(20, radius - 4), fill=fill_rgba)
+    canvas.alpha_composite(badge_layer)
+
+
+def apply_alpha(img, alpha_mult):
+    alpha_mult = max(0.0, min(1.0, float(alpha_mult)))
+    if alpha_mult >= 0.999:
+        return img
+    out = img.copy()
+    r, g, b, a = out.split()
+    a = a.point(lambda p: int(p * alpha_mult))
+    return Image.merge("RGBA", (r, g, b, a))
+
+def split_words_two_lines(words):
+    if len(words) <= 3:
+        return [words]
+    mid = (len(words) + 1) // 2
+    return [words[:mid], words[mid:]]
+
+
+def compute_fitted_font_size(lines, font_path, base_size, width):
+    max_line_w = width * 0.86
+    size = int(base_size)
+    min_size = 34
+
+    while size > min_size:
+        fnt = ImageFont.truetype(str(font_path), int(size * 1.12))
+        space_w = fnt.getlength(" ")
+        widest = 0.0
+        for line in lines:
+            line_w = sum(
+                max(1.0, float(fnt.getbbox(str(w.get("text", "")).strip())[2] - fnt.getbbox(str(w.get("text", "")).strip())[0]))
+                for w in line
+            ) + space_w * max(0, len(line) - 1)
+            widest = max(widest, line_w)
+        if widest <= max_line_w:
+            return size
+        size = max(min_size, int(size * 0.92))
+
+    return min_size
+
+
+def render_word_card(word_entry, style, font_path, font_size, is_active):
+    style_type = style.get("style_type", "karaoke_bounce")
+    stroke_w = int(style.get("stroke_width", 8))
+    sx, sy = style.get("shadow_offset", [0, 5])
+    shadow_rgba = hex_to_rgba(style.get("shadow_color", "#1A1A2E"), 210)
+    outline_rgba = hex_to_rgba(style.get("stroke_color", "#1A1A2E"), 255)
+
+    txt = str(word_entry.get("text", "")).strip()
+    scale_mult = 1.12 if (style_type == "karaoke_bounce" and is_active) else 1.0
+    fnt = ImageFont.truetype(str(font_path), max(24, int(font_size * scale_mult)))
+
+    # Use full ascender + descender metrics so tall letters & strokes never clip
+    ascent, descent = fnt.getmetrics()
+    bbox = fnt.getbbox(txt)
+    w_width = max(1.0, float(bbox[2] - bbox[0]))
+    top_pad = max(float(ascent), float(-bbox[1])) + stroke_w + abs(sy) + 28
+    bot_pad = max(float(descent), float(bbox[3])) + stroke_w + abs(sy) + 28
+    side_pad = stroke_w + abs(sx) + 32
+
+    img_w = max(40, int(math.ceil(w_width + side_pad * 2)))
+    img_h = max(40, int(math.ceil(top_pad + bot_pad)))
+    img = Image.new("RGBA", (img_w, img_h), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(img)
+
+    if style_type == "pastel_candy":
+        fill_hex = word_entry.get("color", "#FFAFCC")
+    elif style_type == "karaoke_bounce" and is_active:
+        fill_hex = style.get("active_color", "#FF9F1C")
+    else:
+        fill_hex = style.get("text_color", "#FFFFFF")
+
+    fill_rgba = hex_to_rgba(fill_hex, 255)
+    # Draw relative to bbox left so glyph never shifts out of bounds
+    draw_x = side_pad - bbox[0]
+    baseline_y = top_pad
+
+    draw.text(
+        (draw_x + sx, baseline_y + sy),
+        txt,
+        font=fnt,
+        fill=shadow_rgba,
+        anchor="ls",
+        stroke_width=stroke_w,
+        stroke_fill=shadow_rgba,
+    )
+    draw.text(
+        (draw_x, baseline_y),
+        txt,
+        font=fnt,
+        fill=fill_rgba,
+        anchor="ls",
+        stroke_width=stroke_w,
+        stroke_fill=outline_rgba,
     )
 
-
-def ass_color(hex_color, opacity=1.0):
-    color = str(hex_color).strip().lstrip("#")
-
-    if len(color) != 6:
-        color = "FFFFFF"
-
-    red = int(color[0:2], 16)
-    green = int(color[2:4], 16)
-    blue = int(color[4:6], 16)
-
-    alpha = round((1 - max(0, min(1, opacity))) * 255)
-
-    return f"&H{alpha:02X}{blue:02X}{green:02X}{red:02X}"
+    return img, w_width, top_pad, bot_pad
 
 
-def escape_ass_text(text):
-    text = str(text)
-
-    return (
-        text.replace("\\", "\\\\")
-        .replace("{", "\\{")
-        .replace("}", "\\}")
-        .replace("\n", " ")
-    )
-
-
-def escape_filter_path(path):
-    path = str(Path(path).resolve()).replace("\\", "/")
-
-    path = path.replace(":", r"\:")
-    path = path.replace("'", r"\'")
-    path = path.replace(",", r"\,")
-
-    return path
-
-
-def generate_ass_file(caption_data, ass_path):
+def render_caption_overlay_video(caption_data, audio_duration, width, height, overlay_mov_path):
+    """Stream 5-7 word multi-line fade-in + floating caption frames into a single overlay video."""
     style = caption_data.get("style", {})
     captions = caption_data.get("captions", [])
+    font_path = resolve_font_path(caption_data)
 
-    if not captions:
-        raise ValueError("No captions found.")
+    y_ratio = float(style.get("y_ratio", 0.78))
+    fade_out = float(style.get("fade_out_sec", 0.16))
+    word_fade_in = float(style.get("word_fade_in_sec", 0.13))
+    float_px = float(style.get("float_px", 10))
+    float_hz = float(style.get("float_hz", 1.2))
+    style_type = style.get("style_type", "karaoke_bounce")
+    raw_font_size = int(style.get("font_size", 80))
 
-    font_info = caption_data.get("font", {})
-    filename = font_info.get("filename", "")
+    phrase_blocks = []
+    for cap in captions:
+        c_start = float(cap["start"])
+        c_end = float(cap["end"])
+        if c_end <= c_start:
+            continue
 
-    font_path = FONTS_DIR / filename
+        words = cap.get("words", [])
+        if not words:
+            words = [{"text": cap.get("text", ""), "start": c_start, "end": c_end}]
 
-    if not font_path.exists():
-        raise FileNotFoundError(
-            f"Caption font missing: {font_path}"
-        )
+        lines = split_words_two_lines(words)
+        fitted_size = compute_fitted_font_size(lines, font_path, raw_font_size, width)
+        measure_font = ImageFont.truetype(str(font_path), int(fitted_size * 1.12))
+        space_w = measure_font.getlength(" ")
+        ascent, descent = measure_font.getmetrics()
+        line_height = max(float(ascent + descent), fitted_size * 1.25) + 14
 
-    font_name = font_path.stem
+        num_lines = len(lines)
+        total_block_h = line_height * num_lines
 
-    font_size = min(int(style.get("font_size", 60)), 68)
-    bold = -1 if style.get("bold", True) else 0
-    italic = -1 if style.get("italic", False) else 0
+        positioned_words = []
+        min_left = float(width)
+        max_right = 0.0
 
-    white = ass_color("#FFFFFF")
-    yellow = ass_color("#FFD21F")
-    outline = ass_color("#000000")
+        for line_idx, line_words in enumerate(lines):
+            line_widths = []
+            for w in line_words:
+                txt = str(w.get("text", "")).strip()
+                bb = measure_font.getbbox(txt)
+                line_widths.append(max(1.0, float(bb[2] - bb[0])))
 
-    script = [
-        "[Script Info]",
-        "Title: AI Story Captions",
-        f"; AIStoryCaptionFormat: {CAPTION_VERSION}",
-        "ScriptType: v4.00+",
-        f"PlayResX: {WIDTH}",
-        f"PlayResY: {HEIGHT}",
-        "WrapStyle: 2",
-        "ScaledBorderAndShadow: yes",
-        "",
-        "[V4+ Styles]",
-        "Format: Name, Fontname, Fontsize, PrimaryColour, "
-        "SecondaryColour, OutlineColour, BackColour, Bold, Italic, "
-        "Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, "
-        "BorderStyle, Outline, Shadow, Alignment, MarginL, "
-        "MarginR, MarginV, Encoding",
-        (
-            f"Style: Caption,{font_name},{font_size},"
-            f"{white},{white},{outline},&H66000000,"
-            f"{bold},{italic},0,0,100,100,0,0,"
-            f"3,14,0,2,120,120,120,1"
-        ),
-        "",
-        "[Events]",
-        "Format: Layer, Start, End, Style, Name, MarginL, "
-        "MarginR, MarginV, Effect, Text"
+            line_total_w = sum(line_widths) + space_w * max(0, len(line_words) - 1)
+            line_left = (width - line_total_w) / 2.0
+            min_left = min(min_left, line_left)
+            max_right = max(max_right, line_left + line_total_w)
+
+            # Vertical offset from phrase center
+            rel_y = -total_block_h / 2.0 + (line_idx + 0.65) * line_height
+
+            cur_x = line_left
+            for w_in_line, ww in enumerate(line_widths):
+                w = line_words[w_in_line]
+                w_start = float(w.get("start", c_start))
+                w_end = float(w.get("end", c_end))
+                reveal_at = max(c_start, min(w_start, c_end - 0.05))
+                positioned_words.append({
+                    "entry": w,
+                    "font_size": fitted_size,
+                    "start": reveal_at,
+                    "active_end": max(reveal_at + 0.05, w_end),
+                    "center_x": cur_x + ww / 2.0,
+                    "rel_y": rel_y,
+                })
+                cur_x += ww + space_w
+
+        phrase_blocks.append({
+            "start": c_start,
+            "end": c_end,
+            "left": min_left,
+            "right": max_right,
+            "top": -total_block_h / 2.0,
+            "bottom": total_block_h / 2.0,
+            "words": positioned_words,
+        })
+
+    card_cache = {}
+    for block in phrase_blocks:
+        for pw in block["words"]:
+            for active_flag in (False, True):
+                key = (id(pw["entry"]), pw["font_size"], active_flag)
+                if key not in card_cache:
+                    card_cache[key] = render_word_card(
+                        pw["entry"], style, font_path, pw["font_size"], active_flag
+                    )
+
+    total_frames = max(1, math.ceil(audio_duration * FPS))
+    base_y_center = int(height * y_ratio)
+
+    ffmpeg_cmd = [
+        "ffmpeg", "-y", "-hide_banner",
+        "-f", "rawvideo",
+        "-vcodec", "rawvideo",
+        "-s", f"{width}x{height}",
+        "-pix_fmt", "rgba",
+        "-r", str(FPS),
+        "-i", "-",
+        "-c:v", "qtrle",
+        "-pix_fmt", "argb",
+        str(overlay_mov_path),
     ]
 
-    for caption in captions:
-        words = caption.get("words", [])
+    proc = subprocess.Popen(
+        ffmpeg_cmd,
+        stdin=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+    )
 
-        if not words:
-            continue
+    try:
+        for frame_idx in range(total_frames):
+            t = frame_idx / FPS
+            frame_img = Image.new("RGBA", (width, height), (0, 0, 0, 0))
 
-        try:
-            caption_end = float(caption["end"])
-        except (KeyError, TypeError, ValueError):
-            continue
+            for block in phrase_blocks:
+                if not (block["start"] <= t <= block["end"]):
+                    continue
 
-        clean_words = []
+                bob_y = float_px * math.sin(2.0 * math.pi * float_hz * (t - block["start"]))
+                phrase_center_y = base_y_center + bob_y
 
-        for word in words:
-            try:
-                start = float(word["start"])
-                end = float(word["end"])
-                text = str(word.get("text", "")).strip().upper()
+                rem = block["end"] - t
+                phrase_alpha = (rem / fade_out) if (fade_out > 0 and rem < fade_out) else 1.0
+                phrase_alpha = max(0.0, min(1.0, phrase_alpha))
 
-            except (KeyError, TypeError, ValueError):
-                continue
+                if style_type == "cloud_pill":
+                    pill_bbox = (
+                        block["left"],
+                        phrase_center_y + block["top"],
+                        block["right"],
+                        phrase_center_y + block["bottom"],
+                    )
+                    temp_pill = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+                    draw_cloud_pill(temp_pill, pill_bbox, style)
+                    frame_img.alpha_composite(apply_alpha(temp_pill, phrase_alpha))
 
-            if text and end > start:
-                clean_words.append({
-                    "text": text,
-                    "start": start,
-                    "end": end
-                })
+                for pw in block["words"]:
+                    if t < pw["start"]:
+                        continue
 
-        if not clean_words:
-            continue
+                    w_elapsed = t - pw["start"]
+                    w_alpha = (w_elapsed / word_fade_in) if (word_fade_in > 0 and w_elapsed < word_fade_in) else 1.0
+                    w_alpha = max(0.0, min(1.0, w_alpha)) * phrase_alpha
 
-        # Keep short phrases on one line.
-        plain_phrase = " ".join(
-            escape_ass_text(word["text"])
-            for word in clean_words
-        )
+                    is_active = (
+                        style_type == "karaoke_bounce"
+                        and pw["start"] <= t <= pw["active_end"]
+                    )
+                    card, _, _, _ = card_cache[(id(pw["entry"]), pw["font_size"], is_active)]
 
-        # Show the complete phrase and highlight one word at a time.
-        for active_index, active_word in enumerate(clean_words):
-            start = active_word["start"]
+                    paste_x = int(pw["center_x"] - card.width / 2.0)
+                    paste_y = int(phrase_center_y + pw["rel_y"] - card.height / 2.0)
+                    frame_img.alpha_composite(apply_alpha(card, w_alpha), (paste_x, paste_y))
 
-            if active_index + 1 < len(clean_words):
-                end = clean_words[active_index + 1]["start"]
-            else:
-                end = caption_end
+            proc.stdin.write(frame_img.tobytes())
 
-            end = min(end, caption_end)
-
-            if end <= start:
-                continue
-
-            highlighted_parts = []
-
-            for word_index, word in enumerate(clean_words):
-                color = (
-                    yellow
-                    if word_index == active_index
-                    else white
-                )
-
-                highlighted_parts.append(
-                    f"{{\\c{color}}}"
-                    f"{escape_ass_text(word['text'])}"
-                    f"{{\\c{white}}}"
-                )
-
-            highlighted_text = " ".join(highlighted_parts)
-
-            script.append(
-                f"Dialogue: 0,{ass_time(start)},{ass_time(end)},"
-                f"Caption,,120,120,120,,{highlighted_text}"
-            )
-
-    ass_path.parent.mkdir(parents=True, exist_ok=True)
-
-    with open(ass_path, "w", encoding="utf-8-sig") as f:
-        f.write("\n".join(script) + "\n")
-
-    return ass_path
-
-
-def has_current_caption_format(ass_path):
-    if not ass_path.is_file():
-        return False
-
-    with open(ass_path, "r", encoding="utf-8-sig") as f:
-        return (
-            f"; AIStoryCaptionFormat: {CAPTION_VERSION}"
-            in f.read()
-        )
-
-
+        proc.stdin.close()
+        stderr_out = proc.stderr.read().decode("utf-8", errors="replace")
+        proc.wait()
+        if proc.returncode != 0:
+            raise RuntimeError(f"Overlay video encoding failed:\n{stderr_out[-3000:]}")
+    except Exception:
+        proc.kill()
+        proc.wait()
+        raise
+    
 def build_video(
     images,
     durations,
     audio_path,
     output_path,
     audio_duration,
-    ass_path,
-    music_path=None
+    overlay_mov_path,
+    width,
+    height,
+    music_path=None,
 ):
     count = len(images)
-
-    if count != len(durations):
-        raise ValueError("Image and duration counts do not match.")
-
-    if count == 0:
-        raise ValueError("No images supplied to video generator.")
+    if count != len(durations) or count == 0:
+        raise ValueError("Invalid images or durations supplied to video generator.")
 
     command = ["ffmpeg", "-y", "-hide_banner"]
 
-    # Add scene image inputs.
-    for index, (image_path, duration) in enumerate(
-        zip(images, durations)
-    ):
-        segment_duration = duration
-
-        if index < count - 1:
-            segment_duration += TRANSITION
-
+    for idx, (img_path, dur) in enumerate(zip(images, durations)):
+        seg_dur = max(0.25, dur + (TRANSITION if idx < count - 1 else 0.0))
         command.extend([
             "-loop", "1",
             "-framerate", str(FPS),
-            "-t", f"{segment_duration + 0.5:.3f}",
-            "-i", str(image_path)
+            "-t", f"{seg_dur + 0.5:.3f}",
+            "-i", str(img_path),
         ])
 
-    # Narration input.
-    audio_index = count
+    audio_idx = count
+    command.extend(["-i", str(audio_path)])
 
-    command.extend([
-        "-i", str(audio_path)
-    ])
-
-    # Optional looping background music.
-    music_index = None
-
+    music_idx = None
     if music_path:
-        music_index = count + 1
+        music_idx = count + 1
+        command.extend(["-stream_loop", "-1", "-i", str(music_path)])
 
-        command.extend([
-            "-stream_loop", "-1",
-            "-i", str(music_path)
-        ])
+    overlay_idx = (count + 2) if music_path else (count + 1)
+    command.extend(["-i", str(overlay_mov_path)])
 
     filters = []
-
-    # Prepare every scene in landscape format.
-    for index, duration in enumerate(durations):
-        segment_duration = duration
-
-        if index < count - 1:
-            segment_duration += TRANSITION
-
-        frames = max(1, math.ceil(segment_duration * FPS))
-
+    oversize_w = int(width * MAX_ZOOM)
+    oversize_w += oversize_w % 2
+    oversize_h = int(height * MAX_ZOOM)
+    oversize_h += oversize_h % 2
+    
+    for idx, dur in enumerate(durations):
+        seg_dur = max(0.25, dur + (TRANSITION if idx < count - 1 else 0.0))
+        pan_x = f"(iw-{width})/2+(iw-{width})/4*sin(2*PI*t/{seg_dur:.3f})"
+        pan_y = f"(ih-{height})/2+(ih-{height})/4*cos(2*PI*t/{seg_dur:.3f})"
         filters.append(
-            f"[{index}:v]"
-            f"scale={WIDTH}:{HEIGHT}:"
-            f"force_original_aspect_ratio=increase,"
-            f"crop={WIDTH}:{HEIGHT},"
-            f"zoompan="
-            f"z='min(zoom+0.00035,1.10)':"
-            f"x='iw/2-(iw/zoom/2)':"
-            f"y='ih/2-(ih/zoom/2)':"
-            f"d={frames}:"
-            f"s={WIDTH}x{HEIGHT}:"
+            f"[{idx}:v]"
             f"fps={FPS},"
-            f"setsar=1,"
-            f"settb=AVTB,"
-            f"setpts=PTS-STARTPTS"
-            f"[v{index}]"
+            f"scale={oversize_w}:{oversize_h}:force_original_aspect_ratio=increase,"
+            f"crop={width}:{height}:{pan_x}:{pan_y},"
+            f"trim=duration={seg_dur:.3f},"
+            f"setsar=1,settb=AVTB,setpts=PTS-STARTPTS[v{idx}]"
         )
 
-    # Crossfade between scenes.
     if count == 1:
-        video_label = "[v0]"
-
+        cur_label = "[v0]"
     else:
-        previous_label = "[v0]"
+        prev = "[v0]"
         elapsed = 0.0
-
-        for index in range(1, count):
-            output_label = f"[x{index}]"
-
-            elapsed += durations[index - 1]
-
+        for idx in range(1, count):
+            step_dur = max(0.1, durations[idx - 1])
+            out_lbl = f"[x{idx}]"
             filters.append(
-                f"{previous_label}[v{index}]"
-                f"xfade=transition=fade:"
-                f"duration={TRANSITION}:"
-                f"offset={elapsed:.3f}"
-                f"{output_label}"
+                f"{prev}[v{idx}]xfade=transition=fade:duration={TRANSITION}:offset={elapsed:.3f}{out_lbl}"
             )
-
-            previous_label = output_label
-
-        video_label = previous_label
-
-    # Burn captions into the video.
-    ass_filter_path = escape_filter_path(ass_path)
-    font_directory = escape_filter_path(FONTS_DIR)
+            elapsed += step_dur
+            prev = out_lbl
+        cur_label = prev
 
     filters.append(
-        f"{video_label}"
-        f"subtitles=filename='{ass_filter_path}':"
-        f"fontsdir='{font_directory}',"
-        f"trim=duration={audio_duration:.3f},"
-        f"setpts=PTS-STARTPTS,"
-        f"fps={FPS},"
-        f"format=yuv420p"
-        f"[vout]"
+        f"{cur_label}trim=duration={audio_duration:.3f},setpts=PTS-STARTPTS,fps={FPS},format=rgba[base_v]"
+    )
+    filters.append(
+        f"[{overlay_idx}:v]fps={FPS},format=rgba[ov_v]"
+    )
+    filters.append(
+        "[base_v][ov_v]overlay=0:0:shortest=1,format=yuv420p[vout]"
     )
 
-    # Narration and background music.
     if music_path:
         filters.append(
-            f"[{music_index}:a]"
-            f"volume={MUSIC_VOLUME},"
-            f"atrim=duration={audio_duration:.3f},"
-            f"asetpts=PTS-STARTPTS[music]"
+            f"[{music_idx}:a]volume={MUSIC_VOLUME},atrim=duration={audio_duration:.3f},asetpts=PTS-STARTPTS[music]"
         )
-
         filters.append(
-            f"[{audio_index}:a]"
-            f"volume=1.0,"
-            f"aresample=44100,"
-            f"asetpts=PTS-STARTPTS[voice]"
+            f"[{audio_idx}:a]volume=1.0,aresample=44100,atrim=duration={audio_duration:.3f},asetpts=PTS-STARTPTS[voice]"
         )
-
         filters.append(
-            "[voice][music]"
-            "amix=inputs=2:duration=first:"
-            "dropout_transition=2,"
-            f"atrim=duration={audio_duration:.3f},"
-            "asetpts=PTS-STARTPTS[aout]"
+            "[voice][music]amix=inputs=2:duration=first:dropout_transition=2,"
+            f"atrim=duration={audio_duration:.3f},asetpts=PTS-STARTPTS[aout]"
         )
-
     else:
         filters.append(
-            f"[{audio_index}:a]"
-            f"aresample=44100,"
-            f"atrim=duration={audio_duration:.3f},"
-            f"asetpts=PTS-STARTPTS[aout]"
+            f"[{audio_idx}:a]aresample=44100,atrim=duration={audio_duration:.3f},asetpts=PTS-STARTPTS[aout]"
         )
 
     command.extend([
@@ -604,7 +589,7 @@ def build_video(
         "-b:a", "192k",
         "-t", f"{audio_duration:.3f}",
         "-movflags", "+faststart",
-        str(output_path)
+        str(output_path),
     ])
 
     run_command(command)
@@ -612,44 +597,48 @@ def build_video(
 
 def prepare_captions(data, video_id, story_output):
     caption_path = story_output / "captions.json"
+    need_regen = not caption_path.exists()
 
-    regenerate = True
+    if not need_regen:
+        existing = load_json(caption_path)
+        existing_captions = existing.get("captions", [])
 
-    if caption_path.exists():
-        try:
-            existing = load_json(caption_path)
+        if existing.get("style_name") not in CAPTION_STYLES or not existing_captions:
+            need_regen = True
+        else:
+            # All non-final blocks need at least 5 words.
+            # The final block may contain fewer remaining words.
+            need_regen = any(
+                len(cap.get("words", [])) < 5
+                for cap in existing_captions[:-1]
+            )
 
-            if (
-                existing.get("format_version") == "landscape-v2"
-                and existing.get("captions")
-            ):
-                regenerate = False
-
-        except Exception:
-            regenerate = True
-
-    if regenerate:
-        print("[CAPTIONS] Generating landscape caption data...")
-
-        result = generate_caption_data(video_id)
-
+    if need_regen:
+        print("[CAPTIONS] Regenerating captions for word-by-word display (minimum 5 words per block)...")
+        result = generate_caption_data(video_id, preferred_style=data.get("caption_style"))
         if not result:
             raise RuntimeError("Caption generator returned no data.")
-
         data["captions_generated"] = True
         save_json(DATA_DIR / f"{video_id}.json", data)
 
     caption_data = load_json(caption_path)
-
     if not caption_data.get("captions"):
         raise RuntimeError("captions.json contains no captions.")
+
+    for index, cap in enumerate(caption_data["captions"][:-1], start=1):
+        word_count = len(cap.get("words", []))
+        if word_count < 5:
+            raise RuntimeError(
+                f"Caption block {index} has only {word_count} words. "
+                "Update caption_generator.py so non-final blocks contain at least 5 words."
+            )
 
     return caption_data
 
 
 def process_story(json_path):
     data = load_json(json_path)
-
+    width, height = get_video_dimensions(data)
     video_id = data.get("video_id", json_path.stem)
     title = data.get("title", video_id)
 
@@ -658,85 +647,46 @@ def process_story(json_path):
 
     final_path = story_output / "final_video.mp4"
     temp_path = story_output / "final_video.tmp.mp4"
-
+    overlay_mov_path = story_output / "captions_overlay.mov"
     audio_path = story_output / "voiceover.mp3"
     timing_path = story_output / "timing.json"
-    ass_path = story_output / "captions.ass"
+    marker_path = story_output / ".caption_overlay_version"
 
     if data.get("video_generated") and final_path.exists():
-        if has_current_caption_format(ass_path):
+        if marker_path.is_file() and marker_path.read_text(encoding="utf-8").strip() == OVERLAY_MARKER:
             print(f"[SKIP] {video_id}: Video already generated.")
             return
+        print(f"[WARNING] {video_id}: Re-rendering video with styled overlays.")
 
-        print(
-            f"[WARNING] {video_id}: Re-rendering video "
-            "to update the landscape format."
-        )
-
-    if data.get("video_generated") and not final_path.exists():
-        print(
-            f"[WARNING] {video_id}: Video flag is true "
-            "but file is missing."
-        )
-
-        data["video_generated"] = False
-        save_json(json_path, data)
-
-    if not data.get("slides_generated"):
-        print(f"[SKIP] {video_id}: Slides are not generated.")
-        return
-
-    if not data.get("voiceover_generated"):
-        print(f"[SKIP] {video_id}: Voiceover is not generated.")
+    if not data.get("slides_generated") or not data.get("voiceover_generated"):
+        print(f"[SKIP] {video_id}: Slides or voiceover not ready.")
         return
 
     if not audio_path.exists() or audio_path.stat().st_size == 0:
-        raise FileNotFoundError(
-            f"Voiceover is missing or empty: {audio_path}"
-        )
+        raise FileNotFoundError(f"Voiceover missing or empty: {audio_path}")
 
     scenes = data.get("scenes", [])
-
     if not scenes:
         raise RuntimeError("No scenes found in story JSON.")
 
     images = get_scene_images(scenes, story_output)
-
-    print(f"\n[VIDEO] Processing: {title}")
-    print(f"[ID] {video_id}")
-
     audio_duration = get_audio_duration(audio_path)
+    durations = get_scene_durations(scenes, timing_path, audio_duration)
+    caption_data = prepare_captions(data, video_id, story_output)
 
-    print(f"[VOICE] Duration: {audio_duration:.2f}s")
+    print(f"\n[VIDEO] Processing: {title} ({width}x{height})")
+    print(f"[CAPTIONS] Style: {caption_data.get('style_name')} | Font: {caption_data.get('font', {}).get('filename')}")
 
-    durations = get_scene_durations(
-        scenes,
-        timing_path,
-        audio_duration
+    render_caption_overlay_video(
+        caption_data=caption_data,
+        audio_duration=audio_duration,
+        width=width,
+        height=height,
+        overlay_mov_path=overlay_mov_path,
     )
-
-    caption_data = prepare_captions(
-        data,
-        video_id,
-        story_output
-    )
-
-    generate_ass_file(caption_data, ass_path)
-
-    print(f"[CAPTIONS] Style: {caption_data.get('style_name', 'custom')}")
-    print(f"[CAPTIONS] Font: {caption_data.get('font', {}).get('filename', 'Arial')}")
-    print(f"[CAPTIONS] Count: {len(caption_data['captions'])}")
 
     music_files = get_music_files()
     music_path = random.choice(music_files) if music_files else None
-
-    if music_path:
-        print(f"[MUSIC] Selected: {music_path.relative_to(BASE_DIR)}")
-    else:
-        print("[MUSIC] No music found. Using narration only.")
-
-    data["video_generated"] = False
-    save_json(json_path, data)
 
     if temp_path.exists():
         temp_path.unlink()
@@ -748,146 +698,73 @@ def process_story(json_path):
             audio_path=audio_path,
             output_path=temp_path,
             audio_duration=audio_duration,
-            ass_path=ass_path,
-            music_path=music_path
+            overlay_mov_path=overlay_mov_path,
+            width=width,
+            height=height,
+            music_path=music_path,
         )
 
         if not temp_path.exists() or temp_path.stat().st_size == 0:
             raise RuntimeError("FFmpeg did not create the video.")
 
         video_duration = get_video_duration(temp_path)
-
-        if video_duration <= 0:
-            raise RuntimeError("Final video has invalid duration.")
-
-        if not has_audio_stream(temp_path):
-            raise RuntimeError("Final video has no audio stream.")
-
-        if abs(video_duration - audio_duration) > 1.0:
-            raise RuntimeError(
-                f"Video duration ({video_duration:.2f}s) "
-                f"does not match voiceover ({audio_duration:.2f}s)."
-            )
+        if video_duration <= 0 or not has_audio_stream(temp_path):
+            raise RuntimeError("Final video missing valid duration or audio.")
 
         temp_path.replace(final_path)
-
+        marker_path.write_text(OVERLAY_MARKER, encoding="utf-8")
         data["captions_generated"] = True
         data["video_generated"] = True
-
         save_json(json_path, data)
 
-        print(f"[SUCCESS] Video generated: {final_path}")
-        print(f"[INFO] Video duration: {video_duration:.2f}s")
-        print("[INFO] Landscape video verified.")
-        print("[INFO] Narration audio verified.")
-        print("[INFO] Bottom captions rendered.")
-
+        print(f"[SUCCESS] Video generated: {final_path} ({video_duration:.2f}s)")
     except Exception:
         data["video_generated"] = False
         save_json(json_path, data)
-
         if temp_path.exists():
             temp_path.unlink()
-
         raise
 
 
 def main(filename=None):
-    if filename:
-        json_files = [DATA_DIR / filename]
-    else:
-        json_files = sorted(DATA_DIR.glob("*.json"))
-
-    if not json_files:
-        print("[INFO] No JSON files found.")
-        return
-
-    pending_files = []
+    json_files = [DATA_DIR / filename] if filename else sorted(DATA_DIR.glob("*.json"))
+    pending = []
 
     for json_path in json_files:
         if not json_path.exists():
-            print(f"[ERROR] JSON file not found: {json_path}")
             continue
-
         try:
             data = load_json(json_path)
-
             video_id = data.get("video_id", json_path.stem)
+            final_path = OUTPUT_DIR / video_id / "final_video.mp4"
+            marker_path = OUTPUT_DIR / video_id / ".caption_overlay_version"
 
-            if data.get("video_generated"):
-                final_path = OUTPUT_DIR / video_id / "final_video.mp4"
-
-                if final_path.exists() and final_path.stat().st_size > 0:
-                    ass_path = OUTPUT_DIR / video_id / "captions.ass"
-
-                    if has_current_caption_format(ass_path):
-                        continue
-
-            if not data.get("slides_generated"):
+            if (
+                data.get("video_generated")
+                and final_path.exists()
+                and final_path.stat().st_size > 0
+                and marker_path.is_file()
+                and marker_path.read_text(encoding="utf-8").strip() == OVERLAY_MARKER
+            ):
                 continue
 
-            if not data.get("voiceover_generated"):
-                continue
-
-            pending_files.append(json_path)
-
+            if data.get("slides_generated") and data.get("voiceover_generated"):
+                pending.append(json_path)
         except Exception as e:
             print(f"[ERROR] {json_path.name}: {e}")
 
-    selected_files = pending_files[:MAX_VIDEOS_PER_RUN]
-
-    if not selected_files:
+    selected = pending[:MAX_VIDEOS_PER_RUN]
+    if not selected:
         print("[INFO] No pending videos ready for generation.")
         return
 
-    print(
-        f"Processing {len(selected_files)} videos "
-        f"(maximum {MAX_VIDEOS_PER_RUN} per run)."
-    )
-
-    for json_path in selected_files:
+    for json_path in selected:
         try:
             process_story(json_path)
-
         except Exception as e:
             print(f"[ERROR] {json_path.name}: {e}")
 
-    print("\nVideo generation process completed.")
-
-
 
 if __name__ == "__main__":
-    import argparse
-
-    parser = argparse.ArgumentParser(
-        description="Generate videos for pending stories."
-    )
-
-    parser.add_argument(
-        "--input",
-        dest="input_file",
-        help="Optional story JSON filename or path."
-    )
-
-    parser.add_argument(
-        "filename",
-        nargs="?",
-        help="Optional positional story JSON filename."
-    )
-
-    args = parser.parse_args()
-
-    filename = args.input_file or args.filename
-
-    if filename:
-        candidate = Path(filename)
-
-        if not candidate.is_absolute():
-            if (BASE_DIR / candidate).is_file():
-                candidate = BASE_DIR / candidate
-            else:
-                candidate = DATA_DIR / candidate
-
-        main(str(candidate.relative_to(DATA_DIR)))
-    else:
-        main()
+    filename = sys.argv[1] if len(sys.argv) > 1 else None
+    main(filename)

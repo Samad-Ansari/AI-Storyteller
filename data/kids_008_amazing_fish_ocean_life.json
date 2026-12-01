@@ -1,0 +1,345 @@
+{
+  "video_id": "kids_008_amazing_fish_ocean_life",
+  "title": "Amazing Fish! Meet 10 Wonderful Ocean Creatures | Kids Learning",
+  "description": "Join Sunny underwater to discover fish, their body parts, habitats and simple ways to protect ocean life.",
+  "category": "kids_learning",
+  "language": "en-US",
+  "aspect_ratio": "16:9",
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "captions_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "visual_style": "Colorful cinematic 3D children's storybook animation",
+  "voice_profiles": {
+    "narrator_female": {
+      "provider": "edge_tts",
+      "voice": "en-US-EmmaNeural",
+      "rate": "-8%",
+      "pitch": "+2Hz",
+      "direction": "Warm, expressive, friendly female storyteller. Clear educational pronunciation, gentle enthusiasm, natural pauses after each fact."
+    }
+  },
+  "characters": [
+    {
+      "id": "narrator_guide",
+      "name": "Sunny",
+      "visual_profile": "Sunny is a friendly little golden-yellow star character with a soft rounded shape, two bright eyes, a small smile and tiny glowing points.",
+      "consistency_rules": "Keep Sunny the same small golden-yellow smiling star with two eyes and a gentle glow. Never add text or letters to the character.",
+      "personality": "Cheerful, patient, curious and encouraging.",
+      "voice_profile_id": "narrator_female",
+      "reference_generation_prompt": "Full-body character reference of Sunny, a friendly small golden-yellow star with a soft rounded shape, two bright eyes, a small smile and tiny glowing points, colorful cinematic 3D children's storybook animation, simple softly lit background."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "image_generated": false,
+      "image_prompt": "Sunny wearing a tiny diver helmet beside a bright underwater reef, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Hello, ocean explorers! Dive gently with Sunny to discover wonderful fish and how they live.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 2,
+      "image_generated": false,
+      "image_prompt": "A bright orange clownfish swimming beside a sea anemone, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "This is a clownfish. It has bright orange and white stripes and lives among sea anemones.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 3,
+      "image_generated": false,
+      "image_prompt": "A golden goldfish swimming in a clean home aquarium with plants, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "This is a goldfish. Goldfish live in fresh water, and they need clean, spacious homes.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 4,
+      "image_generated": false,
+      "image_prompt": "A tiny seahorse curled around a swaying sea grass stem, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "A seahorse swims upright. The father seahorse carries the babies in a special pouch.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 5,
+      "image_generated": false,
+      "image_prompt": "A blue tang fish swimming near coral, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "A blue tang is bright blue with dark markings. It lives near coral reefs.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 6,
+      "image_generated": false,
+      "image_prompt": "A round pufferfish floating near colorful reef rocks, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "A pufferfish can puff up when it feels threatened. Never touch or bother wild fish.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 7,
+      "image_generated": false,
+      "image_prompt": "A gentle-looking reef shark gliding through clear ocean water, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "A shark is a fish with a skeleton made of cartilage. Sharks help keep ocean ecosystems balanced.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 8,
+      "image_generated": false,
+      "image_prompt": "A spotted stingray gliding over a sandy sea floor, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "A ray has a flat body and wide fins that look like wings.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 9,
+      "image_generated": false,
+      "image_prompt": "A moray eel peeking from a rocky reef crevice, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "An eel has a long, snake-like body. It hides in rocky places in the ocean.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 10,
+      "image_generated": false,
+      "image_prompt": "A shimmering school of small sardines moving together, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Sardines are small fish that often swim together in large groups called schools.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 11,
+      "image_generated": false,
+      "image_prompt": "A salmon swimming in a clear river, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Salmon are famous for swimming from the ocean into rivers to lay their eggs.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 12,
+      "image_generated": false,
+      "image_prompt": "A mother and baby seahorse among sea grass, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Baby seahorses are very tiny. They begin life in the water and learn to survive on their own.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 13,
+      "image_generated": false,
+      "image_prompt": "A colorful coral reef filled with different small fish, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Coral reefs are busy underwater homes. Many kinds of fish find food and shelter there.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 14,
+      "image_generated": false,
+      "image_prompt": "A close view of a fish swimming with its gill covers visible, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Fish use gills to take oxygen from water. Gills help fish breathe underwater.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 15,
+      "image_generated": false,
+      "image_prompt": "A fish turning gently to show its fins and tail, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Fins help fish steer, balance and move through water. The tail fin gives many fish a strong push.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 16,
+      "image_generated": false,
+      "image_prompt": "A child watching fish from a clean beach without touching them, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "We can help fish by keeping plastic and rubbish out of rivers and oceans.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 17,
+      "image_generated": false,
+      "image_prompt": "Sunny looking at a thriving coral reef with many fish swimming freely, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Fish come in many shapes, sizes and colors. They need healthy water to live.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 18,
+      "image_generated": false,
+      "image_prompt": "Sunny waving beside a clean blue ocean with fish in the distance, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Be an ocean helper: use less plastic, never leave rubbish on the beach, and respect sea animals. Bye, little explorers!",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    }
+  ],
+  "image_generation": {
+    "provider": "cloudflare",
+    "model": "@cf/black-forest-labs/flux-1-schnell",
+    "generate_character_references": false,
+    "reuse_character_references": false,
+    "regenerate_references_on_profile_change": false,
+    "use_character_references_in_scenes": false,
+    "maximum_references_per_scene": 8,
+    "maintain_character_identity": false,
+    "maintain_visual_style": false,
+    "follow_scene_actions": false,
+    "no_text": true,
+    "no_watermark": true,
+    "composition": "Follow the top-level aspect_ratio value for every generated image.",
+    "reference_image_quality": "high",
+    "scene_image_quality": "high"
+  },
+  "timing_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

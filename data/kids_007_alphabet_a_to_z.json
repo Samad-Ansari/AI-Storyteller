@@ -1,0 +1,521 @@
+{
+  "video_id": "kids_007_alphabet_a_to_z",
+  "title": "ABC Adventure! Learn the Alphabet A to Z | Fun for Kids",
+  "description": "Explore the alphabet from A to Z with Sunny, learning a simple word and sound for every letter.",
+  "category": "kids_learning",
+  "language": "en-US",
+  "aspect_ratio": "16:9",
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "captions_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "visual_style": "Colorful cinematic 3D children's storybook animation",
+  "voice_profiles": {
+    "narrator_female": {
+      "provider": "edge_tts",
+      "voice": "en-US-EmmaNeural",
+      "rate": "-8%",
+      "pitch": "+2Hz",
+      "direction": "Warm, expressive, friendly female storyteller. Clear educational pronunciation, gentle enthusiasm, natural pauses after each fact."
+    }
+  },
+  "characters": [
+    {
+      "id": "narrator_guide",
+      "name": "Sunny",
+      "visual_profile": "Sunny is a friendly little golden-yellow star character with a soft rounded shape, two bright eyes, a small smile and tiny glowing points.",
+      "consistency_rules": "Keep Sunny the same small golden-yellow smiling star with two eyes and a gentle glow. Never add text or letters to the character.",
+      "personality": "Cheerful, patient, curious and encouraging.",
+      "voice_profile_id": "narrator_female",
+      "reference_generation_prompt": "Full-body character reference of Sunny, a friendly small golden-yellow star with a soft rounded shape, two bright eyes, a small smile and tiny glowing points, colorful cinematic 3D children's storybook animation, simple softly lit background."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "image_generated": false,
+      "image_prompt": "Sunny standing in a bright classroom garden with colorful letter-shaped decorations but no readable text, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Hello, friends! Today we are going on an alphabet adventure. We will meet a special object for every letter, from A to Z.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 2,
+      "image_generated": false,
+      "image_prompt": "A large clear apple as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "A is for apple. Apple begins with the sound aaaa. Can you say apple?",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 3,
+      "image_generated": false,
+      "image_prompt": "A large clear ball as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "B is for ball. Ball begins with the sound buh. Bounce, bounce, ball!",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 4,
+      "image_generated": false,
+      "image_prompt": "A large clear cat as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "C is for cat. Cat begins with the sound kuh. A cat says meow!",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 5,
+      "image_generated": false,
+      "image_prompt": "A large clear duck as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "D is for duck. Duck begins with the sound duh. Ducks love to splash.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 6,
+      "image_generated": false,
+      "image_prompt": "A large clear elephant as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "E is for elephant. Elephant begins with the sound eh. Elephants have long trunks.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 7,
+      "image_generated": false,
+      "image_prompt": "A large clear fish as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "F is for fish. Fish begins with the sound fff. Fish swim through water.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 8,
+      "image_generated": false,
+      "image_prompt": "A large clear goat as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "G is for goat. Goat begins with the sound guh. Goats can climb.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 9,
+      "image_generated": false,
+      "image_prompt": "A large clear hat as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "H is for hat. Hat begins with the sound huh. We wear a hat on our head.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 10,
+      "image_generated": false,
+      "image_prompt": "A large clear ice cream as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "I is for ice cream. Ice cream begins with the sound eye. A cool treat!",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 11,
+      "image_generated": false,
+      "image_prompt": "A large clear jellyfish as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "J is for jellyfish. Jellyfish begins with the sound juh. It floats in the sea.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 12,
+      "image_generated": false,
+      "image_prompt": "A large clear kite as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "K is for kite. Kite begins with the sound kuh. A kite dances in the wind.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 13,
+      "image_generated": false,
+      "image_prompt": "A large clear lion as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "L is for lion. Lion begins with the sound lll. A lion has a fluffy mane.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 14,
+      "image_generated": false,
+      "image_prompt": "A large clear moon as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "M is for moon. Moon begins with the sound mmm. We see it at night.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 15,
+      "image_generated": false,
+      "image_prompt": "A large clear nest as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "N is for nest. Nest begins with the sound nnn. Birds make nests.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 16,
+      "image_generated": false,
+      "image_prompt": "A large clear orange as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "O is for orange. Orange begins with the sound oh. It is a juicy fruit.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 17,
+      "image_generated": false,
+      "image_prompt": "A large clear penguin as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "P is for penguin. Penguin begins with the sound puh. Penguins waddle and swim.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 18,
+      "image_generated": false,
+      "image_prompt": "A large clear queen as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Q is for queen. Queen begins with the sound kw. A queen wears a crown.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 19,
+      "image_generated": false,
+      "image_prompt": "A large clear rabbit as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "R is for rabbit. Rabbit begins with the sound rrr. Rabbits hop.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 20,
+      "image_generated": false,
+      "image_prompt": "A large clear sun as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "S is for sun. Sun begins with the sound sss. The sun gives us light.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 21,
+      "image_generated": false,
+      "image_prompt": "A large clear turtle as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "T is for turtle. Turtle begins with the sound tuh. Turtles carry a shell.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 22,
+      "image_generated": false,
+      "image_prompt": "A large clear umbrella as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "U is for umbrella. Umbrella begins with the sound uh. It keeps us dry.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 23,
+      "image_generated": false,
+      "image_prompt": "A large clear van as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "V is for van. Van begins with the sound vvv. A van can carry people.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 24,
+      "image_generated": false,
+      "image_prompt": "A large clear whale as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "W is for whale. Whale begins with the sound wuh. Whales live in the ocean.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 25,
+      "image_generated": false,
+      "image_prompt": "A large clear xylophone as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "X is for xylophone. Xylophone begins with the sound zye. It makes musical sounds.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 26,
+      "image_generated": false,
+      "image_prompt": "A large clear yo-yo as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Y is for yo-yo. Yo-yo begins with the sound yuh. Up and down it goes.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 27,
+      "image_generated": false,
+      "image_prompt": "A large clear zebra as the main subject, with Sunny pointing toward it, bright simple background, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Z is for zebra. Zebra begins with the sound zzz. Zebras have stripes.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 28,
+      "image_generated": false,
+      "image_prompt": "Sunny walking past a cheerful collection of familiar objects from the alphabet adventure, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "We have met apples, balls, cats, ducks and many more. Every word starts with a letter.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 29,
+      "image_generated": false,
+      "image_prompt": "Sunny waving beside a colorful path leading toward a rainbow, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
+      "characters": [
+        "narrator_guide"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "You learned the alphabet from A to Z. Say the letters again with a grown-up, and have fun finding letters around you!",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    }
+  ],
+  "image_generation": {
+    "provider": "cloudflare",
+    "model": "@cf/black-forest-labs/flux-1-schnell",
+    "generate_character_references": false,
+    "reuse_character_references": false,
+    "regenerate_references_on_profile_change": false,
+    "use_character_references_in_scenes": false,
+    "maximum_references_per_scene": 8,
+    "maintain_character_identity": false,
+    "maintain_visual_style": false,
+    "follow_scene_actions": false,
+    "no_text": true,
+    "no_watermark": true,
+    "composition": "Follow the top-level aspect_ratio value for every generated image.",
+    "reference_image_quality": "high",
+    "scene_image_quality": "high"
+  },
+  "timing_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}
