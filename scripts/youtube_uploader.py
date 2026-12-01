@@ -82,7 +82,7 @@ def get_credentials():
     else:
         raise FileNotFoundError(
             "YouTube token not found. Provide YOUTUBE_TOKEN_JSON "
-            "or config/coldcase_token.json."
+            "or config/storyteller_token.json."
         )
 
     if credentials.expired:
@@ -296,75 +296,48 @@ def process_video(json_path, youtube):
 
 def main(filename=None):
     if filename:
-        json_files = [DATA_DIR / filename]
+        json_files = [
+            Path(filename) if isinstance(filename, Path)
+            else DATA_DIR / filename
+        ]
     else:
         json_files = sorted(DATA_DIR.glob("*.json"))
 
-    if not json_files:
-        print("[INFO] No JSON files found.")
-        return
+if __name__ == "__main__":
+    import argparse
 
-    pending_files = []
-
-    for json_path in json_files:
-        if not json_path.exists():
-            print(f"[ERROR] JSON file not found: {json_path}")
-            continue
-
-        try:
-            data = load_json(json_path)
-
-            if data.get("uploaded"):
-                continue
-
-            if not data.get("video_generated"):
-                continue
-
-            video_id = data.get("video_id", json_path.stem)
-            final_path = OUTPUT_DIR / video_id / "final_video.mp4"
-
-            if not final_path.exists() or final_path.stat().st_size == 0:
-                print(f"[SKIP] {video_id}: Final video is missing.")
-                continue
-
-            if data.get("youtube_id"):
-                print(
-                    f"[WARNING] {video_id}: Existing YouTube ID "
-                    f"{data['youtube_id']}. Check YouTube Studio."
-                )
-                continue
-
-            pending_files.append(json_path)
-
-        except Exception as e:
-            print(f"[ERROR] {json_path.name}: {e}")
-
-    selected_files = pending_files[:MAX_UPLOADS_PER_RUN]
-
-    if not selected_files:
-        print("[INFO] No pending videos ready for upload.")
-        return
-
-    print(
-        f"[INFO] Uploading {len(selected_files)} videos "
-        f"(maximum {MAX_UPLOADS_PER_RUN} per run)."
+    parser = argparse.ArgumentParser(
+        description="Upload pending videos to YouTube."
     )
 
-    try:
-        youtube = get_youtube_service()
-    except Exception as e:
-        print(f"[AUTH ERROR] Could not initialize YouTube API: {e}")
-        return
+    parser.add_argument(
+        "--input",
+        dest="input_file",
+        help="Optional story JSON filename."
+    )
 
-    for json_path in selected_files:
-        try:
-            process_video(json_path, youtube)
-        except Exception as e:
-            print(f"[ERROR] {json_path.name}: {e}")
+    parser.add_argument(
+        "filename",
+        nargs="?",
+        help="Optional positional story JSON filename."
+    )
 
-    print("\nYouTube upload process completed.")
+    args = parser.parse_args()
+    filename = args.input_file or args.filename
 
+    if filename:
+        candidate = Path(filename)
 
-if __name__ == "__main__":
-    filename = sys.argv[1] if len(sys.argv) > 1 else None
-    main(filename)
+        if not candidate.is_absolute():
+            if (BASE_DIR / candidate).is_file():
+                candidate = BASE_DIR / candidate
+            else:
+                candidate = DATA_DIR / candidate
+
+        if not candidate.is_file():
+            parser.error(f"JSON file not found: {candidate}")
+
+        main(candidate)
+
+    else:
+        main()
