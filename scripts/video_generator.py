@@ -855,6 +855,39 @@ def main(filename=None):
     print("\nVideo generation process completed.")
 
 
+
 if __name__ == "__main__":
-    filename = sys.argv[1] if len(sys.argv) > 1 else None
-    main(filename)
+    import argparse
+
+    parser = argparse.ArgumentParser(
+        description="Generate videos for pending stories."
+    )
+
+    parser.add_argument(
+        "--input",
+        dest="input_file",
+        help="Optional story JSON filename or path."
+    )
+
+    parser.add_argument(
+        "filename",
+        nargs="?",
+        help="Optional positional story JSON filename."
+    )
+
+    args = parser.parse_args()
+
+    filename = args.input_file or args.filename
+
+    if filename:
+        candidate = Path(filename)
+
+        if not candidate.is_absolute():
+            if (BASE_DIR / candidate).is_file():
+                candidate = BASE_DIR / candidate
+            else:
+                candidate = DATA_DIR / candidate
+
+        main(str(candidate.relative_to(DATA_DIR)))
+    else:
+        main()
