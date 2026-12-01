@@ -237,7 +237,7 @@ async def run(args: argparse.Namespace) -> None:
         pause_ms=args.scene_pause_ms,
     )
 
-    timing_path = output_dir / "timings.json"
+    timing_path = output_dir / "timing.json"
     save_timing(timing_path, timings)
     print(f"[OK] Saved timings to {timing_path}")
 
