@@ -9,7 +9,7 @@
   "slides_generated": true,
   "captions_generated": true,
   "video_generated": true,
-  "uploaded": false,
+  "uploaded": true,
   "visual_style": "Colorful cinematic 3D children's storybook animation",
   "voice_profiles": {
     "narrator_female": {
@@ -632,7 +632,7 @@
     "scene_image_quality": "high"
   },
   "timing_generated": false,
-  "youtube_id": null,
-  "video_url": null,
-  "uploaded_at": null
+  "youtube_id": "av9EH4Sx2xI",
+  "video_url": "https://www.youtube.com/watch?v=av9EH4Sx2xI",
+  "uploaded_at": "2026-12-01T05:28:17.208147+00:00"
 }
