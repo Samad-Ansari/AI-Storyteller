@@ -6,7 +6,7 @@
   "language": "en-US",
   "aspect_ratio": "16:9",
   "voiceover_generated": true,
-  "slides_generated": false,
+  "slides_generated": true,
   "captions_generated": false,
   "video_generated": false,
   "uploaded": false,
@@ -73,7 +73,7 @@
   "scenes": [
     {
       "scene_id": 1,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mira standing in a bright meadow full of wildflowers, cozy burrow in the background, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira"
@@ -89,7 +89,7 @@
     },
     {
       "scene_id": 2,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mira imagining a rainbow-colored garden, colorful flowers floating in a dreamy thought-like scene, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira"
@@ -105,7 +105,7 @@
     },
     {
       "scene_id": 3,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mira discovering a neat patch of dark soil beside a charming rabbit burrow, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira"
@@ -121,7 +121,7 @@
     },
     {
       "scene_id": 4,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mira hopping excitedly beside the empty garden patch, warm morning sunlight, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira"
@@ -143,7 +143,7 @@
     },
     {
       "scene_id": 5,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mira arranging colorful seed packets, small trowel and blue watering can on the grass, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira"
@@ -159,7 +159,7 @@
     },
     {
       "scene_id": 6,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mira carefully planting seeds in neat rows in the garden bed, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira"
@@ -175,7 +175,7 @@
     },
     {
       "scene_id": 7,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mira gently watering the garden rows with a small blue watering can, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira"
@@ -191,7 +191,7 @@
     },
     {
       "scene_id": 8,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mira peeking closely at the soil, no sprouts visible, curious expression, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira"
@@ -207,7 +207,7 @@
     },
     {
       "scene_id": 9,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mira watering the same garden repeatedly under the bright afternoon sun, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira"
@@ -223,7 +223,7 @@
     },
     {
       "scene_id": 10,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mira sitting beside the garden with drooping ears, empty soil in front, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira"
@@ -239,7 +239,7 @@
     },
     {
       "scene_id": 11,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Dot the red seven-spotted ladybug landing on Mira's blue apron, close friendly view, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira",
@@ -256,7 +256,7 @@
     },
     {
       "scene_id": 12,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Dot talking kindly to Mira beside the garden patch, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira",
@@ -279,7 +279,7 @@
     },
     {
       "scene_id": 13,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mira looking at Dot and then at the soil, thoughtful and impatient expression, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira",
@@ -296,7 +296,7 @@
     },
     {
       "scene_id": 14,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Dot pointing toward the soil as Mira gently touches it with one paw, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira",
@@ -313,7 +313,7 @@
     },
     {
       "scene_id": 15,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mira carefully pouring a small amount of water around the planted rows, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira"
@@ -329,7 +329,7 @@
     },
     {
       "scene_id": 16,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mira removing a small weed from the garden, neat rows and sunny meadow, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira"
@@ -345,7 +345,7 @@
     },
     {
       "scene_id": 17,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mira placing a small blank wooden garden sign beside the patch, no readable text, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira"
@@ -361,7 +361,7 @@
     },
     {
       "scene_id": 18,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Close-up of one fresh green sprout emerging from dark soil as Mira watches in wonder, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira"
@@ -377,7 +377,7 @@
     },
     {
       "scene_id": 19,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mira pointing excitedly at the first sprout while Dot flies closer, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira",
@@ -400,7 +400,7 @@
     },
     {
       "scene_id": 20,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Dot hovering beside the tiny sprout, Mira smiling, gentle morning light, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira",
@@ -417,7 +417,7 @@
     },
     {
       "scene_id": 21,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Several tiny green seedlings emerging across the garden rows, Mira watching happily, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira"
@@ -433,7 +433,7 @@
     },
     {
       "scene_id": 22,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mira tending the seedlings under soft cloudy skies, carrying her blue watering can, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira"
@@ -449,7 +449,7 @@
     },
     {
       "scene_id": 23,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Bumble the round yellow-and-brown bee hovering above Mira's growing garden, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira",
@@ -466,7 +466,7 @@
     },
     {
       "scene_id": 24,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mira planting a few small wildflowers near the garden while Bumble watches, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira",
@@ -489,7 +489,7 @@
     },
     {
       "scene_id": 25,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Garden plants growing taller with colorful flower buds, bright spring meadow, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira"
@@ -505,7 +505,7 @@
     },
     {
       "scene_id": 26,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "A beautiful purple flower blooming in Mira's garden, Mira smiling beside it, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira"
@@ -521,7 +521,7 @@
     },
     {
       "scene_id": 27,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mira's garden bursting with yellow daisies, pink tulips and orange flowers, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira",
@@ -539,7 +539,7 @@
     },
     {
       "scene_id": 28,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Wide view of a vibrant rainbow garden with Mira, Dot and Bumble celebrating, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira",
@@ -557,7 +557,7 @@
     },
     {
       "scene_id": 29,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mira welcoming butterflies and bees among the colorful flowers, joyful meadow, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira",
@@ -575,7 +575,7 @@
     },
     {
       "scene_id": 30,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mira, Dot and Bumble together in the glowing garden at sunset, warm heartwarming scene, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira",
@@ -599,7 +599,7 @@
     },
     {
       "scene_id": 31,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mira sleeping peacefully in her cozy burrow, moonlight and a small flowerpot nearby, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "mira"
