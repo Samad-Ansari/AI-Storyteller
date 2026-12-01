@@ -303,6 +303,78 @@ def main(filename=None):
     else:
         json_files = sorted(DATA_DIR.glob("*.json"))
 
+    if not json_files:
+        print("[INFO] No story JSON files found.")
+        return
+
+    print(f"[INFO] Found {len(json_files)} story JSON file(s).")
+
+    youtube = None
+    upload_attempts = 0
+
+    for json_path in json_files:
+        if upload_attempts >= MAX_UPLOADS_PER_RUN:
+            print(
+                f"[INFO] Maximum uploads per run reached: "
+                f"{MAX_UPLOADS_PER_RUN}"
+            )
+            break
+
+        if not json_path.exists():
+            print(f"[SKIP] JSON file not found: {json_path}")
+            continue
+
+        try:
+            data = load_json(json_path)
+        except Exception as e:
+            print(f"[ERROR] Cannot read {json_path.name}: {e}")
+            continue
+
+        video_id = data.get("video_id", json_path.stem)
+
+        if data.get("uploaded"):
+            print(f"[SKIP] {video_id}: Already uploaded.")
+            continue
+
+        if not data.get("video_generated"):
+            print(f"[SKIP] {video_id}: Video not generated.")
+            continue
+
+        if data.get("youtube_id"):
+            print(
+                f"[SKIP] {video_id}: YouTube ID already exists: "
+                f"{data['youtube_id']}"
+            )
+            continue
+
+        final_path = OUTPUT_DIR / video_id / "final_video.mp4"
+
+        if not final_path.exists():
+            print(f"[SKIP] {video_id}: Video file missing: {final_path}")
+            continue
+
+        if final_path.stat().st_size == 0:
+            print(f"[SKIP] {video_id}: Video file is empty.")
+            continue
+
+        print(f"\n[INFO] Eligible video found: {video_id}")
+
+        try:
+            if youtube is None:
+                print("[AUTH] Connecting to YouTube...")
+                youtube = get_youtube_service()
+                print("[AUTH] YouTube authentication successful.")
+
+            upload_attempts += 1
+            process_video(json_path, youtube)
+
+        except Exception as e:
+            print(f"[ERROR] Could not process {video_id}: {e}")
+
+    print("\n[INFO] YouTube uploader finished.")
+
+
+
 if __name__ == "__main__":
     import argparse
 
