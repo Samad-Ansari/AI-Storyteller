@@ -6,10 +6,10 @@
   "language": "en-US",
   "aspect_ratio": "16:9",
   "voiceover_generated": true,
-  "slides_generated": false,
-  "captions_generated": false,
-  "video_generated": false,
-  "uploaded": false,
+  "slides_generated": true,
+  "captions_generated": true,
+  "video_generated": true,
+  "uploaded": true,
   "visual_style": "Colorful cinematic 3D children's storybook animation",
   "voice_profiles": {
     "narrator_female": {
@@ -73,7 +73,7 @@
   "scenes": [
     {
       "scene_id": 1,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Pip standing outside a cozy snow-covered penguin burrow beside the icy ocean at sunrise, colorful 3D storybook animation, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip"
@@ -89,7 +89,7 @@
     },
     {
       "scene_id": 2,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Pip gazing toward tall blue icebergs across a sparkling frozen sea, bright morning sky, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip"
@@ -105,7 +105,7 @@
     },
     {
       "scene_id": 3,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Pip holding a small brass compass carefully in his flippers inside a warm igloo-like home, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip",
@@ -122,7 +122,7 @@
     },
     {
       "scene_id": 4,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Grandpa Wally gently showing Pip the brass compass, warm cozy home, loving expression, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip",
@@ -145,7 +145,7 @@
     },
     {
       "scene_id": 5,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Pip waddling happily across the snowy shore with teal scarf fluttering, compass tucked safely, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip"
@@ -161,7 +161,7 @@
     },
     {
       "scene_id": 6,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Pip laughing and following a large sparkling snowflake over soft snow, playful scene, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip"
@@ -177,7 +177,7 @@
     },
     {
       "scene_id": 7,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Strong gentle gust swirling snow as the brass compass slips away from Pip's scarf, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip"
@@ -193,7 +193,7 @@
     },
     {
       "scene_id": 8,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Pip looking shocked toward a snowy ridge where the compass has vanished, wide icy landscape, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip"
@@ -209,7 +209,7 @@
     },
     {
       "scene_id": 9,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Pip hurrying toward the ridge, worried face, little footprints trailing behind, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip"
@@ -231,7 +231,7 @@
     },
     {
       "scene_id": 10,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Pip standing in swirling snow with familiar coastline partly hidden, safe child-friendly atmosphere, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip"
@@ -247,7 +247,7 @@
     },
     {
       "scene_id": 11,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Pip studying blue ice rocks and looking thoughtfully at the snowy trail behind him, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip"
@@ -263,7 +263,7 @@
     },
     {
       "scene_id": 12,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Pip looking small beneath a wide snowy sky, distant burrows hidden by snow haze, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip"
@@ -279,7 +279,7 @@
     },
     {
       "scene_id": 13,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mimi the silver-gray seal with purple bow peeking from a calm blue ice-water pool, Pip nearby, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip",
@@ -296,7 +296,7 @@
     },
     {
       "scene_id": 14,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mimi speaking gently to worried Pip beside the icy pool, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip",
@@ -319,7 +319,7 @@
     },
     {
       "scene_id": 15,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Pip explaining with a flipper gesture while Mimi listens carefully, snowy shoreline, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip",
@@ -342,7 +342,7 @@
     },
     {
       "scene_id": 16,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Pip and Mimi searching beside a long snowy ridge, looking among safe ice formations, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip",
@@ -359,7 +359,7 @@
     },
     {
       "scene_id": 17,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Close view of small round impressions in snow, Pip and Mimi following them carefully, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip",
@@ -376,7 +376,7 @@
     },
     {
       "scene_id": 18,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Pip and Mimi discovering a narrow passage between translucent blue ice rocks, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip",
@@ -393,7 +393,7 @@
     },
     {
       "scene_id": 19,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mimi encouraging Pip at the entrance to a safe icy passage, reassuring expressions, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip",
@@ -416,7 +416,7 @@
     },
     {
       "scene_id": 20,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Pip and Mimi moving through the ice gap as a tiny brass glint shines in the snow ahead, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip",
@@ -433,7 +433,7 @@
     },
     {
       "scene_id": 21,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Brass compass lying on clean snow beside a small drift, Pip and Mimi spotting it, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip",
@@ -450,7 +450,7 @@
     },
     {
       "scene_id": 22,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Pip holding the recovered compass close to his chest, joyful expression, Mimi smiling, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip",
@@ -473,7 +473,7 @@
     },
     {
       "scene_id": 23,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Pip and Mimi looking across a snowy landscape with the compass in Pip's flipper, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip",
@@ -490,7 +490,7 @@
     },
     {
       "scene_id": 24,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Mimi pointing toward a distant red-and-white lighthouse beyond the snowy shore, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip",
@@ -507,7 +507,7 @@
     },
     {
       "scene_id": 25,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Pip thoughtfully comparing the compass direction with the distant lighthouse and coastline, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip"
@@ -523,7 +523,7 @@
     },
     {
       "scene_id": 26,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Close view of Pip holding the brass compass, needle pointing toward the lighthouse in the distance, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip"
@@ -539,7 +539,7 @@
     },
     {
       "scene_id": 27,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Pip and Mimi walking along recognizable snowy rocks toward cozy penguin homes, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip",
@@ -556,7 +556,7 @@
     },
     {
       "scene_id": 28,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Penguin village coming into view, Grandpa Wally waiting near the cozy home, warm lights, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip",
@@ -574,7 +574,7 @@
     },
     {
       "scene_id": 29,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Pip greeting Grandpa Wally warmly while Mimi stands nearby smiling, heartwarming reunion, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip",
@@ -598,7 +598,7 @@
     },
     {
       "scene_id": 30,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Grandpa Wally thanking Mimi while Pip listens proudly, gentle snowy village evening, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip",
@@ -622,7 +622,7 @@
     },
     {
       "scene_id": 31,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Pip sleeping peacefully in a cozy snowy home, brass compass beside bed, soft moonlight and stars, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "pip"
@@ -655,7 +655,7 @@
     "scene_image_quality": "high"
   },
   "timing_generated": false,
-  "youtube_id": null,
-  "video_url": null,
-  "uploaded_at": null
+  "youtube_id": "Ehwsx8iTYU4",
+  "video_url": "https://www.youtube.com/watch?v=Ehwsx8iTYU4",
+  "uploaded_at": "2026-11-30T19:26:17.251232+00:00"
 }

@@ -180,9 +180,7 @@ def generate_image(
     )
 
     payload = {
-        "prompt": prompt,
-        "width": width,
-        "height": height,
+        "prompt": prompt
     }
 
     headers = {

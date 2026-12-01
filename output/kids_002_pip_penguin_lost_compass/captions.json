@@ -1,0 +1,3617 @@
+{
+  "video_id": "kids_002_pip_penguin_lost_compass",
+  "format_version": "landscape-bottom-v3",
+  "width": 1920,
+  "height": 1080,
+  "style_name": "compact",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "D:\\Project\\AI-Storyteller\\fonts\\dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 54,
+    "bold": true,
+    "italic": false
+  },
+  "caption_count": 134,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.115,
+      "text": "ON A QUIET STRETCH",
+      "words": [
+        {
+          "text": "On",
+          "start": 0.0,
+          "end": 0.149
+        },
+        {
+          "text": "a",
+          "start": 0.149,
+          "end": 0.223
+        },
+        {
+          "text": "quiet",
+          "start": 0.223,
+          "end": 0.595
+        },
+        {
+          "text": "stretch",
+          "start": 0.595,
+          "end": 1.115
+        }
+      ]
+    },
+    {
+      "start": 1.115,
+      "end": 2.23,
+      "text": "OF THE SNOWY COAST",
+      "words": [
+        {
+          "text": "of",
+          "start": 1.115,
+          "end": 1.264
+        },
+        {
+          "text": "the",
+          "start": 1.264,
+          "end": 1.487
+        },
+        {
+          "text": "snowy",
+          "start": 1.487,
+          "end": 1.859
+        },
+        {
+          "text": "coast",
+          "start": 1.859,
+          "end": 2.23
+        }
+      ]
+    },
+    {
+      "start": 2.23,
+      "end": 3.643,
+      "text": "LIVED A LITTLE PENGUIN",
+      "words": [
+        {
+          "text": "lived",
+          "start": 2.23,
+          "end": 2.602
+        },
+        {
+          "text": "a",
+          "start": 2.602,
+          "end": 2.676
+        },
+        {
+          "text": "little",
+          "start": 2.676,
+          "end": 3.122
+        },
+        {
+          "text": "penguin",
+          "start": 3.122,
+          "end": 3.643
+        }
+      ]
+    },
+    {
+      "start": 3.643,
+      "end": 4.832,
+      "text": "NAMED PIP WHO LOVED",
+      "words": [
+        {
+          "text": "named",
+          "start": 3.643,
+          "end": 4.014
+        },
+        {
+          "text": "Pip",
+          "start": 4.014,
+          "end": 4.237
+        },
+        {
+          "text": "who",
+          "start": 4.237,
+          "end": 4.46
+        },
+        {
+          "text": "loved",
+          "start": 4.46,
+          "end": 4.832
+        }
+      ]
+    },
+    {
+      "start": 4.832,
+      "end": 7.095,
+      "text": "DISCOVERING THINGS EVERY",
+      "words": [
+        {
+          "text": "discovering",
+          "start": 4.832,
+          "end": 5.65
+        },
+        {
+          "text": "things",
+          "start": 5.65,
+          "end": 6.096
+        },
+        {
+          "text": "Every",
+          "start": 6.746,
+          "end": 7.095
+        }
+      ]
+    },
+    {
+      "start": 7.095,
+      "end": 8.493,
+      "text": "MORNING PIP WATCHED THE",
+      "words": [
+        {
+          "text": "morning",
+          "start": 7.095,
+          "end": 7.584
+        },
+        {
+          "text": "Pip",
+          "start": 7.584,
+          "end": 7.794
+        },
+        {
+          "text": "watched",
+          "start": 7.794,
+          "end": 8.283
+        },
+        {
+          "text": "the",
+          "start": 8.283,
+          "end": 8.493
+        }
+      ]
+    },
+    {
+      "start": 8.493,
+      "end": 10.1,
+      "text": "WAVES SPARKLE AND WONDERED",
+      "words": [
+        {
+          "text": "waves",
+          "start": 8.493,
+          "end": 8.842
+        },
+        {
+          "text": "sparkle",
+          "start": 8.842,
+          "end": 9.331
+        },
+        {
+          "text": "and",
+          "start": 9.331,
+          "end": 9.541
+        },
+        {
+          "text": "wondered",
+          "start": 9.541,
+          "end": 10.1
+        }
+      ]
+    },
+    {
+      "start": 10.1,
+      "end": 11.218,
+      "text": "WHAT LAY BEYOND THE",
+      "words": [
+        {
+          "text": "what",
+          "start": 10.1,
+          "end": 10.379
+        },
+        {
+          "text": "lay",
+          "start": 10.379,
+          "end": 10.589
+        },
+        {
+          "text": "beyond",
+          "start": 10.589,
+          "end": 11.008
+        },
+        {
+          "text": "the",
+          "start": 11.008,
+          "end": 11.218
+        }
+      ]
+    },
+    {
+      "start": 11.218,
+      "end": 13.141,
+      "text": "DISTANT ICEBERGS HIS",
+      "words": [
+        {
+          "text": "distant",
+          "start": 11.218,
+          "end": 11.707
+        },
+        {
+          "text": "icebergs",
+          "start": 11.707,
+          "end": 12.266
+        },
+        {
+          "text": "His",
+          "start": 12.916,
+          "end": 13.141
+        }
+      ]
+    },
+    {
+      "start": 13.141,
+      "end": 14.639,
+      "text": "FAVORITE TREASURE WAS A",
+      "words": [
+        {
+          "text": "favorite",
+          "start": 13.141,
+          "end": 13.74
+        },
+        {
+          "text": "treasure",
+          "start": 13.74,
+          "end": 14.339
+        },
+        {
+          "text": "was",
+          "start": 14.339,
+          "end": 14.564
+        },
+        {
+          "text": "a",
+          "start": 14.564,
+          "end": 14.639
+        }
+      ]
+    },
+    {
+      "start": 14.639,
+      "end": 16.137,
+      "text": "TINY BRASS COMPASS THAT",
+      "words": [
+        {
+          "text": "tiny",
+          "start": 14.639,
+          "end": 14.939
+        },
+        {
+          "text": "brass",
+          "start": 14.939,
+          "end": 15.313
+        },
+        {
+          "text": "compass",
+          "start": 15.313,
+          "end": 15.837
+        },
+        {
+          "text": "that",
+          "start": 15.837,
+          "end": 16.137
+        }
+      ]
+    },
+    {
+      "start": 16.137,
+      "end": 17.635,
+      "text": "GRANDPA WALLY HAD GIVEN",
+      "words": [
+        {
+          "text": "Grandpa",
+          "start": 16.137,
+          "end": 16.661
+        },
+        {
+          "text": "Wally",
+          "start": 16.661,
+          "end": 17.036
+        },
+        {
+          "text": "had",
+          "start": 17.036,
+          "end": 17.261
+        },
+        {
+          "text": "given",
+          "start": 17.261,
+          "end": 17.635
+        }
+      ]
+    },
+    {
+      "start": 17.635,
+      "end": 19.652,
+      "text": "HIM THIS COMPASS WILL",
+      "words": [
+        {
+          "text": "him",
+          "start": 17.635,
+          "end": 17.86
+        },
+        {
+          "text": "This",
+          "start": 18.51,
+          "end": 18.815
+        },
+        {
+          "text": "compass",
+          "start": 18.815,
+          "end": 19.348
+        },
+        {
+          "text": "will",
+          "start": 19.348,
+          "end": 19.652
+        }
+      ]
+    },
+    {
+      "start": 19.652,
+      "end": 20.946,
+      "text": "ALWAYS HELP YOU FIND",
+      "words": [
+        {
+          "text": "always",
+          "start": 19.652,
+          "end": 20.109
+        },
+        {
+          "text": "help",
+          "start": 20.109,
+          "end": 20.413
+        },
+        {
+          "text": "you",
+          "start": 20.413,
+          "end": 20.642
+        },
+        {
+          "text": "find",
+          "start": 20.642,
+          "end": 20.946
+        }
+      ]
+    },
+    {
+      "start": 20.946,
+      "end": 22.393,
+      "text": "YOUR WAY GRANDPA WALLY",
+      "words": [
+        {
+          "text": "your",
+          "start": 20.946,
+          "end": 21.251
+        },
+        {
+          "text": "way",
+          "start": 21.251,
+          "end": 21.479
+        },
+        {
+          "text": "Grandpa",
+          "start": 21.479,
+          "end": 22.012
+        },
+        {
+          "text": "Wally",
+          "start": 22.012,
+          "end": 22.393
+        }
+      ]
+    },
+    {
+      "start": 22.393,
+      "end": 24.13,
+      "text": "TOLD HIM THIS COMPASS",
+      "words": [
+        {
+          "text": "told",
+          "start": 22.393,
+          "end": 22.698
+        },
+        {
+          "text": "him",
+          "start": 22.698,
+          "end": 22.926
+        },
+        {
+          "text": "This",
+          "start": 23.276,
+          "end": 23.587
+        },
+        {
+          "text": "compass",
+          "start": 23.587,
+          "end": 24.13
+        }
+      ]
+    },
+    {
+      "start": 24.13,
+      "end": 25.217,
+      "text": "CAN GUIDE YOU PIP",
+      "words": [
+        {
+          "text": "can",
+          "start": 24.13,
+          "end": 24.363
+        },
+        {
+          "text": "guide",
+          "start": 24.363,
+          "end": 24.751
+        },
+        {
+          "text": "you",
+          "start": 24.751,
+          "end": 24.984
+        },
+        {
+          "text": "Pip",
+          "start": 24.984,
+          "end": 25.217
+        }
+      ]
+    },
+    {
+      "start": 25.217,
+      "end": 26.537,
+      "text": "BUT REMEMBER TO LOOK",
+      "words": [
+        {
+          "text": "but",
+          "start": 25.217,
+          "end": 25.45
+        },
+        {
+          "text": "remember",
+          "start": 25.45,
+          "end": 26.071
+        },
+        {
+          "text": "to",
+          "start": 26.071,
+          "end": 26.227
+        },
+        {
+          "text": "look",
+          "start": 26.227,
+          "end": 26.537
+        }
+      ]
+    },
+    {
+      "start": 26.537,
+      "end": 28.323,
+      "text": "AROUND AND THINK CAREFULLY",
+      "words": [
+        {
+          "text": "around",
+          "start": 26.537,
+          "end": 27.003
+        },
+        {
+          "text": "and",
+          "start": 27.003,
+          "end": 27.236
+        },
+        {
+          "text": "think",
+          "start": 27.236,
+          "end": 27.624
+        },
+        {
+          "text": "carefully",
+          "start": 27.624,
+          "end": 28.323
+        }
+      ]
+    },
+    {
+      "start": 28.323,
+      "end": 30.091,
+      "text": "TOO PIP TUCKED THE",
+      "words": [
+        {
+          "text": "too",
+          "start": 28.323,
+          "end": 28.556
+        },
+        {
+          "text": "Pip",
+          "start": 29.206,
+          "end": 29.427
+        },
+        {
+          "text": "tucked",
+          "start": 29.427,
+          "end": 29.869
+        },
+        {
+          "text": "the",
+          "start": 29.869,
+          "end": 30.091
+        }
+      ]
+    },
+    {
+      "start": 30.091,
+      "end": 31.565,
+      "text": "COMPASS SAFELY INTO HIS",
+      "words": [
+        {
+          "text": "compass",
+          "start": 30.091,
+          "end": 30.607
+        },
+        {
+          "text": "safely",
+          "start": 30.607,
+          "end": 31.049
+        },
+        {
+          "text": "into",
+          "start": 31.049,
+          "end": 31.344
+        },
+        {
+          "text": "his",
+          "start": 31.344,
+          "end": 31.565
+        }
+      ]
+    },
+    {
+      "start": 31.565,
+      "end": 32.892,
+      "text": "LITTLE TEAL SCARF AND",
+      "words": [
+        {
+          "text": "little",
+          "start": 31.565,
+          "end": 32.007
+        },
+        {
+          "text": "teal",
+          "start": 32.007,
+          "end": 32.302
+        },
+        {
+          "text": "scarf",
+          "start": 32.302,
+          "end": 32.671
+        },
+        {
+          "text": "and",
+          "start": 32.671,
+          "end": 32.892
+        }
+      ]
+    },
+    {
+      "start": 32.892,
+      "end": 34.366,
+      "text": "HURRIED OUTSIDE TO PLAY",
+      "words": [
+        {
+          "text": "hurried",
+          "start": 32.892,
+          "end": 33.408
+        },
+        {
+          "text": "outside",
+          "start": 33.408,
+          "end": 33.924
+        },
+        {
+          "text": "to",
+          "start": 33.924,
+          "end": 34.071
+        },
+        {
+          "text": "play",
+          "start": 34.071,
+          "end": 34.366
+        }
+      ]
+    },
+    {
+      "start": 35.016,
+      "end": 36.782,
+      "text": "A PLAYFUL SNOWFLAKE LANDED",
+      "words": [
+        {
+          "text": "A",
+          "start": 35.016,
+          "end": 35.093
+        },
+        {
+          "text": "playful",
+          "start": 35.093,
+          "end": 35.63
+        },
+        {
+          "text": "snowflake",
+          "start": 35.63,
+          "end": 36.322
+        },
+        {
+          "text": "landed",
+          "start": 36.322,
+          "end": 36.782
+        }
+      ]
+    },
+    {
+      "start": 36.782,
+      "end": 37.704,
+      "text": "ON HIS BEAK AND",
+      "words": [
+        {
+          "text": "on",
+          "start": 36.782,
+          "end": 36.936
+        },
+        {
+          "text": "his",
+          "start": 36.936,
+          "end": 37.166
+        },
+        {
+          "text": "beak",
+          "start": 37.166,
+          "end": 37.474
+        },
+        {
+          "text": "and",
+          "start": 37.474,
+          "end": 37.704
+        }
+      ]
+    },
+    {
+      "start": 37.704,
+      "end": 38.779,
+      "text": "PIP GIGGLED AS HE",
+      "words": [
+        {
+          "text": "Pip",
+          "start": 37.704,
+          "end": 37.934
+        },
+        {
+          "text": "giggled",
+          "start": 37.934,
+          "end": 38.472
+        },
+        {
+          "text": "as",
+          "start": 38.472,
+          "end": 38.626
+        },
+        {
+          "text": "he",
+          "start": 38.626,
+          "end": 38.779
+        }
+      ]
+    },
+    {
+      "start": 38.779,
+      "end": 40.008,
+      "text": "CHASED IT ALONG THE",
+      "words": [
+        {
+          "text": "chased",
+          "start": 38.779,
+          "end": 39.24
+        },
+        {
+          "text": "it",
+          "start": 39.24,
+          "end": 39.394
+        },
+        {
+          "text": "along",
+          "start": 39.394,
+          "end": 39.778
+        },
+        {
+          "text": "the",
+          "start": 39.778,
+          "end": 40.008
+        }
+      ]
+    },
+    {
+      "start": 40.008,
+      "end": 41.723,
+      "text": "SHORE SOON A GUST",
+      "words": [
+        {
+          "text": "shore",
+          "start": 40.008,
+          "end": 40.392
+        },
+        {
+          "text": "Soon",
+          "start": 41.042,
+          "end": 41.345
+        },
+        {
+          "text": "a",
+          "start": 41.345,
+          "end": 41.42
+        },
+        {
+          "text": "gust",
+          "start": 41.42,
+          "end": 41.723
+        }
+      ]
+    },
+    {
+      "start": 41.723,
+      "end": 43.01,
+      "text": "OF WIND SWEPT ACROSS",
+      "words": [
+        {
+          "text": "of",
+          "start": 41.723,
+          "end": 41.875
+        },
+        {
+          "text": "wind",
+          "start": 41.875,
+          "end": 42.177
+        },
+        {
+          "text": "swept",
+          "start": 42.177,
+          "end": 42.556
+        },
+        {
+          "text": "across",
+          "start": 42.556,
+          "end": 43.01
+        }
+      ]
+    },
+    {
+      "start": 43.01,
+      "end": 44.297,
+      "text": "THE BEACH AND LIFTED",
+      "words": [
+        {
+          "text": "the",
+          "start": 43.01,
+          "end": 43.237
+        },
+        {
+          "text": "beach",
+          "start": 43.237,
+          "end": 43.616
+        },
+        {
+          "text": "and",
+          "start": 43.616,
+          "end": 43.843
+        },
+        {
+          "text": "lifted",
+          "start": 43.843,
+          "end": 44.297
+        }
+      ]
+    },
+    {
+      "start": 44.297,
+      "end": 45.584,
+      "text": "THE COMPASS FROM HIS",
+      "words": [
+        {
+          "text": "the",
+          "start": 44.297,
+          "end": 44.524
+        },
+        {
+          "text": "compass",
+          "start": 44.524,
+          "end": 45.054
+        },
+        {
+          "text": "from",
+          "start": 45.054,
+          "end": 45.356
+        },
+        {
+          "text": "his",
+          "start": 45.356,
+          "end": 45.584
+        }
+      ]
+    },
+    {
+      "start": 45.584,
+      "end": 47.464,
+      "text": "SCARF PIP WATCHED IN",
+      "words": [
+        {
+          "text": "scarf",
+          "start": 45.584,
+          "end": 45.962
+        },
+        {
+          "text": "Pip",
+          "start": 46.612,
+          "end": 46.825
+        },
+        {
+          "text": "watched",
+          "start": 46.825,
+          "end": 47.322
+        },
+        {
+          "text": "in",
+          "start": 47.322,
+          "end": 47.464
+        }
+      ]
+    },
+    {
+      "start": 47.464,
+      "end": 48.885,
+      "text": "SURPRISE AS THE COMPASS",
+      "words": [
+        {
+          "text": "surprise",
+          "start": 47.464,
+          "end": 48.033
+        },
+        {
+          "text": "as",
+          "start": 48.033,
+          "end": 48.175
+        },
+        {
+          "text": "the",
+          "start": 48.175,
+          "end": 48.388
+        },
+        {
+          "text": "compass",
+          "start": 48.388,
+          "end": 48.885
+        }
+      ]
+    },
+    {
+      "start": 48.885,
+      "end": 50.093,
+      "text": "SKIDDED OVER THE ICE",
+      "words": [
+        {
+          "text": "skidded",
+          "start": 48.885,
+          "end": 49.383
+        },
+        {
+          "text": "over",
+          "start": 49.383,
+          "end": 49.667
+        },
+        {
+          "text": "the",
+          "start": 49.667,
+          "end": 49.88
+        },
+        {
+          "text": "ice",
+          "start": 49.88,
+          "end": 50.093
+        }
+      ]
+    },
+    {
+      "start": 50.093,
+      "end": 51.585,
+      "text": "AND DISAPPEARED BEHIND A",
+      "words": [
+        {
+          "text": "and",
+          "start": 50.093,
+          "end": 50.306
+        },
+        {
+          "text": "disappeared",
+          "start": 50.306,
+          "end": 51.088
+        },
+        {
+          "text": "behind",
+          "start": 51.088,
+          "end": 51.514
+        },
+        {
+          "text": "a",
+          "start": 51.514,
+          "end": 51.585
+        }
+      ]
+    },
+    {
+      "start": 51.585,
+      "end": 53.057,
+      "text": "RIDGE OH NO",
+      "words": [
+        {
+          "text": "ridge",
+          "start": 51.585,
+          "end": 51.94
+        },
+        {
+          "text": "Oh",
+          "start": 52.59,
+          "end": 52.823
+        },
+        {
+          "text": "no",
+          "start": 52.823,
+          "end": 53.057
+        }
+      ]
+    },
+    {
+      "start": 53.057,
+      "end": 55.273,
+      "text": "GRANDPA'S COMPASS PIP",
+      "words": [
+        {
+          "text": "Grandpa's",
+          "start": 53.057,
+          "end": 54.106
+        },
+        {
+          "text": "compass",
+          "start": 54.106,
+          "end": 54.923
+        },
+        {
+          "text": "Pip",
+          "start": 54.923,
+          "end": 55.273
+        }
+      ]
+    },
+    {
+      "start": 55.273,
+      "end": 57.606,
+      "text": "CRIED HURRYING AFTER IT",
+      "words": [
+        {
+          "text": "cried",
+          "start": 55.273,
+          "end": 55.856
+        },
+        {
+          "text": "hurrying",
+          "start": 55.856,
+          "end": 56.789
+        },
+        {
+          "text": "after",
+          "start": 56.789,
+          "end": 57.373
+        },
+        {
+          "text": "it",
+          "start": 57.373,
+          "end": 57.606
+        }
+      ]
+    },
+    {
+      "start": 57.956,
+      "end": 58.841,
+      "text": "OH NO I HAVE",
+      "words": [
+        {
+          "text": "Oh",
+          "start": 57.956,
+          "end": 58.153
+        },
+        {
+          "text": "no",
+          "start": 58.153,
+          "end": 58.349
+        },
+        {
+          "text": "I",
+          "start": 58.349,
+          "end": 58.448
+        },
+        {
+          "text": "have",
+          "start": 58.448,
+          "end": 58.841
+        }
+      ]
+    },
+    {
+      "start": 58.841,
+      "end": 61.004,
+      "text": "TO FIND GRANDPA'S COMPASS",
+      "words": [
+        {
+          "text": "to",
+          "start": 58.841,
+          "end": 59.038
+        },
+        {
+          "text": "find",
+          "start": 59.038,
+          "end": 59.431
+        },
+        {
+          "text": "Grandpa's",
+          "start": 59.431,
+          "end": 60.316
+        },
+        {
+          "text": "compass",
+          "start": 60.316,
+          "end": 61.004
+        }
+      ]
+    },
+    {
+      "start": 61.654,
+      "end": 62.918,
+      "text": "THE WIND GREW STRONGER",
+      "words": [
+        {
+          "text": "The",
+          "start": 61.654,
+          "end": 61.854
+        },
+        {
+          "text": "wind",
+          "start": 61.854,
+          "end": 62.12
+        },
+        {
+          "text": "grew",
+          "start": 62.12,
+          "end": 62.386
+        },
+        {
+          "text": "stronger",
+          "start": 62.386,
+          "end": 62.918
+        }
+      ]
+    },
+    {
+      "start": 62.918,
+      "end": 64.182,
+      "text": "AND THE FAMILIAR SHORE",
+      "words": [
+        {
+          "text": "and",
+          "start": 62.918,
+          "end": 63.118
+        },
+        {
+          "text": "the",
+          "start": 63.118,
+          "end": 63.317
+        },
+        {
+          "text": "familiar",
+          "start": 63.317,
+          "end": 63.85
+        },
+        {
+          "text": "shore",
+          "start": 63.85,
+          "end": 64.182
+        }
+      ]
+    },
+    {
+      "start": 64.182,
+      "end": 65.513,
+      "text": "BEGAN TO LOOK DIFFERENT",
+      "words": [
+        {
+          "text": "began",
+          "start": 64.182,
+          "end": 64.515
+        },
+        {
+          "text": "to",
+          "start": 64.515,
+          "end": 64.648
+        },
+        {
+          "text": "look",
+          "start": 64.648,
+          "end": 64.914
+        },
+        {
+          "text": "different",
+          "start": 64.914,
+          "end": 65.513
+        }
+      ]
+    },
+    {
+      "start": 65.513,
+      "end": 66.91,
+      "text": "BENEATH THE BLOWING SNOW",
+      "words": [
+        {
+          "text": "beneath",
+          "start": 65.513,
+          "end": 65.979
+        },
+        {
+          "text": "the",
+          "start": 65.979,
+          "end": 66.178
+        },
+        {
+          "text": "blowing",
+          "start": 66.178,
+          "end": 66.644
+        },
+        {
+          "text": "snow",
+          "start": 66.644,
+          "end": 66.91
+        }
+      ]
+    },
+    {
+      "start": 67.56,
+      "end": 68.778,
+      "text": "PIP STOPPED BESIDE A",
+      "words": [
+        {
+          "text": "Pip",
+          "start": 67.56,
+          "end": 67.775
+        },
+        {
+          "text": "stopped",
+          "start": 67.775,
+          "end": 68.277
+        },
+        {
+          "text": "beside",
+          "start": 68.277,
+          "end": 68.707
+        },
+        {
+          "text": "a",
+          "start": 68.707,
+          "end": 68.778
+        }
+      ]
+    },
+    {
+      "start": 68.778,
+      "end": 69.925,
+      "text": "CLUSTER OF BLUE ICE",
+      "words": [
+        {
+          "text": "cluster",
+          "start": 68.778,
+          "end": 69.28
+        },
+        {
+          "text": "of",
+          "start": 69.28,
+          "end": 69.423
+        },
+        {
+          "text": "blue",
+          "start": 69.423,
+          "end": 69.71
+        },
+        {
+          "text": "ice",
+          "start": 69.71,
+          "end": 69.925
+        }
+      ]
+    },
+    {
+      "start": 69.925,
+      "end": 71.0,
+      "text": "ROCKS AND TRIED TO",
+      "words": [
+        {
+          "text": "rocks",
+          "start": 69.925,
+          "end": 70.284
+        },
+        {
+          "text": "and",
+          "start": 70.284,
+          "end": 70.499
+        },
+        {
+          "text": "tried",
+          "start": 70.499,
+          "end": 70.857
+        },
+        {
+          "text": "to",
+          "start": 70.857,
+          "end": 71.0
+        }
+      ]
+    },
+    {
+      "start": 71.0,
+      "end": 72.29,
+      "text": "REMEMBER WHICH WAY HE",
+      "words": [
+        {
+          "text": "remember",
+          "start": 71.0,
+          "end": 71.574
+        },
+        {
+          "text": "which",
+          "start": 71.574,
+          "end": 71.932
+        },
+        {
+          "text": "way",
+          "start": 71.932,
+          "end": 72.147
+        },
+        {
+          "text": "he",
+          "start": 72.147,
+          "end": 72.29
+        }
+      ]
+    },
+    {
+      "start": 72.29,
+      "end": 73.974,
+      "text": "HAD COME HE COULD",
+      "words": [
+        {
+          "text": "had",
+          "start": 72.29,
+          "end": 72.505
+        },
+        {
+          "text": "come",
+          "start": 72.505,
+          "end": 72.792
+        },
+        {
+          "text": "He",
+          "start": 73.442,
+          "end": 73.594
+        },
+        {
+          "text": "could",
+          "start": 73.594,
+          "end": 73.974
+        }
+      ]
+    },
+    {
+      "start": 73.974,
+      "end": 75.039,
+      "text": "NO LONGER SEE HIS",
+      "words": [
+        {
+          "text": "no",
+          "start": 73.974,
+          "end": 74.127
+        },
+        {
+          "text": "longer",
+          "start": 74.127,
+          "end": 74.583
+        },
+        {
+          "text": "see",
+          "start": 74.583,
+          "end": 74.811
+        },
+        {
+          "text": "his",
+          "start": 74.811,
+          "end": 75.039
+        }
+      ]
+    },
+    {
+      "start": 75.039,
+      "end": 76.18,
+      "text": "HOME AND HIS BRAVE",
+      "words": [
+        {
+          "text": "home",
+          "start": 75.039,
+          "end": 75.344
+        },
+        {
+          "text": "and",
+          "start": 75.344,
+          "end": 75.572
+        },
+        {
+          "text": "his",
+          "start": 75.572,
+          "end": 75.8
+        },
+        {
+          "text": "brave",
+          "start": 75.8,
+          "end": 76.18
+        }
+      ]
+    },
+    {
+      "start": 76.18,
+      "end": 77.549,
+      "text": "LITTLE HEART BEGAN TO",
+      "words": [
+        {
+          "text": "little",
+          "start": 76.18,
+          "end": 76.637
+        },
+        {
+          "text": "heart",
+          "start": 76.637,
+          "end": 77.017
+        },
+        {
+          "text": "began",
+          "start": 77.017,
+          "end": 77.397
+        },
+        {
+          "text": "to",
+          "start": 77.397,
+          "end": 77.549
+        }
+      ]
+    },
+    {
+      "start": 77.549,
+      "end": 79.679,
+      "text": "BEAT QUICKLY JUST THEN",
+      "words": [
+        {
+          "text": "beat",
+          "start": 77.549,
+          "end": 77.854
+        },
+        {
+          "text": "quickly",
+          "start": 77.854,
+          "end": 78.386
+        },
+        {
+          "text": "Just",
+          "start": 79.036,
+          "end": 79.358
+        },
+        {
+          "text": "then",
+          "start": 79.358,
+          "end": 79.679
+        }
+      ]
+    },
+    {
+      "start": 79.679,
+      "end": 81.046,
+      "text": "MIMI THE SEAL POPPED",
+      "words": [
+        {
+          "text": "Mimi",
+          "start": 79.679,
+          "end": 80.001
+        },
+        {
+          "text": "the",
+          "start": 80.001,
+          "end": 80.242
+        },
+        {
+          "text": "seal",
+          "start": 80.242,
+          "end": 80.564
+        },
+        {
+          "text": "popped",
+          "start": 80.564,
+          "end": 81.046
+        }
+      ]
+    },
+    {
+      "start": 81.046,
+      "end": 82.011,
+      "text": "HER HEAD OUT OF",
+      "words": [
+        {
+          "text": "her",
+          "start": 81.046,
+          "end": 81.287
+        },
+        {
+          "text": "head",
+          "start": 81.287,
+          "end": 81.609
+        },
+        {
+          "text": "out",
+          "start": 81.609,
+          "end": 81.85
+        },
+        {
+          "text": "of",
+          "start": 81.85,
+          "end": 82.011
+        }
+      ]
+    },
+    {
+      "start": 82.011,
+      "end": 83.136,
+      "text": "A NEARBY PATCH OF",
+      "words": [
+        {
+          "text": "a",
+          "start": 82.011,
+          "end": 82.091
+        },
+        {
+          "text": "nearby",
+          "start": 82.091,
+          "end": 82.574
+        },
+        {
+          "text": "patch",
+          "start": 82.574,
+          "end": 82.976
+        },
+        {
+          "text": "of",
+          "start": 82.976,
+          "end": 83.136
+        }
+      ]
+    },
+    {
+      "start": 83.136,
+      "end": 85.056,
+      "text": "OPEN WATER PIP ARE",
+      "words": [
+        {
+          "text": "open",
+          "start": 83.136,
+          "end": 83.458
+        },
+        {
+          "text": "water",
+          "start": 83.458,
+          "end": 83.86
+        },
+        {
+          "text": "Pip",
+          "start": 84.51,
+          "end": 84.783
+        },
+        {
+          "text": "are",
+          "start": 84.783,
+          "end": 85.056
+        }
+      ]
+    },
+    {
+      "start": 85.056,
+      "end": 87.057,
+      "text": "YOU LOOKING FOR SOMETHING",
+      "words": [
+        {
+          "text": "you",
+          "start": 85.056,
+          "end": 85.329
+        },
+        {
+          "text": "looking",
+          "start": 85.329,
+          "end": 85.966
+        },
+        {
+          "text": "for",
+          "start": 85.966,
+          "end": 86.239
+        },
+        {
+          "text": "something",
+          "start": 86.239,
+          "end": 87.057
+        }
+      ]
+    },
+    {
+      "start": 87.057,
+      "end": 89.099,
+      "text": "MIMI ASKED KINDLY PIP",
+      "words": [
+        {
+          "text": "Mimi",
+          "start": 87.057,
+          "end": 87.421
+        },
+        {
+          "text": "asked",
+          "start": 87.421,
+          "end": 87.876
+        },
+        {
+          "text": "kindly",
+          "start": 87.876,
+          "end": 88.422
+        },
+        {
+          "text": "Pip",
+          "start": 88.772,
+          "end": 89.099
+        }
+      ]
+    },
+    {
+      "start": 89.099,
+      "end": 90.949,
+      "text": "YOU LOOK WORRIED CAN",
+      "words": [
+        {
+          "text": "you",
+          "start": 89.099,
+          "end": 89.425
+        },
+        {
+          "text": "look",
+          "start": 89.425,
+          "end": 89.861
+        },
+        {
+          "text": "worried",
+          "start": 89.861,
+          "end": 90.623
+        },
+        {
+          "text": "Can",
+          "start": 90.623,
+          "end": 90.949
+        }
+      ]
+    },
+    {
+      "start": 90.949,
+      "end": 92.671,
+      "text": "I HELP YOU PIP",
+      "words": [
+        {
+          "text": "I",
+          "start": 90.949,
+          "end": 91.058
+        },
+        {
+          "text": "help",
+          "start": 91.058,
+          "end": 91.493
+        },
+        {
+          "text": "you",
+          "start": 91.493,
+          "end": 91.82
+        },
+        {
+          "text": "Pip",
+          "start": 92.47,
+          "end": 92.671
+        }
+      ]
+    },
+    {
+      "start": 92.671,
+      "end": 94.215,
+      "text": "EXPLAINED THAT THE COMPASS",
+      "words": [
+        {
+          "text": "explained",
+          "start": 92.671,
+          "end": 93.276
+        },
+        {
+          "text": "that",
+          "start": 93.276,
+          "end": 93.544
+        },
+        {
+          "text": "the",
+          "start": 93.544,
+          "end": 93.745
+        },
+        {
+          "text": "compass",
+          "start": 93.745,
+          "end": 94.215
+        }
+      ]
+    },
+    {
+      "start": 94.215,
+      "end": 95.222,
+      "text": "HAD BLOWN AWAY AND",
+      "words": [
+        {
+          "text": "had",
+          "start": 94.215,
+          "end": 94.417
+        },
+        {
+          "text": "blown",
+          "start": 94.417,
+          "end": 94.752
+        },
+        {
+          "text": "away",
+          "start": 94.752,
+          "end": 95.021
+        },
+        {
+          "text": "and",
+          "start": 95.021,
+          "end": 95.222
+        }
+      ]
+    },
+    {
+      "start": 95.222,
+      "end": 96.162,
+      "text": "THAT HE COULD NOT",
+      "words": [
+        {
+          "text": "that",
+          "start": 95.222,
+          "end": 95.491
+        },
+        {
+          "text": "he",
+          "start": 95.491,
+          "end": 95.625
+        },
+        {
+          "text": "could",
+          "start": 95.625,
+          "end": 95.961
+        },
+        {
+          "text": "not",
+          "start": 95.961,
+          "end": 96.162
+        }
+      ]
+    },
+    {
+      "start": 96.162,
+      "end": 97.102,
+      "text": "FIND HIS WAY HOME",
+      "words": [
+        {
+          "text": "find",
+          "start": 96.162,
+          "end": 96.431
+        },
+        {
+          "text": "his",
+          "start": 96.431,
+          "end": 96.632
+        },
+        {
+          "text": "way",
+          "start": 96.632,
+          "end": 96.833
+        },
+        {
+          "text": "home",
+          "start": 96.833,
+          "end": 97.102
+        }
+      ]
+    },
+    {
+      "start": 97.452,
+      "end": 98.477,
+      "text": "THE WIND TOOK MY",
+      "words": [
+        {
+          "text": "The",
+          "start": 97.452,
+          "end": 97.689
+        },
+        {
+          "text": "wind",
+          "start": 97.689,
+          "end": 98.004
+        },
+        {
+          "text": "took",
+          "start": 98.004,
+          "end": 98.319
+        },
+        {
+          "text": "my",
+          "start": 98.319,
+          "end": 98.477
+        }
+      ]
+    },
+    {
+      "start": 98.477,
+      "end": 99.581,
+      "text": "COMPASS AND NOW I",
+      "words": [
+        {
+          "text": "compass",
+          "start": 98.477,
+          "end": 99.029
+        },
+        {
+          "text": "and",
+          "start": 99.029,
+          "end": 99.266
+        },
+        {
+          "text": "now",
+          "start": 99.266,
+          "end": 99.502
+        },
+        {
+          "text": "I",
+          "start": 99.502,
+          "end": 99.581
+        }
+      ]
+    },
+    {
+      "start": 99.581,
+      "end": 100.764,
+      "text": "CANNOT SEE MY HOME",
+      "words": [
+        {
+          "text": "cannot",
+          "start": 99.581,
+          "end": 100.054
+        },
+        {
+          "text": "see",
+          "start": 100.054,
+          "end": 100.291
+        },
+        {
+          "text": "my",
+          "start": 100.291,
+          "end": 100.449
+        },
+        {
+          "text": "home",
+          "start": 100.449,
+          "end": 100.764
+        }
+      ]
+    },
+    {
+      "start": 101.414,
+      "end": 102.683,
+      "text": "MIMI PROMISED TO HELP",
+      "words": [
+        {
+          "text": "Mimi",
+          "start": 101.414,
+          "end": 101.696
+        },
+        {
+          "text": "promised",
+          "start": 101.696,
+          "end": 102.26
+        },
+        {
+          "text": "to",
+          "start": 102.26,
+          "end": 102.401
+        },
+        {
+          "text": "help",
+          "start": 102.401,
+          "end": 102.683
+        }
+      ]
+    },
+    {
+      "start": 102.683,
+      "end": 103.811,
+      "text": "AND THE TWO FRIENDS",
+      "words": [
+        {
+          "text": "and",
+          "start": 102.683,
+          "end": 102.894
+        },
+        {
+          "text": "the",
+          "start": 102.894,
+          "end": 103.106
+        },
+        {
+          "text": "two",
+          "start": 103.106,
+          "end": 103.317
+        },
+        {
+          "text": "friends",
+          "start": 103.317,
+          "end": 103.811
+        }
+      ]
+    },
+    {
+      "start": 103.811,
+      "end": 105.573,
+      "text": "SEARCHED CAREFULLY ALONG THE",
+      "words": [
+        {
+          "text": "searched",
+          "start": 103.811,
+          "end": 104.375
+        },
+        {
+          "text": "carefully",
+          "start": 104.375,
+          "end": 105.01
+        },
+        {
+          "text": "along",
+          "start": 105.01,
+          "end": 105.362
+        },
+        {
+          "text": "the",
+          "start": 105.362,
+          "end": 105.573
+        }
+      ]
+    },
+    {
+      "start": 105.573,
+      "end": 107.428,
+      "text": "RIDGE THEY FOUND TINY",
+      "words": [
+        {
+          "text": "ridge",
+          "start": 105.573,
+          "end": 105.926
+        },
+        {
+          "text": "They",
+          "start": 106.576,
+          "end": 106.838
+        },
+        {
+          "text": "found",
+          "start": 106.838,
+          "end": 107.166
+        },
+        {
+          "text": "tiny",
+          "start": 107.166,
+          "end": 107.428
+        }
+      ]
+    },
+    {
+      "start": 107.428,
+      "end": 108.345,
+      "text": "MARKS IN THE SNOW",
+      "words": [
+        {
+          "text": "marks",
+          "start": 107.428,
+          "end": 107.755
+        },
+        {
+          "text": "in",
+          "start": 107.755,
+          "end": 107.886
+        },
+        {
+          "text": "the",
+          "start": 107.886,
+          "end": 108.083
+        },
+        {
+          "text": "snow",
+          "start": 108.083,
+          "end": 108.345
+        }
+      ]
+    },
+    {
+      "start": 108.345,
+      "end": 109.524,
+      "text": "WHERE THE COMPASS HAD",
+      "words": [
+        {
+          "text": "where",
+          "start": 108.345,
+          "end": 108.672
+        },
+        {
+          "text": "the",
+          "start": 108.672,
+          "end": 108.869
+        },
+        {
+          "text": "compass",
+          "start": 108.869,
+          "end": 109.328
+        },
+        {
+          "text": "had",
+          "start": 109.328,
+          "end": 109.524
+        }
+      ]
+    },
+    {
+      "start": 109.524,
+      "end": 110.9,
+      "text": "BOUNCED SO THEY FOLLOWED",
+      "words": [
+        {
+          "text": "bounced",
+          "start": 109.524,
+          "end": 109.983
+        },
+        {
+          "text": "so",
+          "start": 109.983,
+          "end": 110.114
+        },
+        {
+          "text": "they",
+          "start": 110.114,
+          "end": 110.376
+        },
+        {
+          "text": "followed",
+          "start": 110.376,
+          "end": 110.9
+        }
+      ]
+    },
+    {
+      "start": 110.9,
+      "end": 112.714,
+      "text": "THE TRAIL THE TRAIL",
+      "words": [
+        {
+          "text": "the",
+          "start": 110.9,
+          "end": 111.096
+        },
+        {
+          "text": "trail",
+          "start": 111.096,
+          "end": 111.424
+        },
+        {
+          "text": "The",
+          "start": 112.074,
+          "end": 112.314
+        },
+        {
+          "text": "trail",
+          "start": 112.314,
+          "end": 112.714
+        }
+      ]
+    },
+    {
+      "start": 112.714,
+      "end": 113.674,
+      "text": "LED TO A NARROW",
+      "words": [
+        {
+          "text": "led",
+          "start": 112.714,
+          "end": 112.954
+        },
+        {
+          "text": "to",
+          "start": 112.954,
+          "end": 113.114
+        },
+        {
+          "text": "a",
+          "start": 113.114,
+          "end": 113.194
+        },
+        {
+          "text": "narrow",
+          "start": 113.194,
+          "end": 113.674
+        }
+      ]
+    },
+    {
+      "start": 113.674,
+      "end": 115.434,
+      "text": "GAP BETWEEN TWO SPARKLING",
+      "words": [
+        {
+          "text": "gap",
+          "start": 113.674,
+          "end": 113.914
+        },
+        {
+          "text": "between",
+          "start": 113.914,
+          "end": 114.474
+        },
+        {
+          "text": "two",
+          "start": 114.474,
+          "end": 114.714
+        },
+        {
+          "text": "sparkling",
+          "start": 114.714,
+          "end": 115.434
+        }
+      ]
+    },
+    {
+      "start": 115.434,
+      "end": 117.301,
+      "text": "BLUE ICE ROCKS PIP",
+      "words": [
+        {
+          "text": "blue",
+          "start": 115.434,
+          "end": 115.754
+        },
+        {
+          "text": "ice",
+          "start": 115.754,
+          "end": 115.994
+        },
+        {
+          "text": "rocks",
+          "start": 115.994,
+          "end": 116.394
+        },
+        {
+          "text": "Pip",
+          "start": 117.044,
+          "end": 117.301
+        }
+      ]
+    },
+    {
+      "start": 117.301,
+      "end": 118.846,
+      "text": "FELT NERVOUS BUT MIMI",
+      "words": [
+        {
+          "text": "felt",
+          "start": 117.301,
+          "end": 117.645
+        },
+        {
+          "text": "nervous",
+          "start": 117.645,
+          "end": 118.246
+        },
+        {
+          "text": "but",
+          "start": 118.246,
+          "end": 118.503
+        },
+        {
+          "text": "Mimi",
+          "start": 118.503,
+          "end": 118.846
+        }
+      ]
+    },
+    {
+      "start": 118.846,
+      "end": 120.306,
+      "text": "REMINDED HIM TO TAKE",
+      "words": [
+        {
+          "text": "reminded",
+          "start": 118.846,
+          "end": 119.533
+        },
+        {
+          "text": "him",
+          "start": 119.533,
+          "end": 119.791
+        },
+        {
+          "text": "to",
+          "start": 119.791,
+          "end": 119.962
+        },
+        {
+          "text": "take",
+          "start": 119.962,
+          "end": 120.306
+        }
+      ]
+    },
+    {
+      "start": 120.306,
+      "end": 121.679,
+      "text": "ONE CAREFUL STEP AT",
+      "words": [
+        {
+          "text": "one",
+          "start": 120.306,
+          "end": 120.563
+        },
+        {
+          "text": "careful",
+          "start": 120.563,
+          "end": 121.164
+        },
+        {
+          "text": "step",
+          "start": 121.164,
+          "end": 121.507
+        },
+        {
+          "text": "at",
+          "start": 121.507,
+          "end": 121.679
+        }
+      ]
+    },
+    {
+      "start": 121.679,
+      "end": 123.03,
+      "text": "A TIME WE CAN",
+      "words": [
+        {
+          "text": "a",
+          "start": 121.679,
+          "end": 121.765
+        },
+        {
+          "text": "time",
+          "start": 121.765,
+          "end": 122.108
+        },
+        {
+          "text": "We",
+          "start": 122.458,
+          "end": 122.687
+        },
+        {
+          "text": "can",
+          "start": 122.687,
+          "end": 123.03
+        }
+      ]
+    },
+    {
+      "start": 123.03,
+      "end": 125.088,
+      "text": "GO SLOWLY ONE CAREFUL",
+      "words": [
+        {
+          "text": "go",
+          "start": 123.03,
+          "end": 123.258
+        },
+        {
+          "text": "slowly",
+          "start": 123.258,
+          "end": 123.945
+        },
+        {
+          "text": "One",
+          "start": 123.945,
+          "end": 124.288
+        },
+        {
+          "text": "careful",
+          "start": 124.288,
+          "end": 125.088
+        }
+      ]
+    },
+    {
+      "start": 125.088,
+      "end": 126.346,
+      "text": "STEP AT A TIME",
+      "words": [
+        {
+          "text": "step",
+          "start": 125.088,
+          "end": 125.546
+        },
+        {
+          "text": "at",
+          "start": 125.546,
+          "end": 125.774
+        },
+        {
+          "text": "a",
+          "start": 125.774,
+          "end": 125.889
+        },
+        {
+          "text": "time",
+          "start": 125.889,
+          "end": 126.346
+        }
+      ]
+    },
+    {
+      "start": 126.996,
+      "end": 128.784,
+      "text": "TOGETHER THEY WADDLED THROUGH",
+      "words": [
+        {
+          "text": "Together",
+          "start": 126.996,
+          "end": 127.546
+        },
+        {
+          "text": "they",
+          "start": 127.546,
+          "end": 127.821
+        },
+        {
+          "text": "waddled",
+          "start": 127.821,
+          "end": 128.303
+        },
+        {
+          "text": "through",
+          "start": 128.303,
+          "end": 128.784
+        }
+      ]
+    },
+    {
+      "start": 128.784,
+      "end": 129.885,
+      "text": "THE GAP AND SPOTTED",
+      "words": [
+        {
+          "text": "the",
+          "start": 128.784,
+          "end": 128.991
+        },
+        {
+          "text": "gap",
+          "start": 128.991,
+          "end": 129.197
+        },
+        {
+          "text": "and",
+          "start": 129.197,
+          "end": 129.403
+        },
+        {
+          "text": "spotted",
+          "start": 129.403,
+          "end": 129.885
+        }
+      ]
+    },
+    {
+      "start": 129.885,
+      "end": 131.26,
+      "text": "A FAMILIAR GOLDEN GLINT",
+      "words": [
+        {
+          "text": "a",
+          "start": 129.885,
+          "end": 129.953
+        },
+        {
+          "text": "familiar",
+          "start": 129.953,
+          "end": 130.504
+        },
+        {
+          "text": "golden",
+          "start": 130.504,
+          "end": 130.916
+        },
+        {
+          "text": "glint",
+          "start": 130.916,
+          "end": 131.26
+        }
+      ]
+    },
+    {
+      "start": 131.26,
+      "end": 133.285,
+      "text": "AHEAD THE COMPASS WAS",
+      "words": [
+        {
+          "text": "ahead",
+          "start": 131.26,
+          "end": 131.604
+        },
+        {
+          "text": "The",
+          "start": 132.254,
+          "end": 132.492
+        },
+        {
+          "text": "compass",
+          "start": 132.492,
+          "end": 133.047
+        },
+        {
+          "text": "was",
+          "start": 133.047,
+          "end": 133.285
+        }
+      ]
+    },
+    {
+      "start": 133.285,
+      "end": 134.87,
+      "text": "RESTING BESIDE A LITTLE",
+      "words": [
+        {
+          "text": "resting",
+          "start": 133.285,
+          "end": 133.84
+        },
+        {
+          "text": "beside",
+          "start": 133.84,
+          "end": 134.315
+        },
+        {
+          "text": "a",
+          "start": 134.315,
+          "end": 134.395
+        },
+        {
+          "text": "little",
+          "start": 134.395,
+          "end": 134.87
+        }
+      ]
+    },
+    {
+      "start": 134.87,
+      "end": 136.06,
+      "text": "MOUND OF SNOW SAFE",
+      "words": [
+        {
+          "text": "mound",
+          "start": 134.87,
+          "end": 135.267
+        },
+        {
+          "text": "of",
+          "start": 135.267,
+          "end": 135.425
+        },
+        {
+          "text": "snow",
+          "start": 135.425,
+          "end": 135.743
+        },
+        {
+          "text": "safe",
+          "start": 135.743,
+          "end": 136.06
+        }
+      ]
+    },
+    {
+      "start": 136.06,
+      "end": 138.05,
+      "text": "AND SHINY PIP PICKED",
+      "words": [
+        {
+          "text": "and",
+          "start": 136.06,
+          "end": 136.298
+        },
+        {
+          "text": "shiny",
+          "start": 136.298,
+          "end": 136.694
+        },
+        {
+          "text": "Pip",
+          "start": 137.344,
+          "end": 137.579
+        },
+        {
+          "text": "picked",
+          "start": 137.579,
+          "end": 138.05
+        }
+      ]
+    },
+    {
+      "start": 138.05,
+      "end": 139.071,
+      "text": "IT UP AND HUGGED",
+      "words": [
+        {
+          "text": "it",
+          "start": 138.05,
+          "end": 138.208
+        },
+        {
+          "text": "up",
+          "start": 138.208,
+          "end": 138.364
+        },
+        {
+          "text": "and",
+          "start": 138.364,
+          "end": 138.6
+        },
+        {
+          "text": "hugged",
+          "start": 138.6,
+          "end": 139.071
+        }
+      ]
+    },
+    {
+      "start": 139.071,
+      "end": 140.484,
+      "text": "IT CLOSE FEELING VERY",
+      "words": [
+        {
+          "text": "it",
+          "start": 139.071,
+          "end": 139.228
+        },
+        {
+          "text": "close",
+          "start": 139.228,
+          "end": 139.62
+        },
+        {
+          "text": "feeling",
+          "start": 139.62,
+          "end": 140.17
+        },
+        {
+          "text": "very",
+          "start": 140.17,
+          "end": 140.484
+        }
+      ]
+    },
+    {
+      "start": 140.484,
+      "end": 142.236,
+      "text": "RELIEVED I FOUND IT",
+      "words": [
+        {
+          "text": "relieved",
+          "start": 140.484,
+          "end": 141.112
+        },
+        {
+          "text": "I",
+          "start": 141.462,
+          "end": 141.559
+        },
+        {
+          "text": "found",
+          "start": 141.559,
+          "end": 142.042
+        },
+        {
+          "text": "it",
+          "start": 142.042,
+          "end": 142.236
+        }
+      ]
+    },
+    {
+      "start": 142.236,
+      "end": 143.977,
+      "text": "THANK YOU FOR HELPING",
+      "words": [
+        {
+          "text": "Thank",
+          "start": 142.236,
+          "end": 142.72
+        },
+        {
+          "text": "you",
+          "start": 142.72,
+          "end": 143.01
+        },
+        {
+          "text": "for",
+          "start": 143.01,
+          "end": 143.3
+        },
+        {
+          "text": "helping",
+          "start": 143.3,
+          "end": 143.977
+        }
+      ]
+    },
+    {
+      "start": 143.977,
+      "end": 145.652,
+      "text": "ME MIMI BUT THE",
+      "words": [
+        {
+          "text": "me",
+          "start": 143.977,
+          "end": 144.171
+        },
+        {
+          "text": "Mimi",
+          "start": 144.171,
+          "end": 144.558
+        },
+        {
+          "text": "But",
+          "start": 145.208,
+          "end": 145.43
+        },
+        {
+          "text": "the",
+          "start": 145.43,
+          "end": 145.652
+        }
+      ]
+    },
+    {
+      "start": 145.652,
+      "end": 147.056,
+      "text": "SNOW WAS STILL FALLING",
+      "words": [
+        {
+          "text": "snow",
+          "start": 145.652,
+          "end": 145.947
+        },
+        {
+          "text": "was",
+          "start": 145.947,
+          "end": 146.169
+        },
+        {
+          "text": "still",
+          "start": 146.169,
+          "end": 146.539
+        },
+        {
+          "text": "falling",
+          "start": 146.539,
+          "end": 147.056
+        }
+      ]
+    },
+    {
+      "start": 147.056,
+      "end": 147.944,
+      "text": "AND PIP WAS NOT",
+      "words": [
+        {
+          "text": "and",
+          "start": 147.056,
+          "end": 147.278
+        },
+        {
+          "text": "Pip",
+          "start": 147.278,
+          "end": 147.5
+        },
+        {
+          "text": "was",
+          "start": 147.5,
+          "end": 147.722
+        },
+        {
+          "text": "not",
+          "start": 147.722,
+          "end": 147.944
+        }
+      ]
+    },
+    {
+      "start": 147.944,
+      "end": 149.496,
+      "text": "SURE WHICH DIRECTION LED",
+      "words": [
+        {
+          "text": "sure",
+          "start": 147.944,
+          "end": 148.239
+        },
+        {
+          "text": "which",
+          "start": 148.239,
+          "end": 148.609
+        },
+        {
+          "text": "direction",
+          "start": 148.609,
+          "end": 149.274
+        },
+        {
+          "text": "led",
+          "start": 149.274,
+          "end": 149.496
+        }
+      ]
+    },
+    {
+      "start": 149.496,
+      "end": 151.474,
+      "text": "HOME MIMI POINTED OUT",
+      "words": [
+        {
+          "text": "home",
+          "start": 149.496,
+          "end": 149.792
+        },
+        {
+          "text": "Mimi",
+          "start": 150.442,
+          "end": 150.737
+        },
+        {
+          "text": "pointed",
+          "start": 150.737,
+          "end": 151.253
+        },
+        {
+          "text": "out",
+          "start": 151.253,
+          "end": 151.474
+        }
+      ]
+    },
+    {
+      "start": 151.474,
+      "end": 153.022,
+      "text": "THE TALL LIGHTHOUSE THAT",
+      "words": [
+        {
+          "text": "the",
+          "start": 151.474,
+          "end": 151.695
+        },
+        {
+          "text": "tall",
+          "start": 151.695,
+          "end": 151.99
+        },
+        {
+          "text": "lighthouse",
+          "start": 151.99,
+          "end": 152.727
+        },
+        {
+          "text": "that",
+          "start": 152.727,
+          "end": 153.022
+        }
+      ]
+    },
+    {
+      "start": 153.022,
+      "end": 154.57,
+      "text": "STOOD NEAR PIP'S VILLAGE",
+      "words": [
+        {
+          "text": "stood",
+          "start": 153.022,
+          "end": 153.391
+        },
+        {
+          "text": "near",
+          "start": 153.391,
+          "end": 153.685
+        },
+        {
+          "text": "Pip's",
+          "start": 153.685,
+          "end": 154.054
+        },
+        {
+          "text": "village",
+          "start": 154.054,
+          "end": 154.57
+        }
+      ]
+    },
+    {
+      "start": 155.22,
+      "end": 157.386,
+      "text": "PIP REMEMBERED GRANDPA WALLY'S",
+      "words": [
+        {
+          "text": "Pip",
+          "start": 155.22,
+          "end": 155.461
+        },
+        {
+          "text": "remembered",
+          "start": 155.461,
+          "end": 156.263
+        },
+        {
+          "text": "Grandpa",
+          "start": 156.263,
+          "end": 156.824
+        },
+        {
+          "text": "Wally's",
+          "start": 156.824,
+          "end": 157.386
+        }
+      ]
+    },
+    {
+      "start": 157.386,
+      "end": 158.91,
+      "text": "ADVICE USE THE COMPASS",
+      "words": [
+        {
+          "text": "advice",
+          "start": 157.386,
+          "end": 157.867
+        },
+        {
+          "text": "use",
+          "start": 157.867,
+          "end": 158.108
+        },
+        {
+          "text": "the",
+          "start": 158.108,
+          "end": 158.348
+        },
+        {
+          "text": "compass",
+          "start": 158.348,
+          "end": 158.91
+        }
+      ]
+    },
+    {
+      "start": 158.91,
+      "end": 160.193,
+      "text": "BUT ALSO NOTICE THE",
+      "words": [
+        {
+          "text": "but",
+          "start": 158.91,
+          "end": 159.15
+        },
+        {
+          "text": "also",
+          "start": 159.15,
+          "end": 159.471
+        },
+        {
+          "text": "notice",
+          "start": 159.471,
+          "end": 159.952
+        },
+        {
+          "text": "the",
+          "start": 159.952,
+          "end": 160.193
+        }
+      ]
+    },
+    {
+      "start": 160.193,
+      "end": 162.192,
+      "text": "WORLD AROUND YOU THE",
+      "words": [
+        {
+          "text": "world",
+          "start": 160.193,
+          "end": 160.594
+        },
+        {
+          "text": "around",
+          "start": 160.594,
+          "end": 161.075
+        },
+        {
+          "text": "you",
+          "start": 161.075,
+          "end": 161.316
+        },
+        {
+          "text": "The",
+          "start": 161.966,
+          "end": 162.192
+        }
+      ]
+    },
+    {
+      "start": 162.192,
+      "end": 164.148,
+      "text": "COMPASS NEEDLE POINTED TOWARD",
+      "words": [
+        {
+          "text": "compass",
+          "start": 162.192,
+          "end": 162.719
+        },
+        {
+          "text": "needle",
+          "start": 162.719,
+          "end": 163.17
+        },
+        {
+          "text": "pointed",
+          "start": 163.17,
+          "end": 163.697
+        },
+        {
+          "text": "toward",
+          "start": 163.697,
+          "end": 164.148
+        }
+      ]
+    },
+    {
+      "start": 164.148,
+      "end": 165.578,
+      "text": "THE LIGHTHOUSE JUST AS",
+      "words": [
+        {
+          "text": "the",
+          "start": 164.148,
+          "end": 164.374
+        },
+        {
+          "text": "lighthouse",
+          "start": 164.374,
+          "end": 165.127
+        },
+        {
+          "text": "just",
+          "start": 165.127,
+          "end": 165.428
+        },
+        {
+          "text": "as",
+          "start": 165.428,
+          "end": 165.578
+        }
+      ]
+    },
+    {
+      "start": 165.578,
+      "end": 167.662,
+      "text": "PIP EXPECTED WITH MIMI",
+      "words": [
+        {
+          "text": "Pip",
+          "start": 165.578,
+          "end": 165.804
+        },
+        {
+          "text": "expected",
+          "start": 165.804,
+          "end": 166.406
+        },
+        {
+          "text": "With",
+          "start": 167.056,
+          "end": 167.359
+        },
+        {
+          "text": "Mimi",
+          "start": 167.359,
+          "end": 167.662
+        }
+      ]
+    },
+    {
+      "start": 167.662,
+      "end": 169.176,
+      "text": "BESIDE HIM PIP FOLLOWED",
+      "words": [
+        {
+          "text": "beside",
+          "start": 167.662,
+          "end": 168.116
+        },
+        {
+          "text": "him",
+          "start": 168.116,
+          "end": 168.343
+        },
+        {
+          "text": "Pip",
+          "start": 168.343,
+          "end": 168.57
+        },
+        {
+          "text": "followed",
+          "start": 168.57,
+          "end": 169.176
+        }
+      ]
+    },
+    {
+      "start": 169.176,
+      "end": 170.463,
+      "text": "THE FAMILIAR LINE OF",
+      "words": [
+        {
+          "text": "the",
+          "start": 169.176,
+          "end": 169.403
+        },
+        {
+          "text": "familiar",
+          "start": 169.403,
+          "end": 170.009
+        },
+        {
+          "text": "line",
+          "start": 170.009,
+          "end": 170.312
+        },
+        {
+          "text": "of",
+          "start": 170.312,
+          "end": 170.463
+        }
+      ]
+    },
+    {
+      "start": 170.463,
+      "end": 171.902,
+      "text": "SNOWY ROCKS TOWARD THE",
+      "words": [
+        {
+          "text": "snowy",
+          "start": 170.463,
+          "end": 170.842
+        },
+        {
+          "text": "rocks",
+          "start": 170.842,
+          "end": 171.221
+        },
+        {
+          "text": "toward",
+          "start": 171.221,
+          "end": 171.675
+        },
+        {
+          "text": "the",
+          "start": 171.675,
+          "end": 171.902
+        }
+      ]
+    },
+    {
+      "start": 171.902,
+      "end": 173.809,
+      "text": "VILLAGE AT LAST THE",
+      "words": [
+        {
+          "text": "village",
+          "start": 171.902,
+          "end": 172.432
+        },
+        {
+          "text": "At",
+          "start": 173.082,
+          "end": 173.244
+        },
+        {
+          "text": "last",
+          "start": 173.244,
+          "end": 173.567
+        },
+        {
+          "text": "the",
+          "start": 173.567,
+          "end": 173.809
+        }
+      ]
+    },
+    {
+      "start": 173.809,
+      "end": 175.587,
+      "text": "LITTLE HOMES APPEARED AND",
+      "words": [
+        {
+          "text": "little",
+          "start": 173.809,
+          "end": 174.294
+        },
+        {
+          "text": "homes",
+          "start": 174.294,
+          "end": 174.698
+        },
+        {
+          "text": "appeared",
+          "start": 174.698,
+          "end": 175.344
+        },
+        {
+          "text": "and",
+          "start": 175.344,
+          "end": 175.587
+        }
+      ]
+    },
+    {
+      "start": 175.587,
+      "end": 177.364,
+      "text": "GRANDPA WALLY WAS WAITING",
+      "words": [
+        {
+          "text": "Grandpa",
+          "start": 175.587,
+          "end": 176.152
+        },
+        {
+          "text": "Wally",
+          "start": 176.152,
+          "end": 176.556
+        },
+        {
+          "text": "was",
+          "start": 176.556,
+          "end": 176.799
+        },
+        {
+          "text": "waiting",
+          "start": 176.799,
+          "end": 177.364
+        }
+      ]
+    },
+    {
+      "start": 177.364,
+      "end": 179.613,
+      "text": "OUTSIDE PIP RUSHED INTO",
+      "words": [
+        {
+          "text": "outside",
+          "start": 177.364,
+          "end": 177.93
+        },
+        {
+          "text": "Pip",
+          "start": 178.58,
+          "end": 178.818
+        },
+        {
+          "text": "rushed",
+          "start": 178.818,
+          "end": 179.295
+        },
+        {
+          "text": "into",
+          "start": 179.295,
+          "end": 179.613
+        }
+      ]
+    },
+    {
+      "start": 179.613,
+      "end": 181.6,
+      "text": "GRANDPA WALLY'S FLIPPERS AND",
+      "words": [
+        {
+          "text": "Grandpa",
+          "start": 179.613,
+          "end": 180.17
+        },
+        {
+          "text": "Wally's",
+          "start": 180.17,
+          "end": 180.726
+        },
+        {
+          "text": "flippers",
+          "start": 180.726,
+          "end": 181.362
+        },
+        {
+          "text": "and",
+          "start": 181.362,
+          "end": 181.6
+        }
+      ]
+    },
+    {
+      "start": 181.6,
+      "end": 182.713,
+      "text": "TOLD HIM HOW MIMI",
+      "words": [
+        {
+          "text": "told",
+          "start": 181.6,
+          "end": 181.918
+        },
+        {
+          "text": "him",
+          "start": 181.918,
+          "end": 182.156
+        },
+        {
+          "text": "how",
+          "start": 182.156,
+          "end": 182.395
+        },
+        {
+          "text": "Mimi",
+          "start": 182.395,
+          "end": 182.713
+        }
+      ]
+    },
+    {
+      "start": 182.713,
+      "end": 184.217,
+      "text": "HAD HELPED I FOUND",
+      "words": [
+        {
+          "text": "had",
+          "start": 182.713,
+          "end": 182.951
+        },
+        {
+          "text": "helped",
+          "start": 182.951,
+          "end": 183.428
+        },
+        {
+          "text": "I",
+          "start": 183.778,
+          "end": 183.851
+        },
+        {
+          "text": "found",
+          "start": 183.851,
+          "end": 184.217
+        }
+      ]
+    },
+    {
+      "start": 184.217,
+      "end": 185.459,
+      "text": "THE COMPASS AND MIMI",
+      "words": [
+        {
+          "text": "the",
+          "start": 184.217,
+          "end": 184.436
+        },
+        {
+          "text": "compass",
+          "start": 184.436,
+          "end": 184.947
+        },
+        {
+          "text": "and",
+          "start": 184.947,
+          "end": 185.167
+        },
+        {
+          "text": "Mimi",
+          "start": 185.167,
+          "end": 185.459
+        }
+      ]
+    },
+    {
+      "start": 185.459,
+      "end": 186.482,
+      "text": "HELPED ME FIND MY",
+      "words": [
+        {
+          "text": "helped",
+          "start": 185.459,
+          "end": 185.898
+        },
+        {
+          "text": "me",
+          "start": 185.898,
+          "end": 186.044
+        },
+        {
+          "text": "find",
+          "start": 186.044,
+          "end": 186.336
+        },
+        {
+          "text": "my",
+          "start": 186.336,
+          "end": 186.482
+        }
+      ]
+    },
+    {
+      "start": 186.482,
+      "end": 188.556,
+      "text": "WAY HOME GRANDPA WALLY",
+      "words": [
+        {
+          "text": "way",
+          "start": 186.482,
+          "end": 186.702
+        },
+        {
+          "text": "home",
+          "start": 186.702,
+          "end": 186.994
+        },
+        {
+          "text": "Grandpa",
+          "start": 187.644,
+          "end": 188.176
+        },
+        {
+          "text": "Wally",
+          "start": 188.176,
+          "end": 188.556
+        }
+      ]
+    },
+    {
+      "start": 188.556,
+      "end": 190.152,
+      "text": "THANKED MIMI AND PRAISED",
+      "words": [
+        {
+          "text": "thanked",
+          "start": 188.556,
+          "end": 189.088
+        },
+        {
+          "text": "Mimi",
+          "start": 189.088,
+          "end": 189.392
+        },
+        {
+          "text": "and",
+          "start": 189.392,
+          "end": 189.62
+        },
+        {
+          "text": "praised",
+          "start": 189.62,
+          "end": 190.152
+        }
+      ]
+    },
+    {
+      "start": 190.152,
+      "end": 191.444,
+      "text": "PIP FOR STAYING CALM",
+      "words": [
+        {
+          "text": "Pip",
+          "start": 190.152,
+          "end": 190.38
+        },
+        {
+          "text": "for",
+          "start": 190.38,
+          "end": 190.608
+        },
+        {
+          "text": "staying",
+          "start": 190.608,
+          "end": 191.14
+        },
+        {
+          "text": "calm",
+          "start": 191.14,
+          "end": 191.444
+        }
+      ]
+    },
+    {
+      "start": 191.444,
+      "end": 192.66,
+      "text": "AND ASKING FOR HELP",
+      "words": [
+        {
+          "text": "and",
+          "start": 191.444,
+          "end": 191.672
+        },
+        {
+          "text": "asking",
+          "start": 191.672,
+          "end": 192.128
+        },
+        {
+          "text": "for",
+          "start": 192.128,
+          "end": 192.356
+        },
+        {
+          "text": "help",
+          "start": 192.356,
+          "end": 192.66
+        }
+      ]
+    },
+    {
+      "start": 193.01,
+      "end": 194.25,
+      "text": "YOU WERE BRAVE PIP",
+      "words": [
+        {
+          "text": "You",
+          "start": 193.01,
+          "end": 193.258
+        },
+        {
+          "text": "were",
+          "start": 193.258,
+          "end": 193.589
+        },
+        {
+          "text": "brave",
+          "start": 193.589,
+          "end": 194.002
+        },
+        {
+          "text": "Pip",
+          "start": 194.002,
+          "end": 194.25
+        }
+      ]
+    },
+    {
+      "start": 194.25,
+      "end": 195.407,
+      "text": "AND YOU WERE WISE",
+      "words": [
+        {
+          "text": "And",
+          "start": 194.25,
+          "end": 194.498
+        },
+        {
+          "text": "you",
+          "start": 194.498,
+          "end": 194.746
+        },
+        {
+          "text": "were",
+          "start": 194.746,
+          "end": 195.077
+        },
+        {
+          "text": "wise",
+          "start": 195.077,
+          "end": 195.407
+        }
+      ]
+    },
+    {
+      "start": 195.407,
+      "end": 196.399,
+      "text": "ENOUGH TO ASK A",
+      "words": [
+        {
+          "text": "enough",
+          "start": 195.407,
+          "end": 195.903
+        },
+        {
+          "text": "to",
+          "start": 195.903,
+          "end": 196.069
+        },
+        {
+          "text": "ask",
+          "start": 196.069,
+          "end": 196.317
+        },
+        {
+          "text": "a",
+          "start": 196.317,
+          "end": 196.399
+        }
+      ]
+    },
+    {
+      "start": 196.399,
+      "end": 198.417,
+      "text": "FRIEND FOR HELP THAT",
+      "words": [
+        {
+          "text": "friend",
+          "start": 196.399,
+          "end": 196.895
+        },
+        {
+          "text": "for",
+          "start": 196.895,
+          "end": 197.143
+        },
+        {
+          "text": "help",
+          "start": 197.143,
+          "end": 197.474
+        },
+        {
+          "text": "That",
+          "start": 198.124,
+          "end": 198.417
+        }
+      ]
+    },
+    {
+      "start": 198.417,
+      "end": 199.662,
+      "text": "NIGHT PIP PLACED THE",
+      "words": [
+        {
+          "text": "night",
+          "start": 198.417,
+          "end": 198.783
+        },
+        {
+          "text": "Pip",
+          "start": 198.783,
+          "end": 199.003
+        },
+        {
+          "text": "placed",
+          "start": 199.003,
+          "end": 199.442
+        },
+        {
+          "text": "the",
+          "start": 199.442,
+          "end": 199.662
+        }
+      ]
+    },
+    {
+      "start": 199.662,
+      "end": 201.053,
+      "text": "COMPASS BESIDE HIS BED",
+      "words": [
+        {
+          "text": "compass",
+          "start": 199.662,
+          "end": 200.174
+        },
+        {
+          "text": "beside",
+          "start": 200.174,
+          "end": 200.613
+        },
+        {
+          "text": "his",
+          "start": 200.613,
+          "end": 200.833
+        },
+        {
+          "text": "bed",
+          "start": 200.833,
+          "end": 201.053
+        }
+      ]
+    },
+    {
+      "start": 201.053,
+      "end": 202.151,
+      "text": "AND DREAMED OF NEW",
+      "words": [
+        {
+          "text": "and",
+          "start": 201.053,
+          "end": 201.272
+        },
+        {
+          "text": "dreamed",
+          "start": 201.272,
+          "end": 201.785
+        },
+        {
+          "text": "of",
+          "start": 201.785,
+          "end": 201.931
+        },
+        {
+          "text": "new",
+          "start": 201.931,
+          "end": 202.151
+        }
+      ]
+    },
+    {
+      "start": 202.151,
+      "end": 203.908,
+      "text": "ADVENTURES WITH HIS FRIENDS",
+      "words": [
+        {
+          "text": "adventures",
+          "start": 202.151,
+          "end": 202.883
+        },
+        {
+          "text": "with",
+          "start": 202.883,
+          "end": 203.176
+        },
+        {
+          "text": "his",
+          "start": 203.176,
+          "end": 203.395
+        },
+        {
+          "text": "friends",
+          "start": 203.395,
+          "end": 203.908
+        }
+      ]
+    }
+  ]
+}

@@ -169,6 +169,7 @@ async def run(args: argparse.Namespace) -> None:
     story_out_dir = OUTPUT_DIR / video_slug / "audio"
     dialogues_dir = story_out_dir / "dialogues"
     scenes_dir = story_out_dir / "scenes"
+    output_dir = OUTPUT_DIR / video_slug 
 
     timings: list[dict] = []
     scene_audio_files: list[Path] = []
@@ -229,14 +230,14 @@ async def run(args: argparse.Namespace) -> None:
     if not scene_audio_files:
         raise RuntimeError("No dialogue audio was generated; check scene dialogues.")
 
-    full_audio_path = story_out_dir / f"{video_slug}_full.mp3"
+    full_audio_path = output_dir / f"voiceover.mp3"
     combine_audio_files(
         input_files=scene_audio_files,
         output_file=full_audio_path,
         pause_ms=args.scene_pause_ms,
     )
 
-    timing_path = story_out_dir / "timings.json"
+    timing_path = output_dir / "timings.json"
     save_timing(timing_path, timings)
     print(f"[OK] Saved timings to {timing_path}")
 
@@ -281,7 +282,7 @@ def find_pending_stories() -> list[Path]:
 
     for file in sorted(DATA_DIR.glob("kids_*.json")):
         story = load_story(file)
-
+        
         if story.get("voiceover_generated", False):
             print(f"[SKIP] Already generated: {file.name}")
             continue
