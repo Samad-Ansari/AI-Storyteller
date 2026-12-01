@@ -230,7 +230,7 @@ async def run(args: argparse.Namespace) -> None:
     if not scene_audio_files:
         raise RuntimeError("No dialogue audio was generated; check scene dialogues.")
 
-    full_audio_path = output_dir / f"voiceover.mp3"
+    full_audio_path = OUTPUT_DIR / video_slug / "voiceover.mp3"
     combine_audio_files(
         input_files=scene_audio_files,
         output_file=full_audio_path,
