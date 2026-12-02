@@ -5,7 +5,7 @@
   "category": "kids_story",
   "language": "en-US",
   "aspect_ratio": "16:9",
-  "voiceover_generated": false,
+  "voiceover_generated": true,
   "slides_generated": true,
   "captions_generated": true,
   "video_generated": true,
