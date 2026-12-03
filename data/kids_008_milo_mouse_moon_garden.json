@@ -1,0 +1,436 @@
+{
+  "video_id": "kids_008_milo_mouse_moon_garden",
+  "title": "Milo the Little Mouse and the Moon Garden | A Gentle Bedtime Story",
+  "description": "Milo discovers a garden that blooms only under moonlight and learns patience while helping a rare flower grow.",
+  "category": "kids_story",
+  "language": "en-US",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 5,
+  "educational_lesson": "Good things often need time, care and patience.",
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "captions_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "visual_style": "Colorful cinematic 3D children's storybook animation",
+  "voice_profiles": {
+    "narrator_female": {
+      "provider": "edge_tts",
+      "voice": "en-US-EmmaNeural",
+      "rate": "-8%",
+      "pitch": "+2Hz",
+      "direction": "Warm, expressive, friendly female storyteller. Natural conversational delivery with gentle emotional variation, wonder and excitement."
+    },
+    "friend_voice": {
+      "provider": "edge_tts",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "direction": "Use a gentle, friendly voice for the supporting character. Express kindness, curiosity and encouragement with natural conversational delivery."
+    }
+  },
+  "characters": [
+    {
+      "id": "milo",
+      "name": "Milo",
+      "visual_profile": "Milo is a tiny warm-gray mouse with round pink ears, a cream muzzle, bright brown eyes, and a little green gardening apron.",
+      "consistency_rules": "Always keep Milo a tiny warm-gray mouse with pink ears, cream muzzle, brown eyes and green apron.",
+      "personality": "Patiently curious, gentle and hopeful",
+      "voice_profile_id": "narrator_female",
+      "reference_generation_prompt": "Full-body reference of Milo, a tiny warm-gray mouse with round pink ears, cream muzzle, bright brown eyes and green gardening apron, colorful cinematic 3D children's storybook animation."
+    },
+    {
+      "id": "luma",
+      "name": "Luma",
+      "visual_profile": "Luma is a small glowing moth with soft lavender wings, delicate silver patterns and large friendly eyes.",
+      "consistency_rules": "Keep Luma a small moth with lavender wings, silver patterns and friendly eyes; preserve insect anatomy.",
+      "personality": "Wise, calm and encouraging",
+      "voice_profile_id": "friend_voice",
+      "reference_generation_prompt": "Full-body reference of Luma, a small glowing moth with lavender wings, delicate silver patterns and large friendly eyes, colorful cinematic 3D children's storybook animation."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "image_generated": false,
+      "image_prompt": "Milo watering tiny plants outside a cozy garden shed at dusk. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "milo",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "At the edge of a quiet meadow lived Milo, a little mouse who loved growing plants. He watered his garden every morning and checked each leaf with great care.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 2,
+      "image_generated": false,
+      "image_prompt": "Milo noticing a faint silver glow beyond the tall grass. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "milo",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "One evening, while carrying his watering can home, Milo noticed a silver glow shining beyond the tall grass. It appeared and disappeared like a tiny star resting on earth.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 3,
+      "image_generated": false,
+      "image_prompt": "Milo following glowing stepping stones toward a hidden garden gate. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "milo",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Milo followed a trail of glowing stones until he reached a little gate covered in moon-shaped flowers. A sign invited visitors to enter quietly and protect the sleeping plants.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 4,
+      "image_generated": false,
+      "image_prompt": "Luma the moth floating above a garden filled with silver leaves. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "milo",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Inside, Luma the moth greeted him. The garden was filled with pale blue leaves, silver vines and closed flower buds that shimmered beneath the moon.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 5,
+      "image_generated": false,
+      "image_prompt": "Luma showing Milo a single unopened moonflower in a round patch of soil. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "milo",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Luma showed Milo a special moonflower. It bloomed only when the soil, water and moonlight were just right. The flower had not opened for many seasons.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "luma",
+          "text": "A moonflower needs just the right care, and it cannot be hurried.",
+          "voice_profile_id": "friend_voice"
+        }
+      ]
+    },
+    {
+      "scene_id": 6,
+      "image_generated": false,
+      "image_prompt": "Milo eagerly offering to help the moonflower bloom. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "milo",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Milo promised to help. He wanted to see the flower open immediately, so he poured water over the soil and moved the plant into the brightest moonbeam.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 7,
+      "image_generated": false,
+      "image_prompt": "The moonflower drooping slightly as Milo realizes he watered too much. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "milo",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "But the soil became muddy, and the flower drooped. Luma gently explained that too much water could be just as unhelpful as too little.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 8,
+      "image_generated": false,
+      "image_prompt": "Milo carefully loosening the soil around the moonflower with a tiny garden tool. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "milo",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Milo listened and carefully loosened the soil. He learned that roots needed both water and air, and that plants could not be hurried into growing.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 9,
+      "image_generated": false,
+      "image_prompt": "Milo sitting beside the flower under a starry sky, looking thoughtful. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "milo",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "For the next few nights, Milo visited the garden. He checked the soil, watered only when it felt dry and kept the little flower safe from chilly wind.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "luma",
+          "text": "Let's check the soil gently and give the little flower time.",
+          "voice_profile_id": "friend_voice"
+        }
+      ]
+    },
+    {
+      "scene_id": 10,
+      "image_generated": false,
+      "image_prompt": "A curious rabbit trying to nibble a leaf while Milo gently protects the garden. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "milo",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "One evening, a curious rabbit wandered into the garden and began nibbling a leaf. Milo politely explained that the moonflower needed its leaves to make food and grow.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 11,
+      "image_generated": false,
+      "image_prompt": "Luma and Milo placing a small protective fence around the flower patch. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "milo",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Together they made a little fence from fallen twigs. It protected the flower without blocking the moonlight, and the rabbit promised to visit without nibbling.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 12,
+      "image_generated": false,
+      "image_prompt": "Milo noticing a tiny green shoot appearing beside the moonflower. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "milo",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "A few nights later, Milo spotted a tiny green shoot near the flower. He felt excited, but Luma reminded him that small changes were worth celebrating.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 13,
+      "image_generated": false,
+      "image_prompt": "Milo resisting the urge to pull the flower open, watching patiently. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "milo",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Milo wondered whether he could gently open the petals himself. Then he remembered that forcing the flower might hurt it, so he chose to wait.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "luma",
+          "text": "You do not need to open every bud yourself. Let nature do its work.",
+          "voice_profile_id": "friend_voice"
+        }
+      ]
+    },
+    {
+      "scene_id": 14,
+      "image_generated": false,
+      "image_prompt": "A gentle rain falling over the moon garden as Milo shelters beneath a leaf. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "milo",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "A soft rain arrived, watering the garden naturally. Milo watched droplets gather on the leaves, and the moonflower's stem slowly grew stronger.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 15,
+      "image_generated": false,
+      "image_prompt": "The moonflower beginning to glow faintly at the center of its closed petals. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "milo",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "One clear night, a faint glow appeared at the center of the flower. Its petals trembled gently, as if the plant were preparing to share a secret.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 16,
+      "image_generated": false,
+      "image_prompt": "Milo and Luma watching the moonflower slowly opening beneath the full moon. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "milo",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Under the full moon, the petals opened one by one. A beautiful pale-blue flower spread its soft petals, revealing a warm golden center that lit the garden.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 17,
+      "image_generated": false,
+      "image_prompt": "The open moonflower illuminating nearby plants and smiling garden creatures. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "milo",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Its gentle light touched the nearby plants. Other tiny flowers began to glow too, and fireflies danced above the garden like floating lanterns.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "luma",
+          "text": "Look how beautiful it is when it blooms in its own time!",
+          "voice_profile_id": "friend_voice"
+        }
+      ]
+    },
+    {
+      "scene_id": 18,
+      "image_generated": false,
+      "image_prompt": "Milo smiling proudly beside the blooming moonflower. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "milo",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Milo felt proud, not because he had made the flower bloom quickly, but because he had cared for it patiently and learned what it needed.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 19,
+      "image_generated": false,
+      "image_prompt": "Luma giving Milo a small moon-shaped seed to plant in his own garden. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "milo",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Luma gave Milo a moon-shaped seed to take home. She explained that every garden grows differently, and every living thing deserves time to flourish.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 20,
+      "image_generated": false,
+      "image_prompt": "Milo planting the seed near his shed as dawn begins to brighten the meadow. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "milo",
+        "luma"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Milo planted the seed in his own garden. As dawn brightened the meadow, he returned home knowing that patience, gentle care and attention could make wonderful things possible.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    }
+  ],
+  "image_generation": {
+    "provider": "cloudflare",
+    "model": "@cf/black-forest-labs/flux-1-schnell",
+    "generate_character_references": true,
+    "reuse_character_references": true,
+    "regenerate_references_on_profile_change": true,
+    "use_character_references_in_scenes": true,
+    "maximum_references_per_scene": 8,
+    "maintain_character_identity": true,
+    "maintain_visual_style": true,
+    "follow_scene_actions": true,
+    "no_text": true,
+    "no_watermark": true,
+    "composition": "Follow the top-level aspect_ratio value for every generated image.",
+    "reference_image_quality": "high",
+    "scene_image_quality": "high"
+  },
+  "timing_generated": false
+}

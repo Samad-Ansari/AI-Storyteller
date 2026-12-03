@@ -1,0 +1,436 @@
+{
+  "video_id": "kids_015_otto_otter_and_the_clean_river",
+  "title": "Otto the Otter and the Secret of the Clean River | An Earth-Friendly Story",
+  "description": "Otto and his friends discover litter in their river and organize a safe cleanup while learning how water supports wildlife.",
+  "category": "kids_story",
+  "language": "en-US",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 5,
+  "educational_lesson": "Protecting nature begins with small responsible actions.",
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "captions_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "visual_style": "Colorful cinematic 3D children's storybook animation",
+  "voice_profiles": {
+    "narrator_female": {
+      "provider": "edge_tts",
+      "voice": "en-US-EmmaNeural",
+      "rate": "-8%",
+      "pitch": "+2Hz",
+      "direction": "Warm, expressive, friendly female storyteller. Natural conversational delivery with gentle emotional variation, wonder and excitement."
+    },
+    "friend_voice": {
+      "provider": "edge_tts",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "direction": "Use a gentle, friendly voice for the supporting character. Express kindness, curiosity and encouragement with natural conversational delivery."
+    }
+  },
+  "characters": [
+    {
+      "id": "otto",
+      "name": "Otto",
+      "visual_profile": "Otto is a playful chocolate-brown river otter with a cream muzzle, shiny black eyes, small rounded ears and a bright orange neck scarf.",
+      "consistency_rules": "Keep Otto a chocolate-brown river otter with cream muzzle, black eyes, rounded ears and orange neck scarf. Preserve otter anatomy.",
+      "personality": "Playful, caring and curious",
+      "voice_profile_id": "narrator_female",
+      "reference_generation_prompt": "Full-body reference of Otto, a playful chocolate-brown river otter with cream muzzle, shiny black eyes, small rounded ears and bright orange neck scarf, colorful cinematic 3D children's storybook animation."
+    },
+    {
+      "id": "lily",
+      "name": "Lily",
+      "visual_profile": "Lily is a small pale-pink duckling with a yellow beak, soft yellow feet and a tiny blue ribbon.",
+      "consistency_rules": "Keep Lily a pale-pink duckling with yellow beak, yellow feet and blue ribbon. Preserve duckling anatomy.",
+      "personality": "Observant, brave and gentle",
+      "voice_profile_id": "friend_voice",
+      "reference_generation_prompt": "Full-body reference of Lily, a small pale-pink duckling with yellow beak, soft yellow feet and tiny blue ribbon, colorful cinematic 3D children's storybook animation."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "image_generated": false,
+      "image_prompt": "Otto swimming happily through a clear blue river surrounded by green trees. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "otto",
+        "lily"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Otto the otter loved his river. Its water was clear, fish darted beneath the surface, and smooth stones made perfect places to rest in the warm sunshine.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 2,
+      "image_generated": false,
+      "image_prompt": "Lily the duckling paddling beside Otto near a patch of reeds. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "otto",
+        "lily"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "One morning, Lily the duckling noticed something unusual near the reeds. A few pieces of litter were floating beside the bank, and the water looked cloudy.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 3,
+      "image_generated": false,
+      "image_prompt": "Otto examining a plastic wrapper caught safely among river reeds. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "otto",
+        "lily"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Otto swam closer and saw a wrapper caught between reeds. He knew litter could harm animals if they swallowed it or became tangled in it.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 4,
+      "image_generated": false,
+      "image_prompt": "Lily pointing toward more litter near a fallen branch. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "otto",
+        "lily"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Lily showed Otto more litter near a fallen branch. There were bottles and paper scraps along the bank, and the friends realized the problem was bigger than one wrapper.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 5,
+      "image_generated": false,
+      "image_prompt": "Otto and Lily asking a wise beaver for advice beside the river. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "otto",
+        "lily"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "They asked a wise beaver for advice. The beaver explained that cleanup should be done safely, with grown-up help and proper tools, never by touching sharp or unknown objects.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "lily",
+          "text": "We should never touch sharp or unknown rubbish. Let's ask for safe help.",
+          "voice_profile_id": "friend_voice"
+        }
+      ]
+    },
+    {
+      "scene_id": 6,
+      "image_generated": false,
+      "image_prompt": "The beaver gathering animal neighbors for a river care meeting. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "otto",
+        "lily"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The beaver invited the neighbors to a meeting. Everyone agreed that a clean river was important because animals needed healthy water, food and safe places to live.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 7,
+      "image_generated": false,
+      "image_prompt": "Otto placing a small sign near the river path reminding visitors to use bins. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "otto",
+        "lily"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The animals placed a friendly sign near the walking path, reminding visitors to put rubbish in bins and take their belongings home instead of leaving them outdoors.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 8,
+      "image_generated": false,
+      "image_prompt": "A group of adult forest helpers wearing gloves and using safe collection tools. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "otto",
+        "lily"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "With adult helpers present, the cleanup began. They wore gloves, used grabbers and kept children and small animals away from anything sharp or unfamiliar.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 9,
+      "image_generated": false,
+      "image_prompt": "Otto collecting harmless paper pieces from the dry riverbank with a small grabber. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "otto",
+        "lily"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Otto used a small grabber to collect harmless paper from the dry bank. He placed each piece into a sorting bag while Lily watched for litter near the reeds.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "lily",
+          "text": "This paper can go into the right collection bag.",
+          "voice_profile_id": "friend_voice"
+        }
+      ]
+    },
+    {
+      "scene_id": 10,
+      "image_generated": false,
+      "image_prompt": "Lily pointing out a bottle caught in shallow water while an adult helper retrieves it. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "otto",
+        "lily"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "An adult helper carefully retrieved a bottle from shallow water. The animals learned that some rubbish needed special care and should never be pulled out by themselves.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 11,
+      "image_generated": false,
+      "image_prompt": "The helpers sorting collected items into recycling and waste containers. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "otto",
+        "lily"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The helpers sorted what they collected. Clean recyclable materials went into the correct recycling containers, while other rubbish was placed in suitable waste bins.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 12,
+      "image_generated": false,
+      "image_prompt": "Otto noticing that the water still looks cloudy near the river bend. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "otto",
+        "lily"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Even after the cleanup, one bend of the river remained cloudy. The beaver explained that muddy water could come from soil washing into the river after heavy rain.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 13,
+      "image_generated": false,
+      "image_prompt": "The beaver showing the friends how plant roots hold soil along the riverbank. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "otto",
+        "lily"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The beaver showed them how plant roots helped hold soil in place. They planned to grow suitable native plants along the bank where restoration was needed.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "lily",
+          "text": "Plant roots help hold the riverbank soil in place.",
+          "voice_profile_id": "friend_voice"
+        }
+      ]
+    },
+    {
+      "scene_id": 14,
+      "image_generated": false,
+      "image_prompt": "Otto and Lily planting small native grasses with adult helpers. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "otto",
+        "lily"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "With adult helpers, Otto and Lily planted native grasses along the riverbank. Their roots would help stabilize the soil as the plants grew stronger.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 15,
+      "image_generated": false,
+      "image_prompt": "Rain falling gently as the new grasses sway beside the river. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "otto",
+        "lily"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "A gentle rain watered the new plants. The friends watched the droplets slide down the grass blades and hoped the roots would help protect the bank.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 16,
+      "image_generated": false,
+      "image_prompt": "A clear sunny morning showing fish and insects returning near the reeds. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "otto",
+        "lily"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Over time, the riverbank became greener. Fish swam through the clearer shallows, insects visited the plants and birds found safe places to rest.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 17,
+      "image_generated": false,
+      "image_prompt": "Otto explaining to young animals why litter should never be left outdoors. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "otto",
+        "lily"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Otto spoke to younger animals about litter. He explained that rubbish could travel through drains and streams, eventually reaching rivers and oceans.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "lily",
+          "text": "A clean river is safer for all our neighbors.",
+          "voice_profile_id": "friend_voice"
+        }
+      ]
+    },
+    {
+      "scene_id": 18,
+      "image_generated": false,
+      "image_prompt": "The forest neighbors placing a small recycling station near the walking path. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "otto",
+        "lily"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The neighbors created a small recycling station near the path and agreed to check it regularly. Visitors now had an easy place to dispose of rubbish responsibly.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 19,
+      "image_generated": false,
+      "image_prompt": "Otto and Lily watching the clean river sparkle beneath the afternoon sun. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "otto",
+        "lily"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Otto and Lily watched sunlight sparkle across the river. They felt proud, knowing that many small actions had helped protect a place they loved.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 20,
+      "image_generated": false,
+      "image_prompt": "The friends resting on a smooth river stone as the sunset reflects in clear water. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "otto",
+        "lily"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "At sunset, the river flowed peacefully around the stones. Otto understood that caring for nature was not a one-day job, but a promise to keep helping.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    }
+  ],
+  "image_generation": {
+    "provider": "cloudflare",
+    "model": "@cf/black-forest-labs/flux-1-schnell",
+    "generate_character_references": true,
+    "reuse_character_references": true,
+    "regenerate_references_on_profile_change": true,
+    "use_character_references_in_scenes": true,
+    "maximum_references_per_scene": 8,
+    "maintain_character_identity": true,
+    "maintain_visual_style": true,
+    "follow_scene_actions": true,
+    "no_text": true,
+    "no_watermark": true,
+    "composition": "Follow the top-level aspect_ratio value for every generated image.",
+    "reference_image_quality": "high",
+    "scene_image_quality": "high"
+  },
+  "timing_generated": false
+}
