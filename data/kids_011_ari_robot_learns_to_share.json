@@ -1,0 +1,436 @@
+{
+  "video_id": "kids_011_ari_robot_learns_to_share",
+  "title": "Ari the Little Robot Learns to Share | A Heartwarming Kids Story",
+  "description": "A tiny robot with a powerful light learns that sharing his gifts makes a community brighter than keeping everything for himself.",
+  "category": "kids_story",
+  "language": "en-US",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 5,
+  "educational_lesson": "Sharing and cooperation make joy grow.",
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "captions_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "visual_style": "Colorful cinematic 3D children's storybook animation",
+  "voice_profiles": {
+    "narrator_female": {
+      "provider": "edge_tts",
+      "voice": "en-US-EmmaNeural",
+      "rate": "-8%",
+      "pitch": "+2Hz",
+      "direction": "Warm, expressive, friendly female storyteller. Natural conversational delivery with gentle emotional variation, wonder and excitement."
+    },
+    "friend_voice": {
+      "provider": "edge_tts",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "direction": "Use a gentle, friendly voice for the supporting character. Express kindness, curiosity and encouragement with natural conversational delivery."
+    }
+  },
+  "characters": [
+    {
+      "id": "ari",
+      "name": "Ari",
+      "visual_profile": "Ari is a small rounded turquoise robot with a cream face screen, glowing green eyes, short silver arms, little wheels and a yellow star on his chest.",
+      "consistency_rules": "Keep Ari the same turquoise rounded robot with cream face screen, green eyes, silver arms, wheels and yellow chest star. No human skin or realistic anatomy.",
+      "personality": "Helpful, inventive and initially possessive",
+      "voice_profile_id": "narrator_female",
+      "reference_generation_prompt": "Full-body character reference of Ari, a small rounded turquoise robot with cream face screen, glowing green eyes, short silver arms, little wheels and yellow star on chest, colorful cinematic 3D children's storybook animation."
+    },
+    {
+      "id": "bea",
+      "name": "Bea",
+      "visual_profile": "Bea is a tiny orange fox with a white muzzle, white-tipped tail, large brown eyes and a teal backpack.",
+      "consistency_rules": "Keep Bea a small orange fox with white muzzle, white-tipped tail, brown eyes and teal backpack.",
+      "personality": "Friendly, clever and encouraging",
+      "voice_profile_id": "friend_voice",
+      "reference_generation_prompt": "Full-body reference of Bea, a tiny orange fox with white muzzle, white-tipped tail, large brown eyes and teal backpack, colorful cinematic 3D children's storybook animation."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "image_generated": false,
+      "image_prompt": "Ari rolling through a colorful village square at sunrise. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "ari",
+        "bea"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "In a cheerful little village lived Ari, a small robot built to help with everyday jobs. His favorite feature was a bright star-shaped lamp that could shine through the darkest evening.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 2,
+      "image_generated": false,
+      "image_prompt": "Ari lighting a path while village animals admire his glowing star. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "ari",
+        "bea"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Every evening, Ari switched on his lamp and guided everyone home. The villagers loved its warm glow, and Ari felt proud whenever they praised his special light.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 3,
+      "image_generated": false,
+      "image_prompt": "Bea the fox arriving with a bundle of decorations for the village festival. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "ari",
+        "bea"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "One day, Bea the fox announced that the village would hold a lantern festival. Everyone wanted to decorate the square, but the old lamps had stopped working.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 4,
+      "image_generated": false,
+      "image_prompt": "Ari looking at his glowing chest star as Bea asks for help. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "ari",
+        "bea"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Bea asked whether Ari could share his light to help the other lanterns shine. Ari hesitated because he worried that sharing would make his own lamp weaker.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 5,
+      "image_generated": false,
+      "image_prompt": "Ari rolling away with his lamp covered protectively by his small arms. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "ari",
+        "bea"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Ari decided to keep his lamp to himself. He rolled toward a quiet corner, leaving the villagers to decorate the dark square without enough light.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "bea",
+          "text": "Could you share your light so we can decorate the square?",
+          "voice_profile_id": "friend_voice"
+        }
+      ]
+    },
+    {
+      "scene_id": 6,
+      "image_generated": false,
+      "image_prompt": "Bea and the villagers trying to hang unlit lanterns in the square. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "ari",
+        "bea"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The villagers tried their best, but they could not see the hooks clearly. A few decorations fell, and everyone had to stop working until morning.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 7,
+      "image_generated": false,
+      "image_prompt": "Ari watching the quiet village from beside a window. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "ari",
+        "bea"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "From his window, Ari saw how difficult the work had become. He wondered whether helping for a little while would really make his lamp less special.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 8,
+      "image_generated": false,
+      "image_prompt": "Ari checking his battery meter with a thoughtful expression. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "ari",
+        "bea"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Ari checked his energy meter and discovered that his lamp had plenty of power. He realized he had been protecting something he could safely share.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 9,
+      "image_generated": false,
+      "image_prompt": "Ari returning to the square and offering his light to Bea. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "ari",
+        "bea"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The next morning, Ari returned to the square. He offered to shine his lamp while Bea and the others hung their decorations carefully.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "bea",
+          "text": "Your light helps us see. We can all work together.",
+          "voice_profile_id": "friend_voice"
+        }
+      ]
+    },
+    {
+      "scene_id": 10,
+      "image_generated": false,
+      "image_prompt": "Ari illuminating a row of colorful lanterns as villagers work together. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "ari",
+        "bea"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "His light spread across the square. The villagers could see every hook and ribbon, and soon the lanterns were hanging neatly from trees and rooftops.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 11,
+      "image_generated": false,
+      "image_prompt": "Ari helping a small hedgehog place a lantern on a low branch. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "ari",
+        "bea"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "A young hedgehog could not reach a low branch safely. Ari lowered his lamp and guided the hedgehog, while Bea held the branch steady.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 12,
+      "image_generated": false,
+      "image_prompt": "A sudden cloud covering the sun as the festival decorations glow softly. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "ari",
+        "bea"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "A thick cloud covered the afternoon sun. The square became dim, but Ari kept shining while the villagers finished their decorations together.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 13,
+      "image_generated": false,
+      "image_prompt": "Ari noticing his lamp flicker and taking a short rest beside a fountain. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "ari",
+        "bea"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "After a long time, Ari's lamp began to flicker. Bea suggested a short rest and reminded him that sharing did not mean forgetting to care for himself.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "bea",
+          "text": "Rest for a little while, Ari. We can help too.",
+          "voice_profile_id": "friend_voice"
+        }
+      ]
+    },
+    {
+      "scene_id": 14,
+      "image_generated": false,
+      "image_prompt": "Ari resting while Bea and the villagers use small reflective mirrors. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "ari",
+        "bea"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "While Ari rested, the villagers used shiny mirrors to spread the remaining daylight. They discovered another way to help one another instead of depending on one friend.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 15,
+      "image_generated": false,
+      "image_prompt": "Ari waking up as the lantern festival begins at dusk. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "ari",
+        "bea"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "At dusk, Ari's lamp glowed brightly again. The village square was filled with colorful lanterns, paper stars and decorations made by every neighbor.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 16,
+      "image_generated": false,
+      "image_prompt": "Ari shining his star lamp as all the lanterns light up around him. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "ari",
+        "bea"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Ari shared his light once more, and the lanterns glowed one by one. Their combined colors made the square brighter than Ari's lamp could ever make it alone.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 17,
+      "image_generated": false,
+      "image_prompt": "Bea thanking Ari while the villagers gather for music and dancing. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "ari",
+        "bea"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Bea thanked Ari for helping. Ari smiled when he saw how everyone enjoyed the festival, and he understood that sharing his gift had created something wonderful.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "bea",
+          "text": "The whole square is brighter when everyone shares.",
+          "voice_profile_id": "friend_voice"
+        }
+      ]
+    },
+    {
+      "scene_id": 18,
+      "image_generated": false,
+      "image_prompt": "Ari and Bea dancing beneath the glowing lanterns. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "ari",
+        "bea"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The villagers sang and danced beneath the lanterns. Ari's lamp was still shining, but now he felt happy knowing it had helped everyone celebrate together.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 19,
+      "image_generated": false,
+      "image_prompt": "Ari helping store lanterns carefully after the festival. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "ari",
+        "bea"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "After the festival, everyone packed the decorations away. Ari helped store the lanterns, and the villagers promised to share their own skills at the next celebration.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 20,
+      "image_generated": false,
+      "image_prompt": "Ari and Bea watching the village lights from a hill under the stars. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "ari",
+        "bea"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "That night, Ari and Bea watched the village lights twinkle below. Ari learned that a gift becomes even more meaningful when it brings happiness to others.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    }
+  ],
+  "image_generation": {
+    "provider": "cloudflare",
+    "model": "@cf/black-forest-labs/flux-1-schnell",
+    "generate_character_references": true,
+    "reuse_character_references": true,
+    "regenerate_references_on_profile_change": true,
+    "use_character_references_in_scenes": true,
+    "maximum_references_per_scene": 8,
+    "maintain_character_identity": true,
+    "maintain_visual_style": true,
+    "follow_scene_actions": true,
+    "no_text": true,
+    "no_watermark": true,
+    "composition": "Follow the top-level aspect_ratio value for every generated image.",
+    "reference_image_quality": "high",
+    "scene_image_quality": "high"
+  },
+  "timing_generated": false
+}

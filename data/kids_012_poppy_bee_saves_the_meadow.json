@@ -1,0 +1,436 @@
+{
+  "video_id": "kids_012_poppy_bee_saves_the_meadow",
+  "title": "Poppy the Little Bee Saves the Meadow | A Nature Story for Kids",
+  "description": "A young bee discovers why flowers need pollinators and helps restore a meadow by encouraging everyone to care for nature.",
+  "category": "kids_story",
+  "language": "en-US",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 5,
+  "educational_lesson": "Small creatures can make a big difference in nature.",
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "captions_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "visual_style": "Colorful cinematic 3D children's storybook animation",
+  "voice_profiles": {
+    "narrator_female": {
+      "provider": "edge_tts",
+      "voice": "en-US-EmmaNeural",
+      "rate": "-8%",
+      "pitch": "+2Hz",
+      "direction": "Warm, expressive, friendly female storyteller. Natural conversational delivery with gentle emotional variation, wonder and excitement."
+    },
+    "friend_voice": {
+      "provider": "edge_tts",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "direction": "Use a gentle, friendly voice for the supporting character. Express kindness, curiosity and encouragement with natural conversational delivery."
+    }
+  },
+  "characters": [
+    {
+      "id": "poppy",
+      "name": "Poppy",
+      "visual_profile": "Poppy is a tiny golden-yellow honeybee with soft fuzzy stripes, translucent wings, big violet eyes and a small pink flower clip.",
+      "consistency_rules": "Always depict Poppy as a small golden-yellow bee with fuzzy stripes, translucent wings, violet eyes and pink flower clip. Preserve insect anatomy.",
+      "personality": "Curious, energetic and caring",
+      "voice_profile_id": "narrator_female",
+      "reference_generation_prompt": "Full-body reference of Poppy, a tiny golden-yellow honeybee with fuzzy stripes, translucent wings, big violet eyes and pink flower clip, colorful cinematic 3D children's storybook animation."
+    },
+    {
+      "id": "fern",
+      "name": "Fern",
+      "visual_profile": "Fern is a gentle green caterpillar with a mint belly, tiny feet, round eyes and a small leaf hat.",
+      "consistency_rules": "Keep Fern a green caterpillar with mint belly, tiny feet, round eyes and leaf hat; never give wings or extra limbs.",
+      "personality": "Thoughtful, patient and knowledgeable",
+      "voice_profile_id": "friend_voice",
+      "reference_generation_prompt": "Full-body reference of Fern, a gentle green caterpillar with mint belly, tiny feet, round eyes and small leaf hat, colorful cinematic 3D children's storybook animation."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "image_generated": false,
+      "image_prompt": "Poppy flying above a colorful meadow filled with daisies and wildflowers. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "poppy",
+        "fern"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "In a sunny meadow lived Poppy, a little bee who loved visiting flowers. She collected nectar and pollen, humming happily as she flew from blossom to blossom.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 2,
+      "image_generated": false,
+      "image_prompt": "Poppy noticing that several flowers have closed and wilted. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "poppy",
+        "fern"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "One morning, Poppy noticed that a large patch of flowers looked tired. Their petals drooped, and fewer new blossoms appeared than she remembered from the previous spring.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 3,
+      "image_generated": false,
+      "image_prompt": "Poppy meeting Fern the caterpillar beneath a broad leaf. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "poppy",
+        "fern"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Poppy asked Fern the caterpillar what had happened. Fern explained that the meadow had lost many flowers because the soil was dry and fewer pollinators were visiting.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 4,
+      "image_generated": false,
+      "image_prompt": "Fern showing Poppy a flower with pollen dust on its center. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "poppy",
+        "fern"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Fern explained that bees carried pollen between flowers while searching for nectar. This helped many plants make seeds, allowing new flowers to grow in the meadow.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 5,
+      "image_generated": false,
+      "image_prompt": "Poppy looking across the meadow at a patch of bare soil. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "poppy",
+        "fern"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Poppy wanted to help, but she was only one small bee. Fern reminded her that even a small helper could begin something important.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "fern",
+          "text": "A bee can help flowers make seeds by carrying pollen.",
+          "voice_profile_id": "friend_voice"
+        }
+      ]
+    },
+    {
+      "scene_id": 6,
+      "image_generated": false,
+      "image_prompt": "Poppy visiting a group of bees near a hollow tree hive. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "poppy",
+        "fern"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Poppy returned to her hive and told the other bees what she had learned. They agreed to visit the remaining flowers and spread the word about protecting the meadow.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 7,
+      "image_generated": false,
+      "image_prompt": "Bees gently visiting purple flowers while pollen dust glows in sunlight. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "poppy",
+        "fern"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The bees flew carefully between the blossoms. Tiny grains of pollen clung to their fuzzy bodies and moved from one flower to another as they searched for nectar.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 8,
+      "image_generated": false,
+      "image_prompt": "Poppy and Fern meeting a rabbit who had been picking all the flowers. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "poppy",
+        "fern"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Near the stream, they met a young rabbit collecting flowers for a crown. Poppy kindly explained that leaving some flowers untouched helped the meadow make seeds.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 9,
+      "image_generated": false,
+      "image_prompt": "The rabbit placing a few picked flowers down and looking thoughtful. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "poppy",
+        "fern"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The rabbit felt sorry and agreed to pick only a few fallen flowers next time. Fern showed the rabbit how to notice seed heads and protect growing plants.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "fern",
+          "text": "We should leave some flowers growing so the meadow can make more seeds.",
+          "voice_profile_id": "friend_voice"
+        }
+      ]
+    },
+    {
+      "scene_id": 10,
+      "image_generated": false,
+      "image_prompt": "Poppy guiding forest friends to scatter native flower seeds on bare soil. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "poppy",
+        "fern"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The friends gathered suitable meadow seeds and scattered them across the bare soil. They covered the seeds lightly and left enough space for rain and sunlight.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 11,
+      "image_generated": false,
+      "image_prompt": "Dark clouds gathering as gentle rain begins to fall over the meadow. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "poppy",
+        "fern"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "A gentle rain arrived that evening. The soil became damp, giving the seeds a chance to begin growing beneath the earth.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 12,
+      "image_generated": false,
+      "image_prompt": "Poppy resting on a leaf while Fern explains how seeds sprout. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "poppy",
+        "fern"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Fern explained that seeds needed the right conditions to sprout. Water softened their outer coats, and tiny roots began reaching down while shoots searched upward for light.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 13,
+      "image_generated": false,
+      "image_prompt": "Small green seedlings appearing across the meadow in warm sunshine. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "poppy",
+        "fern"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "After several days, tiny green seedlings appeared. Poppy was delighted, but Fern reminded her that young plants needed protection from trampling and hungry visitors.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "fern",
+          "text": "The little plants need room, sunlight and protection.",
+          "voice_profile_id": "friend_voice"
+        }
+      ]
+    },
+    {
+      "scene_id": 14,
+      "image_generated": false,
+      "image_prompt": "The rabbit and birds helping place little markers around the new seedlings. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "poppy",
+        "fern"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The rabbit and birds placed small markers around the new plants. They made a safe path so visitors could enjoy the meadow without stepping on the seedlings.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 15,
+      "image_generated": false,
+      "image_prompt": "Poppy visiting the new flowers as they begin to bloom. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "poppy",
+        "fern"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Weeks passed, and the seedlings grew stronger. Soon, bright yellow, purple and white flowers opened across the meadow, attracting bees, butterflies and other pollinators.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 16,
+      "image_generated": false,
+      "image_prompt": "A butterfly and Poppy moving pollen between flowers in a bright meadow. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "poppy",
+        "fern"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Poppy watched a butterfly visit the blossoms. Different pollinators helped different plants, and together they supported a lively meadow full of color and life.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 17,
+      "image_generated": false,
+      "image_prompt": "Fern showing Poppy tiny seed pods forming after the flowers fade. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "poppy",
+        "fern"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "As some flowers faded, seed pods began to form. Fern explained that the seeds could fall and grow into new plants in the next season.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "fern",
+          "text": "Our meadow is full of life again!",
+          "voice_profile_id": "friend_voice"
+        }
+      ]
+    },
+    {
+      "scene_id": 18,
+      "image_generated": false,
+      "image_prompt": "The meadow animals gathering to celebrate beside the healthy flowers. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "poppy",
+        "fern"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The meadow animals gathered to celebrate. They promised to keep some wild spaces undisturbed, plant suitable flowers and avoid using harmful chemicals near the blossoms.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 19,
+      "image_generated": false,
+      "image_prompt": "Poppy looking over the thriving meadow from a flower stem. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "poppy",
+        "fern"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Poppy felt proud of the meadow, but she knew the work would continue. Nature needed care through every season, not just when flowers were blooming.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 20,
+      "image_generated": false,
+      "image_prompt": "Poppy and Fern watching the sunset over the colorful meadow. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "poppy",
+        "fern"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "As the sun set, Poppy and Fern rested among the flowers. Poppy understood that small actions, repeated by many friends, could make a big difference.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    }
+  ],
+  "image_generation": {
+    "provider": "cloudflare",
+    "model": "@cf/black-forest-labs/flux-1-schnell",
+    "generate_character_references": true,
+    "reuse_character_references": true,
+    "regenerate_references_on_profile_change": true,
+    "use_character_references_in_scenes": true,
+    "maximum_references_per_scene": 8,
+    "maintain_character_identity": true,
+    "maintain_visual_style": true,
+    "follow_scene_actions": true,
+    "no_text": true,
+    "no_watermark": true,
+    "composition": "Follow the top-level aspect_ratio value for every generated image.",
+    "reference_image_quality": "high",
+    "scene_image_quality": "high"
+  },
+  "timing_generated": false
+}
