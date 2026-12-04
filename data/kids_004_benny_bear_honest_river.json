@@ -8,7 +8,7 @@
   "voiceover_generated": true,
   "slides_generated": true,
   "captions_generated": true,
-  "video_generated": true,
+  "video_generated": false,
   "uploaded": false,
   "visual_style": "Colorful cinematic 3D children's storybook animation",
   "voice_profiles": {
