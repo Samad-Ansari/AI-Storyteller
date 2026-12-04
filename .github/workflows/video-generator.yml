@@ -1,5 +1,5 @@
 
-name: Video Generator (API Trigger)
+name: Video Generator + YouTube Uploader
 
 on:
   workflow_dispatch:
@@ -12,9 +12,9 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  generate:
+  generate-and-upload:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 360
 
     steps:
       - name: Checkout repository
@@ -38,12 +38,16 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
+      # STEP 1: GENERATE VIDEOS
       - name: Generate videos
-        run: python scripts/video_generator.py
+        run: |
+          python -u scripts/video_generator.py
 
+      # STEP 2: VERIFY VIDEOS
       - name: Verify generated videos
         run: |
           echo "Generated videos:"
+
           find output/ -type f -name "final_video.mp4"
 
           VIDEO_COUNT=$(find output/ -type f -name "final_video.mp4" | wc -l)
@@ -55,15 +59,25 @@ jobs:
 
           echo "Found $VIDEO_COUNT video(s)."
 
-      - name: Upload all generated videos
+      # STEP 3: BACKUP VIDEOS AS ARTIFACT
+      - name: Save generated videos
         uses: actions/upload-artifact@v4
         with:
           name: generated-videos
           path: output/*/final_video.mp4
-          retention-days: 7
+          retention-days: 3
           if-no-files-found: error
 
-      - name: Commit JSON data
+      # STEP 4: UPLOAD TO YOUTUBE
+      - name: Upload videos to YouTube
+        env:
+          YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+          YOUTUBE_PRIVACY_STATUS: public
+        run: |
+          python -u scripts/youtube_uploader.py
+
+      # STEP 5: COMMIT UPDATED JSON DATA
+      - name: Commit story and upload status
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -71,7 +85,7 @@ jobs:
           git add data/
 
           if ! git diff --cached --quiet; then
-            git commit -m "Update story video data"
+            git commit -m "Generate videos and update YouTube upload status"
 
             git pull --rebase origin main
 
@@ -79,3 +93,8 @@ jobs:
           else
             echo "No data changes to commit."
           fi
+
+      - name: Upload summary
+        if: always()
+        run: |
+          echo "Video generation and YouTube upload workflow finished."

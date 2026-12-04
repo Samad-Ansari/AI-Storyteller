@@ -43,7 +43,8 @@ CATEGORY_IDS = {
     "education": "27",
     "science": "28",
     "technology": "28",
-    "howto": "26"
+    "howto": "26",
+    "kids": "27",
 }
 
 
@@ -179,7 +180,7 @@ def upload_video(youtube, video_path, data):
         "snippet": snippet,
         "status": {
             "privacyStatus": PRIVACY_STATUS,
-            "selfDeclaredMadeForKids": False
+            "selfDeclaredMadeForKids": True
         }
     }
 
