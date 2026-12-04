@@ -3,9 +3,23 @@ name: YouTube Uploader (API Trigger)
 
 on:
   workflow_dispatch:
+    inputs:
+      video_run_id:
+        description: "Video Generator workflow run ID"
+        required: true
+        type: string
+
+  workflow_run:
+    workflows:
+      - Video Generator (API Trigger)
+    types:
+      - completed
+    branches:
+      - main
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: youtube-uploader
@@ -13,6 +27,10 @@ concurrency:
 
 jobs:
   upload:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      github.event.workflow_run.conclusion == 'success'
+
     runs-on: ubuntu-latest
     timeout-minutes: 180
 
@@ -22,22 +40,37 @@ jobs:
         with:
           ref: main
 
+      - name: Download all generated videos
+        uses: actions/download-artifact@v4
+        with:
+          name: generated-videos
+          path: output/
+          repository: ${{ github.repository }}
+          run-id: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || inputs.video_run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Verify generated videos
+        run: |
+          echo "Available generated videos:"
+
+          find output/ -type f -name "final_video.mp4"
+
+          VIDEO_COUNT=$(find output/ -type f -name "final_video.mp4" | wc -l)
+
+          if [ "$VIDEO_COUNT" -eq 0 ]; then
+            echo "No generated videos found."
+            exit 1
+          fi
+
+          echo "Found $VIDEO_COUNT video(s)."
+
       - name: Verify repository files
         run: |
-          echo "Repository:"
-          git remote -v
-
-          echo "Branch:"
-          git branch --show-current
-
-          echo "Commit:"
-          git rev-parse HEAD
-
-          echo "Scripts directory:"
-          ls -la scripts/
-
-          echo "Checking uploader:"
+          echo "Checking uploader..."
           test -f scripts/youtube_uploader.py
+
+          echo "Checking data directory..."
+          ls -la data/
 
       - name: Set up Python
         uses: actions/setup-python@v5
