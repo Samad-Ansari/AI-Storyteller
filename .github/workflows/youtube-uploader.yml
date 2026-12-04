@@ -22,7 +22,7 @@ permissions:
   actions: read
 
 concurrency:
-  group: youtube-uploader
+  group: storyteller-repository-writes
   cancel-in-progress: false
 
 jobs:
@@ -66,11 +66,9 @@ jobs:
 
       - name: Verify repository files
         run: |
-          echo "Checking uploader..."
           test -f scripts/youtube_uploader.py
-
-          echo "Checking data directory..."
-          ls -la data/
+          test -d data/
+          echo "Repository files verified."
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -98,7 +96,12 @@ jobs:
 
           if ! git diff --cached --quiet; then
             git commit -m "Update YouTube upload status"
-            git push
+
+            # Synchronize with the latest repository changes
+            git pull --rebase origin main
+
+            # Push upload status
+            git push origin main
           else
             echo "No upload status changes."
           fi
