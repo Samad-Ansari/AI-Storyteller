@@ -6,7 +6,7 @@
   "language": "en-US",
   "aspect_ratio": "16:9",
   "voiceover_generated": true,
-  "slides_generated": false,
+  "slides_generated": true,
   "captions_generated": false,
   "video_generated": false,
   "uploaded": false,
@@ -73,7 +73,7 @@
   "scenes": [
     {
       "scene_id": 1,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Benny standing beside a clear woodland stream, leafy trees and smooth stones, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny"
@@ -89,7 +89,7 @@
     },
     {
       "scene_id": 2,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Benny arranging colorful leaves, pebbles and a feather on a tree stump, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny"
@@ -105,7 +105,7 @@
     },
     {
       "scene_id": 3,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Small golden lantern floating on a sparkling stream toward Benny, magical forest, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny"
@@ -121,7 +121,7 @@
     },
     {
       "scene_id": 4,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Benny gently lifting a small glowing lantern from shallow water with both paws, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny"
@@ -137,7 +137,7 @@
     },
     {
       "scene_id": 5,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Close-up of the golden lantern with star-shaped windows glowing warmly, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny"
@@ -153,7 +153,7 @@
     },
     {
       "scene_id": 6,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Benny studying the lantern with a curious expression beside the stream, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny"
@@ -175,7 +175,7 @@
     },
     {
       "scene_id": 7,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Lily the pale-yellow duckling swimming toward Benny and recognizing the lantern, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny",
@@ -192,7 +192,7 @@
     },
     {
       "scene_id": 8,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Lily speaking to Benny beside the stream, lantern glowing between them, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny",
@@ -215,7 +215,7 @@
     },
     {
       "scene_id": 9,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Benny carrying the glowing lantern carefully as Lily leads along a woodland path, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny",
@@ -232,7 +232,7 @@
     },
     {
       "scene_id": 10,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Benny and Lily approaching a wooden bridge decorated with flowers and ribbons, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny",
@@ -249,7 +249,7 @@
     },
     {
       "scene_id": 11,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Lantern slipping from Benny's paws as a bird flutters nearby, safe gentle action, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny",
@@ -266,7 +266,7 @@
     },
     {
       "scene_id": 12,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Lantern resting on moss with one detached star-shaped window beside it, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny",
@@ -283,7 +283,7 @@
     },
     {
       "scene_id": 13,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Benny holding the detached star-shaped window, worried face, Lily beside him, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny",
@@ -300,7 +300,7 @@
     },
     {
       "scene_id": 14,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Benny looking down thoughtfully at the lantern and loose window, gentle emotional scene, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny"
@@ -316,7 +316,7 @@
     },
     {
       "scene_id": 15,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Lily looking concerned at Benny beside the lantern on the moss, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny",
@@ -333,7 +333,7 @@
     },
     {
       "scene_id": 16,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Benny honestly explaining the accident to Lily, open friendly expressions, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny",
@@ -356,7 +356,7 @@
     },
     {
       "scene_id": 17,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Lily reassuring Benny as they examine the lantern and its loose window, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny",
@@ -379,7 +379,7 @@
     },
     {
       "scene_id": 18,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Benny and Lily arriving at Toby's little workshop beneath a tree, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny",
@@ -397,7 +397,7 @@
     },
     {
       "scene_id": 19,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Toby inspecting the lantern while Benny and Lily wait hopefully, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny",
@@ -415,7 +415,7 @@
     },
     {
       "scene_id": 20,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Toby speaking gently to Benny and Lily at his workbench, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny",
@@ -439,7 +439,7 @@
     },
     {
       "scene_id": 21,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Toby selecting a small wooden frame from a tidy box of craft supplies, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "turtle"
@@ -455,7 +455,7 @@
     },
     {
       "scene_id": 22,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Benny holding lantern steady, Lily passing safe craft tools to Toby at workbench, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny",
@@ -473,7 +473,7 @@
     },
     {
       "scene_id": 23,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Close view of Toby repairing the lantern with Benny and Lily helping, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny",
@@ -491,7 +491,7 @@
     },
     {
       "scene_id": 24,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Restored golden lantern glowing warmly with star-shaped windows, friends smiling, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny",
@@ -509,7 +509,7 @@
     },
     {
       "scene_id": 25,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Benny and Lily carrying the lantern toward a decorated woodland bridge at sunset, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny",
@@ -526,7 +526,7 @@
     },
     {
       "scene_id": 26,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Woodland animals gathering happily around the glowing lantern on the bridge, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny",
@@ -544,7 +544,7 @@
     },
     {
       "scene_id": 27,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Benny speaking honestly to the gathered woodland friends, lantern shining overhead, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny",
@@ -568,7 +568,7 @@
     },
     {
       "scene_id": 28,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Toby smiling as animals gather beneath the lantern, warm festival lights, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny",
@@ -586,7 +586,7 @@
     },
     {
       "scene_id": 29,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Joyful woodland festival beside the stream with glowing lanterns and friendly animals, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny",
@@ -604,7 +604,7 @@
     },
     {
       "scene_id": 30,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Benny walking home under a starry sky, green satchel and peaceful smile, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny"
@@ -620,7 +620,7 @@
     },
     {
       "scene_id": 31,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Benny sleeping peacefully in a cozy woodland den, warm moonlight through the window, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "benny"
