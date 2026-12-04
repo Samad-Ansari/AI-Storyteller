@@ -223,6 +223,7 @@ def apply_alpha(img, alpha_mult):
     a = a.point(lambda p: int(p * alpha_mult))
     return Image.merge("RGBA", (r, g, b, a))
 
+
 def split_words_two_lines(words):
     if len(words) <= 3:
         return [words]
@@ -263,7 +264,6 @@ def render_word_card(word_entry, style, font_path, font_size, is_active):
     scale_mult = 1.12 if (style_type == "karaoke_bounce" and is_active) else 1.0
     fnt = ImageFont.truetype(str(font_path), max(24, int(font_size * scale_mult)))
 
-    # Use full ascender + descender metrics so tall letters & strokes never clip
     ascent, descent = fnt.getmetrics()
     bbox = fnt.getbbox(txt)
     w_width = max(1.0, float(bbox[2] - bbox[0]))
@@ -284,7 +284,6 @@ def render_word_card(word_entry, style, font_path, font_size, is_active):
         fill_hex = style.get("text_color", "#FFFFFF")
 
     fill_rgba = hex_to_rgba(fill_hex, 255)
-    # Draw relative to bbox left so glyph never shifts out of bounds
     draw_x = side_pad - bbox[0]
     baseline_y = top_pad
 
@@ -361,7 +360,6 @@ def render_caption_overlay_video(caption_data, audio_duration, width, height, ov
             min_left = min(min_left, line_left)
             max_right = max(max_right, line_left + line_total_w)
 
-            # Vertical offset from phrase center
             rel_y = -total_block_h / 2.0 + (line_idx + 0.65) * line_height
 
             cur_x = line_left
@@ -478,7 +476,8 @@ def render_caption_overlay_video(caption_data, audio_duration, width, height, ov
         proc.kill()
         proc.wait()
         raise
-    
+
+
 def build_video(
     images,
     durations,
@@ -521,7 +520,7 @@ def build_video(
     oversize_w += oversize_w % 2
     oversize_h = int(height * MAX_ZOOM)
     oversize_h += oversize_h % 2
-    
+
     for idx, dur in enumerate(durations):
         seg_dur = max(0.25, dur + (TRANSITION if idx < count - 1 else 0.0))
         pan_x = f"(iw-{width})/2+(iw-{width})/4*sin(2*PI*t/{seg_dur:.3f})"
@@ -606,8 +605,6 @@ def prepare_captions(data, video_id, story_output):
         if existing.get("style_name") not in CAPTION_STYLES or not existing_captions:
             need_regen = True
         else:
-            # All non-final blocks need at least 5 words.
-            # The final block may contain fewer remaining words.
             need_regen = any(
                 len(cap.get("words", [])) < 5
                 for cap in existing_captions[:-1]
@@ -642,6 +639,10 @@ def process_story(json_path):
     video_id = data.get("video_id", json_path.stem)
     title = data.get("title", video_id)
 
+    if bool(data.get("video_generated")):
+        print(f"[SKIP] {video_id}: Marked as video_generated in JSON.")
+        return
+
     story_output = OUTPUT_DIR / video_id
     story_output.mkdir(parents=True, exist_ok=True)
 
@@ -651,12 +652,6 @@ def process_story(json_path):
     audio_path = story_output / "voiceover.mp3"
     timing_path = story_output / "timing.json"
     marker_path = story_output / ".caption_overlay_version"
-
-    if data.get("video_generated") and final_path.exists():
-        if marker_path.is_file() and marker_path.read_text(encoding="utf-8").strip() == OVERLAY_MARKER:
-            print(f"[SKIP] {video_id}: Video already generated.")
-            return
-        print(f"[WARNING] {video_id}: Re-rendering video with styled overlays.")
 
     if not data.get("slides_generated") or not data.get("voiceover_generated"):
         print(f"[SKIP] {video_id}: Slides or voiceover not ready.")
@@ -735,17 +730,7 @@ def main(filename=None):
             continue
         try:
             data = load_json(json_path)
-            video_id = data.get("video_id", json_path.stem)
-            final_path = OUTPUT_DIR / video_id / "final_video.mp4"
-            marker_path = OUTPUT_DIR / video_id / ".caption_overlay_version"
-
-            if (
-                data.get("video_generated")
-                and final_path.exists()
-                and final_path.stat().st_size > 0
-                and marker_path.is_file()
-                and marker_path.read_text(encoding="utf-8").strip() == OVERLAY_MARKER
-            ):
+            if bool(data.get("video_generated")):
                 continue
 
             if data.get("slides_generated") and data.get("voiceover_generated"):
