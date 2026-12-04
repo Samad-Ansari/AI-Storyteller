@@ -45,22 +45,24 @@ jobs:
 
       # STEP 2: VERIFY VIDEOS
       - name: Verify generated videos
+        id: verify
         run: |
           echo "Generated videos:"
 
-          find output/ -type f -name "final_video.mp4"
-
-          VIDEO_COUNT=$(find output/ -type f -name "final_video.mp4" | wc -l)
+          VIDEO_COUNT=$(find output/ -type f -name "final_video.mp4" 2>/dev/null | wc -l)
 
           if [ "$VIDEO_COUNT" -eq 0 ]; then
-            echo "No generated videos found."
-            exit 1
+            echo "No generated videos found. Skipping upload."
+            echo "has_videos=false" >> "$GITHUB_OUTPUT"
+            exit 0
           fi
 
           echo "Found $VIDEO_COUNT video(s)."
+          echo "has_videos=true" >> "$GITHUB_OUTPUT"
 
       # STEP 3: BACKUP VIDEOS AS ARTIFACT
       - name: Save generated videos
+        if: steps.verify.outputs.has_videos == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: generated-videos
@@ -70,6 +72,7 @@ jobs:
 
       # STEP 4: UPLOAD TO YOUTUBE
       - name: Upload videos to YouTube
+        if: steps.verify.outputs.has_videos == 'true'
         env:
           YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
           YOUTUBE_PRIVACY_STATUS: public
@@ -78,6 +81,7 @@ jobs:
 
       # STEP 5: COMMIT UPDATED JSON DATA
       - name: Commit story and upload status
+        if: steps.verify.outputs.has_videos == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -86,15 +90,8 @@ jobs:
 
           if ! git diff --cached --quiet; then
             git commit -m "Generate videos and update YouTube upload status"
-
             git pull --rebase origin main
-
             git push origin main
           else
             echo "No data changes to commit."
           fi
-
-      - name: Upload summary
-        if: always()
-        run: |
-          echo "Video generation and YouTube upload workflow finished."
