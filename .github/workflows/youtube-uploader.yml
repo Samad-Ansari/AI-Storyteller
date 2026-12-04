@@ -3,11 +3,6 @@ name: YouTube Uploader (API Trigger)
 
 on:
   workflow_dispatch:
-    inputs:
-      video_run_id:
-        description: "Video Generator workflow run ID"
-        required: true
-        type: string
 
   workflow_run:
     workflows:
@@ -40,19 +35,17 @@ jobs:
         with:
           ref: main
 
-      - name: Download all generated videos
+      - name: Download generated videos
         uses: actions/download-artifact@v4
         with:
           name: generated-videos
           path: output/
           repository: ${{ github.repository }}
-          run-id: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || inputs.video_run_id }}
+          run-id: ${{ github.event.workflow_run.id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Verify generated videos
         run: |
-          echo "Available generated videos:"
-
           find output/ -type f -name "final_video.mp4"
 
           VIDEO_COUNT=$(find output/ -type f -name "final_video.mp4" | wc -l)
@@ -63,12 +56,6 @@ jobs:
           fi
 
           echo "Found $VIDEO_COUNT video(s)."
-
-      - name: Verify repository files
-        run: |
-          test -f scripts/youtube_uploader.py
-          test -d data/
-          echo "Repository files verified."
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -96,11 +83,7 @@ jobs:
 
           if ! git diff --cached --quiet; then
             git commit -m "Update YouTube upload status"
-
-            # Synchronize with the latest repository changes
             git pull --rebase origin main
-
-            # Push upload status
             git push origin main
           else
             echo "No upload status changes."
