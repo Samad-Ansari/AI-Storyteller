@@ -8,7 +8,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: video-generator
+  group: storyteller-repository-writes
   cancel-in-progress: false
 
 jobs:
@@ -19,12 +19,14 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-          cache: "pip"
+          cache: pip
 
       - name: Install FFmpeg
         run: |
@@ -36,25 +38,44 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Generate video
+      - name: Generate videos
         run: python scripts/video_generator.py
 
-      # NEW: Save generated video as GitHub Actions Artifact
-      - name: Upload generated video
+      - name: Verify generated videos
+        run: |
+          echo "Generated videos:"
+          find output/ -type f -name "final_video.mp4"
+
+          VIDEO_COUNT=$(find output/ -type f -name "final_video.mp4" | wc -l)
+
+          if [ "$VIDEO_COUNT" -eq 0 ]; then
+            echo "No generated videos found."
+            exit 1
+          fi
+
+          echo "Found $VIDEO_COUNT video(s)."
+
+      - name: Upload all generated videos
         uses: actions/upload-artifact@v4
         with:
-          name: generated-video-kids-004
-          path: output/kids_004_benny_bear_honest_river/final_video.mp4
+          name: generated-videos
+          path: output/*/final_video.mp4
           retention-days: 7
           if-no-files-found: error
 
-      - name: Commit JSON data only
+      - name: Commit JSON data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add data/
 
-          git diff --cached --quiet || git commit -m "Update story video data"
+          if ! git diff --cached --quiet; then
+            git commit -m "Update story video data"
 
-          git push
+            git pull --rebase origin main
+
+            git push origin main
+          else
+            echo "No data changes to commit."
+          fi
