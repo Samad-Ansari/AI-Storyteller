@@ -39,6 +39,15 @@ jobs:
       - name: Generate video
         run: python scripts/video_generator.py
 
+      # NEW: Save generated video as GitHub Actions Artifact
+      - name: Upload generated video
+        uses: actions/upload-artifact@v4
+        with:
+          name: generated-video-kids-004
+          path: output/kids_004_benny_bear_honest_river/final_video.mp4
+          retention-days: 7
+          if-no-files-found: error
+
       - name: Commit JSON data only
         run: |
           git config user.name "github-actions[bot]"
