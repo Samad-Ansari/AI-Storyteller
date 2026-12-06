@@ -5,7 +5,7 @@
   "category": "kids_learning",
   "language": "en-US",
   "aspect_ratio": "16:9",
-  "voiceover_generated": true,
+  "voiceover_generated": false,
   "slides_generated": false,
   "captions_generated": false,
   "video_generated": false,
