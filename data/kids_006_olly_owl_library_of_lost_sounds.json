@@ -7,7 +7,7 @@
   "aspect_ratio": "16:9",
   "target_duration_minutes": 5,
   "educational_lesson": "Listening carefully is a way of showing kindness.",
-  "voiceover_generated": false,
+  "voiceover_generated": true,
   "slides_generated": false,
   "captions_generated": false,
   "video_generated": false,
