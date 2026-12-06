@@ -39,13 +39,21 @@ jobs:
       - name: Generate voiceovers
         run: python scripts/voice_generator.py --auto --max-stories 1
 
-      - name: Commit voiceover data only
+      - name: Commit voiceover data and generated audio
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+          # Commit updated story JSON files
           git add data/
+          git add -f output/
 
-          git diff --cached --quiet || git commit -m "Generate story voiceovers"
+          echo "Files staged for commit:"
+          git status --short
 
-          git push
+          if ! git diff --cached --quiet; then
+            git commit -m "Generate story voiceovers"
+            git push
+          else
+            echo "No changes to commit."
+          fi
