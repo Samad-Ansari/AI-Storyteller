@@ -8,7 +8,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: image-generator
+  group: storyteller-repository-writes
   cancel-in-progress: false
 
 jobs:
@@ -19,12 +19,15 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-          cache: "pip"
+          cache: pip
 
       - name: Install dependencies
         run: |
@@ -43,5 +46,46 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add data/ output/
-          git diff --cached --quiet || git commit -m "Generate story images"
-          git push
+
+          if git diff --cached --quiet; then
+            echo "No generated files to commit."
+            exit 0
+          fi
+
+          git commit -m "Generate story images"
+
+      - name: Push generated files with retries
+        run: |
+          for attempt in 1 2 3 4 5; do
+            echo "Push attempt $attempt"
+
+            git fetch origin main
+
+            if ! git rebase origin/main; then
+              echo "Rebase conflict detected."
+              git rebase --abort
+              exit 1
+            fi
+
+            if git push origin HEAD:main; then
+              echo "Successfully pushed generated files."
+              exit 0
+            fi
+
+            sleep 5
+          done
+
+          echo "ERROR: Push failed after 5 attempts."
+          exit 1
+
+      - name: Backup generated files as GitHub Artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: storyteller-generated-images-${{ github.run_id }}
+          path: |
+            data/
+            output/
+          if-no-files-found: warn
+          retention-days: 14
+          compression-level: 0
