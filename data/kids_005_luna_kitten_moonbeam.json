@@ -6,7 +6,7 @@
   "language": "en-US",
   "aspect_ratio": "16:9",
   "voiceover_generated": true,
-  "slides_generated": false,
+  "slides_generated": true,
   "captions_generated": false,
   "video_generated": false,
   "uploaded": false,
@@ -73,7 +73,7 @@
   "scenes": [
     {
       "scene_id": 1,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Luna sitting on the doorstep of a cozy cottage beside a colorful moonlit garden, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna"
@@ -89,7 +89,7 @@
     },
     {
       "scene_id": 2,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Luna gazing at silver moonlight shining across garden leaves and flowers, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna"
@@ -105,7 +105,7 @@
     },
     {
       "scene_id": 3,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Luna noticing a small pearly glow near a wooden garden gate at night, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna"
@@ -121,7 +121,7 @@
     },
     {
       "scene_id": 4,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Glimmer, a curved silver moonbeam with two eyes, resting among white daisies, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -138,7 +138,7 @@
     },
     {
       "scene_id": 5,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Luna gently approaching Glimmer among daisies, curious friendly expression, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -161,7 +161,7 @@
     },
     {
       "scene_id": 6,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Glimmer floating beside Luna, pearly glow lighting the garden, night sky above, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -184,7 +184,7 @@
     },
     {
       "scene_id": 7,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Luna looking up at the moon with Glimmer floating beside her, determined and kind, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -207,7 +207,7 @@
     },
     {
       "scene_id": 8,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Luna and Glimmer beside a tall sunflower under a deep blue starry sky, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -224,7 +224,7 @@
     },
     {
       "scene_id": 9,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Close view of sunflower facing the moon, Glimmer hovering nearby thoughtfully, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -241,7 +241,7 @@
     },
     {
       "scene_id": 10,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Marlow the lavender moth emerging from a rose bush, Luna and Glimmer nearby, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -259,7 +259,7 @@
     },
     {
       "scene_id": 11,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Marlow speaking gently to Luna and Glimmer beside the rose bush, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -283,7 +283,7 @@
     },
     {
       "scene_id": 12,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Luna, Glimmer and Marlow traveling along a garden path lined with closed flowers, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -301,7 +301,7 @@
     },
     {
       "scene_id": 13,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Friends reaching a small wooden bridge over a moonlit stream, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -319,7 +319,7 @@
     },
     {
       "scene_id": 14,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Glimmer reflected in the stream, tiny ripples sparkling around the bridge, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -336,7 +336,7 @@
     },
     {
       "scene_id": 15,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Luna crossing the little bridge with Marlow fluttering beside her, moonlit stream, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -353,7 +353,7 @@
     },
     {
       "scene_id": 16,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Luna and friends discovering a tall grass patch at the far side of the stream, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -371,7 +371,7 @@
     },
     {
       "scene_id": 17,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Marlow flying above tall grass, spotting sparkling dew drops leading uphill, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "moth"
@@ -387,7 +387,7 @@
     },
     {
       "scene_id": 18,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Luna, Glimmer and Marlow walking up a gentle grassy hill with dew sparkle, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -405,7 +405,7 @@
     },
     {
       "scene_id": 19,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Wide view of bright full moon above the hill, friends silhouetted softly below, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -423,7 +423,7 @@
     },
     {
       "scene_id": 20,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Glimmer glowing brighter above Luna's paws, moon shining overhead, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -440,7 +440,7 @@
     },
     {
       "scene_id": 21,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Luna looking toward moonlit flowers on the hill, thoughtful expression, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna"
@@ -456,7 +456,7 @@
     },
     {
       "scene_id": 22,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Luna carefully placing the floating moonbeam near a smooth rock in a bright patch of moonlight, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -473,7 +473,7 @@
     },
     {
       "scene_id": 23,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Marlow fluttering its broad lavender wings as Glimmer begins to float upward, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -491,7 +491,7 @@
     },
     {
       "scene_id": 24,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Glimmer rising with a delicate silver trail stretching toward the bright moon, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -508,7 +508,7 @@
     },
     {
       "scene_id": 25,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Glimmer floating higher, joyful eyes, Luna and Marlow watching happily, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -532,7 +532,7 @@
     },
     {
       "scene_id": 26,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Luna waving from the hill while Glimmer rises into the starry sky, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -549,7 +549,7 @@
     },
     {
       "scene_id": 27,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "A tiny silver sparkle drifting from Glimmer toward Luna on the hill, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -566,7 +566,7 @@
     },
     {
       "scene_id": 28,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Wide moonlit garden glowing softly with flowers, Luna and Marlow on the hill, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -583,7 +583,7 @@
     },
     {
       "scene_id": 29,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Marlow perched near Luna on the hill, both looking at the moon, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna",
@@ -606,7 +606,7 @@
     },
     {
       "scene_id": 30,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Luna walking back through the peaceful moonlit garden toward her cottage, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna"
@@ -622,7 +622,7 @@
     },
     {
       "scene_id": 31,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Luna sleeping curled in a cozy bed by a window, moon glowing outside, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "luna"
