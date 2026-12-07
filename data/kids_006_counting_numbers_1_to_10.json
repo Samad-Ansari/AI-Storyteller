@@ -6,7 +6,7 @@
   "language": "en-US",
   "aspect_ratio": "16:9",
   "voiceover_generated": true,
-  "slides_generated": false,
+  "slides_generated": true,
   "captions_generated": false,
   "video_generated": false,
   "uploaded": false,
@@ -34,7 +34,7 @@
   "scenes": [
     {
       "scene_id": 1,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Sunny the smiling star welcoming children to a bright playful counting garden, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -50,7 +50,7 @@
     },
     {
       "scene_id": 2,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Sunny beside one bright red apple, with every object clearly separated and easy to count, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -66,7 +66,7 @@
     },
     {
       "scene_id": 3,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Sunny beside two yellow rubber ducks, with every object clearly separated and easy to count, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -82,7 +82,7 @@
     },
     {
       "scene_id": 4,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Sunny beside three colorful balloons, with every object clearly separated and easy to count, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -98,7 +98,7 @@
     },
     {
       "scene_id": 5,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Sunny beside four little toy cars, with every object clearly separated and easy to count, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -114,7 +114,7 @@
     },
     {
       "scene_id": 6,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Sunny beside five bright orange starfish, with every object clearly separated and easy to count, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -130,7 +130,7 @@
     },
     {
       "scene_id": 7,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Sunny beside six tiny blue butterflies, with every object clearly separated and easy to count, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -146,7 +146,7 @@
     },
     {
       "scene_id": 8,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Sunny beside seven ripe strawberries, with every object clearly separated and easy to count, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -162,7 +162,7 @@
     },
     {
       "scene_id": 9,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Sunny beside eight shiny seashells, with every object clearly separated and easy to count, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -178,7 +178,7 @@
     },
     {
       "scene_id": 10,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Sunny beside nine colorful building blocks, with every object clearly separated and easy to count, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -194,7 +194,7 @@
     },
     {
       "scene_id": 11,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Sunny beside ten friendly little chicks, with every object clearly separated and easy to count, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -210,7 +210,7 @@
     },
     {
       "scene_id": 12,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "A neat row of ten colorful objects from the lesson, all clearly visible, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -226,7 +226,7 @@
     },
     {
       "scene_id": 13,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Sunny pointing to a simple group of three apples and then five pears, no written numerals, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -242,7 +242,7 @@
     },
     {
       "scene_id": 14,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Children's toys arranged in groups of one, two and three on a rug, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -258,7 +258,7 @@
     },
     {
       "scene_id": 15,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Sunny waving beneath a cheerful rainbow in the counting garden, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
