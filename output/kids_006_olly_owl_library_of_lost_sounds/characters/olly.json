@@ -1,0 +1,7 @@
+{
+  "character_id": "olly",
+  "character_name": "Olly",
+  "signature": "9941a4c49226738aa8759762c6a8d9a34304b60a4e5952dd2115c517418bb92a",
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "reference_image": "olly.jpg"
+}
