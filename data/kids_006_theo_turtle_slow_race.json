@@ -6,7 +6,7 @@
   "language": "en-US",
   "aspect_ratio": "16:9",
   "voiceover_generated": true,
-  "slides_generated": false,
+  "slides_generated": true,
   "captions_generated": false,
   "video_generated": false,
   "uploaded": false,
@@ -73,7 +73,7 @@
   "scenes": [
     {
       "scene_id": 1,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Theo walking through a sunny green meadow with daisies and butterflies, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo"
@@ -89,7 +89,7 @@
     },
     {
       "scene_id": 2,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Theo observing a butterfly and tiny flowers beside a winding meadow path, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo"
@@ -105,7 +105,7 @@
     },
     {
       "scene_id": 3,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Woodland animals gathering at a starting line in a meadow, large oak tree far away, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo"
@@ -121,7 +121,7 @@
     },
     {
       "scene_id": 4,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Zippy the orange fox smiling confidently at the starting line, Theo nearby, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo",
@@ -144,7 +144,7 @@
     },
     {
       "scene_id": 5,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Poppy the spotted fawn encouraging the gathered animals, bright meadow, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "poppy",
@@ -161,7 +161,7 @@
     },
     {
       "scene_id": 6,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Theo looking thoughtfully at the distant oak tree, other animals preparing, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo"
@@ -177,7 +177,7 @@
     },
     {
       "scene_id": 7,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Theo lifting his head with a hopeful smile, sunlight shining on his shell, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo"
@@ -193,7 +193,7 @@
     },
     {
       "scene_id": 8,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Theo standing at the starting line beside Zippy and Poppy, confident gentle smile, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo",
@@ -217,7 +217,7 @@
     },
     {
       "scene_id": 9,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Animals starting a friendly meadow race, cheerful energy, no danger, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo",
@@ -235,7 +235,7 @@
     },
     {
       "scene_id": 10,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Zippy running ahead along the path while Theo walks steadily behind, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo",
@@ -252,7 +252,7 @@
     },
     {
       "scene_id": 11,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Poppy trotting along a flower-lined meadow trail, bright sunshine, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "poppy"
@@ -268,7 +268,7 @@
     },
     {
       "scene_id": 12,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Theo noticing a tiny beetle carrying a leaf on the race trail, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo"
@@ -284,7 +284,7 @@
     },
     {
       "scene_id": 13,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Theo carefully helping a tiny beetle move a leaf off the path, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo"
@@ -300,7 +300,7 @@
     },
     {
       "scene_id": 14,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Beetle waving goodbye as Theo resumes his slow steady walk, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo"
@@ -316,7 +316,7 @@
     },
     {
       "scene_id": 15,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Zippy stopping at two branching meadow paths, looking confused, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "zippy"
@@ -332,7 +332,7 @@
     },
     {
       "scene_id": 16,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Poppy calling toward Zippy at the distant fork, open meadow scene, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "poppy",
@@ -349,7 +349,7 @@
     },
     {
       "scene_id": 17,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Theo examining a wooden signpost at the fork in the meadow path, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo"
@@ -365,7 +365,7 @@
     },
     {
       "scene_id": 18,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Theo following the oak-leaf-marked path through tall grass and flowers, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo"
@@ -381,7 +381,7 @@
     },
     {
       "scene_id": 19,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Zippy gently caught in harmless soft vines beside the trail, Theo approaching, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo",
@@ -398,7 +398,7 @@
     },
     {
       "scene_id": 20,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Theo carefully helping Zippy untangle his white-tipped tail from soft vines, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo",
@@ -421,7 +421,7 @@
     },
     {
       "scene_id": 21,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Zippy standing free and grateful beside Theo on the trail, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo",
@@ -444,7 +444,7 @@
     },
     {
       "scene_id": 22,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Theo and Zippy walking side by side along a beautiful flower-filled path, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo",
@@ -461,7 +461,7 @@
     },
     {
       "scene_id": 23,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Poppy joining Theo and Zippy at a small wooden bridge over a stream, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo",
@@ -479,7 +479,7 @@
     },
     {
       "scene_id": 24,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Three friends crossing a safe wooden bridge, giant oak tree visible beyond, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo",
@@ -497,7 +497,7 @@
     },
     {
       "scene_id": 25,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Zippy looking toward Theo with a friendly offer, Theo smiling warmly, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo",
@@ -520,7 +520,7 @@
     },
     {
       "scene_id": 26,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Theo, Zippy and Poppy approaching the large oak tree together in sunshine, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo",
@@ -538,7 +538,7 @@
     },
     {
       "scene_id": 27,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Woodland animals cheering beneath the huge oak tree as the three friends arrive, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo",
@@ -556,7 +556,7 @@
     },
     {
       "scene_id": 28,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Friendly meadow gathering under the oak tree, animals celebrating together, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo",
@@ -574,7 +574,7 @@
     },
     {
       "scene_id": 29,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Zippy speaking appreciatively while Theo and Poppy listen, beetle nearby, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo",
@@ -598,7 +598,7 @@
     },
     {
       "scene_id": 30,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Theo smiling proudly beneath the oak tree, warm afternoon sunlight, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo"
@@ -614,7 +614,7 @@
     },
     {
       "scene_id": 31,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Theo walking home through a golden meadow sunset, peaceful flowers and long shadows, premium colorful cinematic 3D children's storybook illustration, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "theo"
