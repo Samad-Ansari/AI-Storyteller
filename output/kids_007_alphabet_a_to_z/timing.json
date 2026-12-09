@@ -1,0 +1,3047 @@
+[
+  {
+    "text": "Hello",
+    "start": 0.0,
+    "end": 0.433,
+    "scene_id": 1,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "friends",
+    "start": 0.433,
+    "end": 1.039,
+    "scene_id": 1,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Today",
+    "start": 1.039,
+    "end": 1.471,
+    "scene_id": 1,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "we",
+    "start": 1.471,
+    "end": 1.645,
+    "scene_id": 1,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "are",
+    "start": 1.645,
+    "end": 1.904,
+    "scene_id": 1,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "going",
+    "start": 1.904,
+    "end": 2.337,
+    "scene_id": 1,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "on",
+    "start": 2.337,
+    "end": 2.51,
+    "scene_id": 1,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "an",
+    "start": 2.51,
+    "end": 2.683,
+    "scene_id": 1,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "alphabet",
+    "start": 2.683,
+    "end": 3.376,
+    "scene_id": 1,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "adventure",
+    "start": 3.376,
+    "end": 4.155,
+    "scene_id": 1,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "We",
+    "start": 4.155,
+    "end": 4.328,
+    "scene_id": 1,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "will",
+    "start": 4.328,
+    "end": 4.674,
+    "scene_id": 1,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "meet",
+    "start": 4.674,
+    "end": 5.02,
+    "scene_id": 1,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "a",
+    "start": 5.02,
+    "end": 5.107,
+    "scene_id": 1,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "special",
+    "start": 5.107,
+    "end": 5.713,
+    "scene_id": 1,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "object",
+    "start": 5.713,
+    "end": 6.232,
+    "scene_id": 1,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 6.232,
+    "end": 6.491,
+    "scene_id": 1,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "every",
+    "start": 6.491,
+    "end": 6.924,
+    "scene_id": 1,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "letter",
+    "start": 6.924,
+    "end": 7.444,
+    "scene_id": 1,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "from",
+    "start": 7.444,
+    "end": 7.79,
+    "scene_id": 1,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "A",
+    "start": 7.79,
+    "end": 7.876,
+    "scene_id": 1,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "to",
+    "start": 7.876,
+    "end": 8.049,
+    "scene_id": 1,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Z",
+    "start": 8.049,
+    "end": 8.136,
+    "scene_id": 1,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "A",
+    "start": 8.786,
+    "end": 8.9,
+    "scene_id": 2,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 8.9,
+    "end": 9.128,
+    "scene_id": 2,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 9.128,
+    "end": 9.47,
+    "scene_id": 2,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "apple",
+    "start": 9.47,
+    "end": 10.04,
+    "scene_id": 2,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Apple",
+    "start": 10.04,
+    "end": 10.61,
+    "scene_id": 2,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 10.61,
+    "end": 11.294,
+    "scene_id": 2,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 11.294,
+    "end": 11.75,
+    "scene_id": 2,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 11.75,
+    "end": 12.092,
+    "scene_id": 2,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 12.092,
+    "end": 12.662,
+    "scene_id": 2,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "aaaa",
+    "start": 12.662,
+    "end": 13.118,
+    "scene_id": 2,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Can",
+    "start": 13.118,
+    "end": 13.46,
+    "scene_id": 2,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "you",
+    "start": 13.46,
+    "end": 13.802,
+    "scene_id": 2,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "say",
+    "start": 13.802,
+    "end": 14.144,
+    "scene_id": 2,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "apple",
+    "start": 14.144,
+    "end": 14.714,
+    "scene_id": 2,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "B",
+    "start": 15.364,
+    "end": 15.467,
+    "scene_id": 3,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 15.467,
+    "end": 15.672,
+    "scene_id": 3,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 15.672,
+    "end": 15.98,
+    "scene_id": 3,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "ball",
+    "start": 15.98,
+    "end": 16.39,
+    "scene_id": 3,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Ball",
+    "start": 16.39,
+    "end": 16.8,
+    "scene_id": 3,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 16.8,
+    "end": 17.416,
+    "scene_id": 3,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 17.416,
+    "end": 17.826,
+    "scene_id": 3,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 17.826,
+    "end": 18.134,
+    "scene_id": 3,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 18.134,
+    "end": 18.647,
+    "scene_id": 3,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "buh",
+    "start": 18.647,
+    "end": 18.955,
+    "scene_id": 3,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Bounce",
+    "start": 18.955,
+    "end": 19.57,
+    "scene_id": 3,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "bounce",
+    "start": 19.57,
+    "end": 20.186,
+    "scene_id": 3,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "ball",
+    "start": 20.186,
+    "end": 20.596,
+    "scene_id": 3,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "C",
+    "start": 21.246,
+    "end": 21.368,
+    "scene_id": 4,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 21.368,
+    "end": 21.611,
+    "scene_id": 4,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 21.611,
+    "end": 21.976,
+    "scene_id": 4,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "cat",
+    "start": 21.976,
+    "end": 22.34,
+    "scene_id": 4,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Cat",
+    "start": 22.34,
+    "end": 22.705,
+    "scene_id": 4,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 22.705,
+    "end": 23.435,
+    "scene_id": 4,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 23.435,
+    "end": 23.921,
+    "scene_id": 4,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 23.921,
+    "end": 24.286,
+    "scene_id": 4,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 24.286,
+    "end": 24.894,
+    "scene_id": 4,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "kuh",
+    "start": 24.894,
+    "end": 25.259,
+    "scene_id": 4,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "A",
+    "start": 25.259,
+    "end": 25.38,
+    "scene_id": 4,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "cat",
+    "start": 25.38,
+    "end": 25.745,
+    "scene_id": 4,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "says",
+    "start": 25.745,
+    "end": 26.232,
+    "scene_id": 4,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "meow",
+    "start": 26.232,
+    "end": 26.718,
+    "scene_id": 4,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "D",
+    "start": 27.368,
+    "end": 27.473,
+    "scene_id": 5,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 27.473,
+    "end": 27.682,
+    "scene_id": 5,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 27.682,
+    "end": 27.997,
+    "scene_id": 5,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "duck",
+    "start": 27.997,
+    "end": 28.416,
+    "scene_id": 5,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Duck",
+    "start": 28.416,
+    "end": 28.835,
+    "scene_id": 5,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 28.835,
+    "end": 29.463,
+    "scene_id": 5,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 29.463,
+    "end": 29.882,
+    "scene_id": 5,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 29.882,
+    "end": 30.197,
+    "scene_id": 5,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 30.197,
+    "end": 30.721,
+    "scene_id": 5,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "duh",
+    "start": 30.721,
+    "end": 31.035,
+    "scene_id": 5,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Ducks",
+    "start": 31.035,
+    "end": 31.559,
+    "scene_id": 5,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "love",
+    "start": 31.559,
+    "end": 31.978,
+    "scene_id": 5,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "to",
+    "start": 31.978,
+    "end": 32.187,
+    "scene_id": 5,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "splash",
+    "start": 32.187,
+    "end": 32.816,
+    "scene_id": 5,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "E",
+    "start": 33.466,
+    "end": 33.56,
+    "scene_id": 6,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 33.56,
+    "end": 33.747,
+    "scene_id": 6,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 33.747,
+    "end": 34.029,
+    "scene_id": 6,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "elephant",
+    "start": 34.029,
+    "end": 34.779,
+    "scene_id": 6,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Elephant",
+    "start": 34.779,
+    "end": 35.529,
+    "scene_id": 6,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 35.529,
+    "end": 36.092,
+    "scene_id": 6,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 36.092,
+    "end": 36.467,
+    "scene_id": 6,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 36.467,
+    "end": 36.748,
+    "scene_id": 6,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 36.748,
+    "end": 37.217,
+    "scene_id": 6,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "eh",
+    "start": 37.217,
+    "end": 37.405,
+    "scene_id": 6,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Elephants",
+    "start": 37.405,
+    "end": 38.249,
+    "scene_id": 6,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "have",
+    "start": 38.249,
+    "end": 38.624,
+    "scene_id": 6,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "long",
+    "start": 38.624,
+    "end": 38.999,
+    "scene_id": 6,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "trunks",
+    "start": 38.999,
+    "end": 39.562,
+    "scene_id": 6,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "F",
+    "start": 40.212,
+    "end": 40.324,
+    "scene_id": 7,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 40.324,
+    "end": 40.547,
+    "scene_id": 7,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 40.547,
+    "end": 40.882,
+    "scene_id": 7,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "fish",
+    "start": 40.882,
+    "end": 41.329,
+    "scene_id": 7,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Fish",
+    "start": 41.329,
+    "end": 41.776,
+    "scene_id": 7,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 41.776,
+    "end": 42.446,
+    "scene_id": 7,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 42.446,
+    "end": 42.893,
+    "scene_id": 7,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 42.893,
+    "end": 43.228,
+    "scene_id": 7,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 43.228,
+    "end": 43.787,
+    "scene_id": 7,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "fff",
+    "start": 43.787,
+    "end": 44.122,
+    "scene_id": 7,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Fish",
+    "start": 44.122,
+    "end": 44.569,
+    "scene_id": 7,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "swim",
+    "start": 44.569,
+    "end": 45.015,
+    "scene_id": 7,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "through",
+    "start": 45.015,
+    "end": 45.797,
+    "scene_id": 7,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "water",
+    "start": 45.797,
+    "end": 46.356,
+    "scene_id": 7,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "G",
+    "start": 47.006,
+    "end": 47.119,
+    "scene_id": 8,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 47.119,
+    "end": 47.345,
+    "scene_id": 8,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 47.345,
+    "end": 47.684,
+    "scene_id": 8,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "goat",
+    "start": 47.684,
+    "end": 48.136,
+    "scene_id": 8,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Goat",
+    "start": 48.136,
+    "end": 48.588,
+    "scene_id": 8,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 48.588,
+    "end": 49.266,
+    "scene_id": 8,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 49.266,
+    "end": 49.718,
+    "scene_id": 8,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 49.718,
+    "end": 50.057,
+    "scene_id": 8,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 50.057,
+    "end": 50.622,
+    "scene_id": 8,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "guh",
+    "start": 50.622,
+    "end": 50.961,
+    "scene_id": 8,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Goats",
+    "start": 50.961,
+    "end": 51.526,
+    "scene_id": 8,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "can",
+    "start": 51.526,
+    "end": 51.865,
+    "scene_id": 8,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "climb",
+    "start": 51.865,
+    "end": 52.43,
+    "scene_id": 8,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "H",
+    "start": 53.08,
+    "end": 53.184,
+    "scene_id": 9,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 53.184,
+    "end": 53.392,
+    "scene_id": 9,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 53.392,
+    "end": 53.703,
+    "scene_id": 9,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "hat",
+    "start": 53.703,
+    "end": 54.015,
+    "scene_id": 9,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Hat",
+    "start": 54.015,
+    "end": 54.326,
+    "scene_id": 9,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 54.326,
+    "end": 54.949,
+    "scene_id": 9,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 54.949,
+    "end": 55.365,
+    "scene_id": 9,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 55.365,
+    "end": 55.676,
+    "scene_id": 9,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 55.676,
+    "end": 56.195,
+    "scene_id": 9,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "huh",
+    "start": 56.195,
+    "end": 56.507,
+    "scene_id": 9,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "We",
+    "start": 56.507,
+    "end": 56.715,
+    "scene_id": 9,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "wear",
+    "start": 56.715,
+    "end": 57.13,
+    "scene_id": 9,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "a",
+    "start": 57.13,
+    "end": 57.234,
+    "scene_id": 9,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "hat",
+    "start": 57.234,
+    "end": 57.545,
+    "scene_id": 9,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "on",
+    "start": 57.545,
+    "end": 57.753,
+    "scene_id": 9,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "our",
+    "start": 57.753,
+    "end": 58.065,
+    "scene_id": 9,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "head",
+    "start": 58.065,
+    "end": 58.48,
+    "scene_id": 9,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "I",
+    "start": 59.13,
+    "end": 59.232,
+    "scene_id": 10,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 59.232,
+    "end": 59.436,
+    "scene_id": 10,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 59.436,
+    "end": 59.741,
+    "scene_id": 10,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "ice",
+    "start": 59.741,
+    "end": 60.047,
+    "scene_id": 10,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "cream",
+    "start": 60.047,
+    "end": 60.556,
+    "scene_id": 10,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Ice",
+    "start": 60.556,
+    "end": 60.862,
+    "scene_id": 10,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "cream",
+    "start": 60.862,
+    "end": 61.372,
+    "scene_id": 10,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 61.372,
+    "end": 61.983,
+    "scene_id": 10,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 61.983,
+    "end": 62.39,
+    "scene_id": 10,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 62.39,
+    "end": 62.696,
+    "scene_id": 10,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 62.696,
+    "end": 63.205,
+    "scene_id": 10,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "eye",
+    "start": 63.205,
+    "end": 63.511,
+    "scene_id": 10,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "A",
+    "start": 63.511,
+    "end": 63.613,
+    "scene_id": 10,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "cool",
+    "start": 63.613,
+    "end": 64.021,
+    "scene_id": 10,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "treat",
+    "start": 64.021,
+    "end": 64.53,
+    "scene_id": 10,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "J",
+    "start": 65.18,
+    "end": 65.281,
+    "scene_id": 11,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 65.281,
+    "end": 65.482,
+    "scene_id": 11,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 65.482,
+    "end": 65.784,
+    "scene_id": 11,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "jellyfish",
+    "start": 65.784,
+    "end": 66.691,
+    "scene_id": 11,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Jellyfish",
+    "start": 66.691,
+    "end": 67.597,
+    "scene_id": 11,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 67.597,
+    "end": 68.202,
+    "scene_id": 11,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 68.202,
+    "end": 68.605,
+    "scene_id": 11,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 68.605,
+    "end": 68.907,
+    "scene_id": 11,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 68.907,
+    "end": 69.41,
+    "scene_id": 11,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "juh",
+    "start": 69.41,
+    "end": 69.712,
+    "scene_id": 11,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "It",
+    "start": 69.712,
+    "end": 69.914,
+    "scene_id": 11,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "floats",
+    "start": 69.914,
+    "end": 70.518,
+    "scene_id": 11,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "in",
+    "start": 70.518,
+    "end": 70.72,
+    "scene_id": 11,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 70.72,
+    "end": 71.022,
+    "scene_id": 11,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sea",
+    "start": 71.022,
+    "end": 71.324,
+    "scene_id": 11,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "K",
+    "start": 71.974,
+    "end": 72.077,
+    "scene_id": 12,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 72.077,
+    "end": 72.283,
+    "scene_id": 12,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 72.283,
+    "end": 72.592,
+    "scene_id": 12,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "kite",
+    "start": 72.592,
+    "end": 73.004,
+    "scene_id": 12,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Kite",
+    "start": 73.004,
+    "end": 73.416,
+    "scene_id": 12,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 73.416,
+    "end": 74.034,
+    "scene_id": 12,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 74.034,
+    "end": 74.446,
+    "scene_id": 12,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 74.446,
+    "end": 74.755,
+    "scene_id": 12,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 74.755,
+    "end": 75.269,
+    "scene_id": 12,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "kuh",
+    "start": 75.269,
+    "end": 75.578,
+    "scene_id": 12,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "A",
+    "start": 75.578,
+    "end": 75.681,
+    "scene_id": 12,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "kite",
+    "start": 75.681,
+    "end": 76.093,
+    "scene_id": 12,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "dances",
+    "start": 76.093,
+    "end": 76.711,
+    "scene_id": 12,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "in",
+    "start": 76.711,
+    "end": 76.917,
+    "scene_id": 12,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 76.917,
+    "end": 77.226,
+    "scene_id": 12,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "wind",
+    "start": 77.226,
+    "end": 77.638,
+    "scene_id": 12,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "L",
+    "start": 78.288,
+    "end": 78.407,
+    "scene_id": 13,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 78.407,
+    "end": 78.645,
+    "scene_id": 13,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 78.645,
+    "end": 79.003,
+    "scene_id": 13,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "lion",
+    "start": 79.003,
+    "end": 79.479,
+    "scene_id": 13,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Lion",
+    "start": 79.479,
+    "end": 79.956,
+    "scene_id": 13,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 79.956,
+    "end": 80.67,
+    "scene_id": 13,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 80.67,
+    "end": 81.147,
+    "scene_id": 13,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 81.147,
+    "end": 81.504,
+    "scene_id": 13,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 81.504,
+    "end": 82.1,
+    "scene_id": 13,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "lll",
+    "start": 82.1,
+    "end": 82.457,
+    "scene_id": 13,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "A",
+    "start": 82.457,
+    "end": 82.576,
+    "scene_id": 13,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "lion",
+    "start": 82.576,
+    "end": 83.052,
+    "scene_id": 13,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "has",
+    "start": 83.052,
+    "end": 83.41,
+    "scene_id": 13,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "a",
+    "start": 83.41,
+    "end": 83.529,
+    "scene_id": 13,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "fluffy",
+    "start": 83.529,
+    "end": 84.244,
+    "scene_id": 13,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "mane",
+    "start": 84.244,
+    "end": 84.72,
+    "scene_id": 13,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "M",
+    "start": 85.37,
+    "end": 85.483,
+    "scene_id": 14,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 85.483,
+    "end": 85.708,
+    "scene_id": 14,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 85.708,
+    "end": 86.046,
+    "scene_id": 14,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "moon",
+    "start": 86.046,
+    "end": 86.497,
+    "scene_id": 14,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Moon",
+    "start": 86.497,
+    "end": 86.947,
+    "scene_id": 14,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 86.947,
+    "end": 87.623,
+    "scene_id": 14,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 87.623,
+    "end": 88.074,
+    "scene_id": 14,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 88.074,
+    "end": 88.412,
+    "scene_id": 14,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 88.412,
+    "end": 88.975,
+    "scene_id": 14,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "mmm",
+    "start": 88.975,
+    "end": 89.313,
+    "scene_id": 14,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "We",
+    "start": 89.313,
+    "end": 89.538,
+    "scene_id": 14,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "see",
+    "start": 89.538,
+    "end": 89.876,
+    "scene_id": 14,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "it",
+    "start": 89.876,
+    "end": 90.101,
+    "scene_id": 14,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "at",
+    "start": 90.101,
+    "end": 90.327,
+    "scene_id": 14,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "night",
+    "start": 90.327,
+    "end": 90.89,
+    "scene_id": 14,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "N",
+    "start": 91.54,
+    "end": 91.658,
+    "scene_id": 15,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 91.658,
+    "end": 91.894,
+    "scene_id": 15,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 91.894,
+    "end": 92.248,
+    "scene_id": 15,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "nest",
+    "start": 92.248,
+    "end": 92.72,
+    "scene_id": 15,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Nest",
+    "start": 92.72,
+    "end": 93.193,
+    "scene_id": 15,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 93.193,
+    "end": 93.901,
+    "scene_id": 15,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 93.901,
+    "end": 94.373,
+    "scene_id": 15,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 94.373,
+    "end": 94.727,
+    "scene_id": 15,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 94.727,
+    "end": 95.317,
+    "scene_id": 15,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "nnn",
+    "start": 95.317,
+    "end": 95.671,
+    "scene_id": 15,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Birds",
+    "start": 95.671,
+    "end": 96.262,
+    "scene_id": 15,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "make",
+    "start": 96.262,
+    "end": 96.734,
+    "scene_id": 15,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "nests",
+    "start": 96.734,
+    "end": 97.324,
+    "scene_id": 15,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "O",
+    "start": 97.974,
+    "end": 98.079,
+    "scene_id": 16,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 98.079,
+    "end": 98.289,
+    "scene_id": 16,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 98.289,
+    "end": 98.604,
+    "scene_id": 16,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "orange",
+    "start": 98.604,
+    "end": 99.235,
+    "scene_id": 16,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Orange",
+    "start": 99.235,
+    "end": 99.865,
+    "scene_id": 16,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 99.865,
+    "end": 100.495,
+    "scene_id": 16,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 100.495,
+    "end": 100.916,
+    "scene_id": 16,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 100.916,
+    "end": 101.231,
+    "scene_id": 16,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 101.231,
+    "end": 101.756,
+    "scene_id": 16,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "oh",
+    "start": 101.756,
+    "end": 101.966,
+    "scene_id": 16,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "It",
+    "start": 101.966,
+    "end": 102.176,
+    "scene_id": 16,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 102.176,
+    "end": 102.386,
+    "scene_id": 16,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "a",
+    "start": 102.386,
+    "end": 102.491,
+    "scene_id": 16,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "juicy",
+    "start": 102.491,
+    "end": 103.017,
+    "scene_id": 16,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "fruit",
+    "start": 103.017,
+    "end": 103.542,
+    "scene_id": 16,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "P",
+    "start": 104.192,
+    "end": 104.29,
+    "scene_id": 17,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 104.29,
+    "end": 104.487,
+    "scene_id": 17,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 104.487,
+    "end": 104.782,
+    "scene_id": 17,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "penguin",
+    "start": 104.782,
+    "end": 105.47,
+    "scene_id": 17,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Penguin",
+    "start": 105.47,
+    "end": 106.158,
+    "scene_id": 17,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 106.158,
+    "end": 106.748,
+    "scene_id": 17,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 106.748,
+    "end": 107.142,
+    "scene_id": 17,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 107.142,
+    "end": 107.437,
+    "scene_id": 17,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 107.437,
+    "end": 107.928,
+    "scene_id": 17,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "puh",
+    "start": 107.928,
+    "end": 108.223,
+    "scene_id": 17,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Penguins",
+    "start": 108.223,
+    "end": 109.01,
+    "scene_id": 17,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "waddle",
+    "start": 109.01,
+    "end": 109.6,
+    "scene_id": 17,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "and",
+    "start": 109.6,
+    "end": 109.895,
+    "scene_id": 17,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "swim",
+    "start": 109.895,
+    "end": 110.288,
+    "scene_id": 17,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Q",
+    "start": 110.938,
+    "end": 111.053,
+    "scene_id": 18,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 111.053,
+    "end": 111.282,
+    "scene_id": 18,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 111.282,
+    "end": 111.625,
+    "scene_id": 18,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "queen",
+    "start": 111.625,
+    "end": 112.198,
+    "scene_id": 18,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Queen",
+    "start": 112.198,
+    "end": 112.771,
+    "scene_id": 18,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 112.771,
+    "end": 113.458,
+    "scene_id": 18,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 113.458,
+    "end": 113.917,
+    "scene_id": 18,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 113.917,
+    "end": 114.26,
+    "scene_id": 18,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 114.26,
+    "end": 114.833,
+    "scene_id": 18,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "kw",
+    "start": 114.833,
+    "end": 115.062,
+    "scene_id": 18,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "A",
+    "start": 115.062,
+    "end": 115.177,
+    "scene_id": 18,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "queen",
+    "start": 115.177,
+    "end": 115.75,
+    "scene_id": 18,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "wears",
+    "start": 115.75,
+    "end": 116.323,
+    "scene_id": 18,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "a",
+    "start": 116.323,
+    "end": 116.437,
+    "scene_id": 18,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "crown",
+    "start": 116.437,
+    "end": 117.01,
+    "scene_id": 18,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "R",
+    "start": 117.66,
+    "end": 117.77,
+    "scene_id": 19,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 117.77,
+    "end": 117.991,
+    "scene_id": 19,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 117.991,
+    "end": 118.321,
+    "scene_id": 19,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "rabbit",
+    "start": 118.321,
+    "end": 118.982,
+    "scene_id": 19,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Rabbit",
+    "start": 118.982,
+    "end": 119.644,
+    "scene_id": 19,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 119.644,
+    "end": 120.305,
+    "scene_id": 19,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 120.305,
+    "end": 120.746,
+    "scene_id": 19,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 120.746,
+    "end": 121.076,
+    "scene_id": 19,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 121.076,
+    "end": 121.627,
+    "scene_id": 19,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "rrr",
+    "start": 121.627,
+    "end": 121.958,
+    "scene_id": 19,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Rabbits",
+    "start": 121.958,
+    "end": 122.729,
+    "scene_id": 19,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "hop",
+    "start": 122.729,
+    "end": 123.06,
+    "scene_id": 19,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "S",
+    "start": 123.71,
+    "end": 123.827,
+    "scene_id": 20,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 123.827,
+    "end": 124.06,
+    "scene_id": 20,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 124.06,
+    "end": 124.41,
+    "scene_id": 20,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sun",
+    "start": 124.41,
+    "end": 124.76,
+    "scene_id": 20,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Sun",
+    "start": 124.76,
+    "end": 125.11,
+    "scene_id": 20,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 125.11,
+    "end": 125.811,
+    "scene_id": 20,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 125.811,
+    "end": 126.278,
+    "scene_id": 20,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 126.278,
+    "end": 126.628,
+    "scene_id": 20,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 126.628,
+    "end": 127.211,
+    "scene_id": 20,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sss",
+    "start": 127.211,
+    "end": 127.561,
+    "scene_id": 20,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "The",
+    "start": 127.561,
+    "end": 127.911,
+    "scene_id": 20,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sun",
+    "start": 127.911,
+    "end": 128.262,
+    "scene_id": 20,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "gives",
+    "start": 128.262,
+    "end": 128.845,
+    "scene_id": 20,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "us",
+    "start": 128.845,
+    "end": 129.078,
+    "scene_id": 20,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "light",
+    "start": 129.078,
+    "end": 129.662,
+    "scene_id": 20,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "T",
+    "start": 130.312,
+    "end": 130.411,
+    "scene_id": 21,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 130.411,
+    "end": 130.61,
+    "scene_id": 21,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 130.61,
+    "end": 130.908,
+    "scene_id": 21,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "turtle",
+    "start": 130.908,
+    "end": 131.504,
+    "scene_id": 21,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Turtle",
+    "start": 131.504,
+    "end": 132.101,
+    "scene_id": 21,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 132.101,
+    "end": 132.697,
+    "scene_id": 21,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 132.697,
+    "end": 133.094,
+    "scene_id": 21,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 133.094,
+    "end": 133.392,
+    "scene_id": 21,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 133.392,
+    "end": 133.889,
+    "scene_id": 21,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "tuh",
+    "start": 133.889,
+    "end": 134.187,
+    "scene_id": 21,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Turtles",
+    "start": 134.187,
+    "end": 134.883,
+    "scene_id": 21,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "carry",
+    "start": 134.883,
+    "end": 135.38,
+    "scene_id": 21,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "a",
+    "start": 135.38,
+    "end": 135.479,
+    "scene_id": 21,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "shell",
+    "start": 135.479,
+    "end": 135.976,
+    "scene_id": 21,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "U",
+    "start": 136.626,
+    "end": 136.727,
+    "scene_id": 22,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 136.727,
+    "end": 136.93,
+    "scene_id": 22,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 136.93,
+    "end": 137.234,
+    "scene_id": 22,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "umbrella",
+    "start": 137.234,
+    "end": 138.045,
+    "scene_id": 22,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Umbrella",
+    "start": 138.045,
+    "end": 138.855,
+    "scene_id": 22,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 138.855,
+    "end": 139.463,
+    "scene_id": 22,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 139.463,
+    "end": 139.869,
+    "scene_id": 22,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 139.869,
+    "end": 140.173,
+    "scene_id": 22,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 140.173,
+    "end": 140.679,
+    "scene_id": 22,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "uh",
+    "start": 140.679,
+    "end": 140.882,
+    "scene_id": 22,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "It",
+    "start": 140.882,
+    "end": 141.085,
+    "scene_id": 22,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "keeps",
+    "start": 141.085,
+    "end": 141.591,
+    "scene_id": 22,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "us",
+    "start": 141.591,
+    "end": 141.794,
+    "scene_id": 22,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "dry",
+    "start": 141.794,
+    "end": 142.098,
+    "scene_id": 22,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "V",
+    "start": 142.748,
+    "end": 142.868,
+    "scene_id": 23,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 142.868,
+    "end": 143.108,
+    "scene_id": 23,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 143.108,
+    "end": 143.468,
+    "scene_id": 23,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "van",
+    "start": 143.468,
+    "end": 143.828,
+    "scene_id": 23,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Van",
+    "start": 143.828,
+    "end": 144.188,
+    "scene_id": 23,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 144.188,
+    "end": 144.908,
+    "scene_id": 23,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 144.908,
+    "end": 145.388,
+    "scene_id": 23,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 145.388,
+    "end": 145.748,
+    "scene_id": 23,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 145.748,
+    "end": 146.348,
+    "scene_id": 23,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "vvv",
+    "start": 146.348,
+    "end": 146.708,
+    "scene_id": 23,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "A",
+    "start": 146.708,
+    "end": 146.828,
+    "scene_id": 23,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "van",
+    "start": 146.828,
+    "end": 147.188,
+    "scene_id": 23,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "can",
+    "start": 147.188,
+    "end": 147.548,
+    "scene_id": 23,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "carry",
+    "start": 147.548,
+    "end": 148.148,
+    "scene_id": 23,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "people",
+    "start": 148.148,
+    "end": 148.868,
+    "scene_id": 23,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "W",
+    "start": 149.518,
+    "end": 149.617,
+    "scene_id": 24,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 149.617,
+    "end": 149.814,
+    "scene_id": 24,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 149.814,
+    "end": 150.109,
+    "scene_id": 24,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "whale",
+    "start": 150.109,
+    "end": 150.602,
+    "scene_id": 24,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Whale",
+    "start": 150.602,
+    "end": 151.094,
+    "scene_id": 24,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 151.094,
+    "end": 151.686,
+    "scene_id": 24,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 151.686,
+    "end": 152.08,
+    "scene_id": 24,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 152.08,
+    "end": 152.375,
+    "scene_id": 24,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 152.375,
+    "end": 152.868,
+    "scene_id": 24,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "wuh",
+    "start": 152.868,
+    "end": 153.163,
+    "scene_id": 24,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Whales",
+    "start": 153.163,
+    "end": 153.755,
+    "scene_id": 24,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "live",
+    "start": 153.755,
+    "end": 154.149,
+    "scene_id": 24,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "in",
+    "start": 154.149,
+    "end": 154.346,
+    "scene_id": 24,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 154.346,
+    "end": 154.641,
+    "scene_id": 24,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "ocean",
+    "start": 154.641,
+    "end": 155.134,
+    "scene_id": 24,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "X",
+    "start": 155.784,
+    "end": 155.886,
+    "scene_id": 25,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 155.886,
+    "end": 156.09,
+    "scene_id": 25,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 156.09,
+    "end": 156.395,
+    "scene_id": 25,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "xylophone",
+    "start": 156.395,
+    "end": 157.313,
+    "scene_id": 25,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Xylophone",
+    "start": 157.313,
+    "end": 158.23,
+    "scene_id": 25,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 158.23,
+    "end": 158.841,
+    "scene_id": 25,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 158.841,
+    "end": 159.249,
+    "scene_id": 25,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 159.249,
+    "end": 159.555,
+    "scene_id": 25,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 159.555,
+    "end": 160.064,
+    "scene_id": 25,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "zye",
+    "start": 160.064,
+    "end": 160.37,
+    "scene_id": 25,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "It",
+    "start": 160.37,
+    "end": 160.574,
+    "scene_id": 25,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "makes",
+    "start": 160.574,
+    "end": 161.083,
+    "scene_id": 25,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "musical",
+    "start": 161.083,
+    "end": 161.797,
+    "scene_id": 25,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sounds",
+    "start": 161.797,
+    "end": 162.408,
+    "scene_id": 25,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Y",
+    "start": 163.058,
+    "end": 163.164,
+    "scene_id": 26,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 163.164,
+    "end": 163.375,
+    "scene_id": 26,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 163.375,
+    "end": 163.692,
+    "scene_id": 26,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "yo-yo",
+    "start": 163.692,
+    "end": 164.221,
+    "scene_id": 26,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Yo-yo",
+    "start": 164.221,
+    "end": 164.749,
+    "scene_id": 26,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 164.749,
+    "end": 165.383,
+    "scene_id": 26,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 165.383,
+    "end": 165.806,
+    "scene_id": 26,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 165.806,
+    "end": 166.123,
+    "scene_id": 26,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 166.123,
+    "end": 166.652,
+    "scene_id": 26,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "yuh",
+    "start": 166.652,
+    "end": 166.969,
+    "scene_id": 26,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Up",
+    "start": 166.969,
+    "end": 167.18,
+    "scene_id": 26,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "and",
+    "start": 167.18,
+    "end": 167.497,
+    "scene_id": 26,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "down",
+    "start": 167.497,
+    "end": 167.92,
+    "scene_id": 26,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "it",
+    "start": 167.92,
+    "end": 168.131,
+    "scene_id": 26,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "goes",
+    "start": 168.131,
+    "end": 168.554,
+    "scene_id": 26,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Z",
+    "start": 169.204,
+    "end": 169.32,
+    "scene_id": 27,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "is",
+    "start": 169.32,
+    "end": 169.551,
+    "scene_id": 27,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "for",
+    "start": 169.551,
+    "end": 169.897,
+    "scene_id": 27,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "zebra",
+    "start": 169.897,
+    "end": 170.475,
+    "scene_id": 27,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Zebra",
+    "start": 170.475,
+    "end": 171.053,
+    "scene_id": 27,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "begins",
+    "start": 171.053,
+    "end": 171.746,
+    "scene_id": 27,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 171.746,
+    "end": 172.208,
+    "scene_id": 27,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 172.208,
+    "end": 172.555,
+    "scene_id": 27,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "sound",
+    "start": 172.555,
+    "end": 173.133,
+    "scene_id": 27,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "zzz",
+    "start": 173.133,
+    "end": 173.48,
+    "scene_id": 27,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Zebras",
+    "start": 173.48,
+    "end": 174.173,
+    "scene_id": 27,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "have",
+    "start": 174.173,
+    "end": 174.635,
+    "scene_id": 27,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "stripes",
+    "start": 174.635,
+    "end": 175.444,
+    "scene_id": 27,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "We",
+    "start": 176.094,
+    "end": 176.283,
+    "scene_id": 28,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "have",
+    "start": 176.283,
+    "end": 176.661,
+    "scene_id": 28,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "met",
+    "start": 176.661,
+    "end": 176.945,
+    "scene_id": 28,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "apples",
+    "start": 176.945,
+    "end": 177.512,
+    "scene_id": 28,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "balls",
+    "start": 177.512,
+    "end": 177.985,
+    "scene_id": 28,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "cats",
+    "start": 177.985,
+    "end": 178.363,
+    "scene_id": 28,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "ducks",
+    "start": 178.363,
+    "end": 178.836,
+    "scene_id": 28,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "and",
+    "start": 178.836,
+    "end": 179.119,
+    "scene_id": 28,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "many",
+    "start": 179.119,
+    "end": 179.498,
+    "scene_id": 28,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "more",
+    "start": 179.498,
+    "end": 179.876,
+    "scene_id": 28,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Every",
+    "start": 179.876,
+    "end": 180.349,
+    "scene_id": 28,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "word",
+    "start": 180.349,
+    "end": 180.727,
+    "scene_id": 28,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "starts",
+    "start": 180.727,
+    "end": 181.294,
+    "scene_id": 28,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 181.294,
+    "end": 181.672,
+    "scene_id": 28,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "a",
+    "start": 181.672,
+    "end": 181.767,
+    "scene_id": 28,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "letter",
+    "start": 181.767,
+    "end": 182.334,
+    "scene_id": 28,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "You",
+    "start": 182.984,
+    "end": 183.21,
+    "scene_id": 29,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "learned",
+    "start": 183.21,
+    "end": 183.738,
+    "scene_id": 29,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 183.738,
+    "end": 183.964,
+    "scene_id": 29,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "alphabet",
+    "start": 183.964,
+    "end": 184.566,
+    "scene_id": 29,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "from",
+    "start": 184.566,
+    "end": 184.868,
+    "scene_id": 29,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "A",
+    "start": 184.868,
+    "end": 184.943,
+    "scene_id": 29,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "to",
+    "start": 184.943,
+    "end": 185.094,
+    "scene_id": 29,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Z",
+    "start": 185.094,
+    "end": 185.169,
+    "scene_id": 29,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "Say",
+    "start": 185.169,
+    "end": 185.395,
+    "scene_id": 29,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "the",
+    "start": 185.395,
+    "end": 185.621,
+    "scene_id": 29,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "letters",
+    "start": 185.621,
+    "end": 186.149,
+    "scene_id": 29,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "again",
+    "start": 186.149,
+    "end": 186.526,
+    "scene_id": 29,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "with",
+    "start": 186.526,
+    "end": 186.827,
+    "scene_id": 29,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "a",
+    "start": 186.827,
+    "end": 186.902,
+    "scene_id": 29,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "grown-up",
+    "start": 186.902,
+    "end": 187.505,
+    "scene_id": 29,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "and",
+    "start": 187.505,
+    "end": 187.731,
+    "scene_id": 29,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "have",
+    "start": 187.731,
+    "end": 188.033,
+    "scene_id": 29,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "fun",
+    "start": 188.033,
+    "end": 188.259,
+    "scene_id": 29,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "finding",
+    "start": 188.259,
+    "end": 188.786,
+    "scene_id": 29,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "letters",
+    "start": 188.786,
+    "end": 189.314,
+    "scene_id": 29,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "around",
+    "start": 189.314,
+    "end": 189.766,
+    "scene_id": 29,
+    "dialogue_id": "dialogue_001"
+  },
+  {
+    "text": "you",
+    "start": 189.766,
+    "end": 189.992,
+    "scene_id": 29,
+    "dialogue_id": "dialogue_001"
+  }
+]
