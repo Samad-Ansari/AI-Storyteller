@@ -7,9 +7,9 @@
   "aspect_ratio": "16:9",
   "voiceover_generated": true,
   "slides_generated": true,
-  "captions_generated": false,
-  "video_generated": false,
-  "uploaded": false,
+  "captions_generated": true,
+  "video_generated": true,
+  "uploaded": true,
   "visual_style": "Colorful cinematic 3D children's storybook animation",
   "voice_profiles": {
     "narrator_female": {
@@ -515,7 +515,7 @@
     "scene_image_quality": "high"
   },
   "timing_generated": false,
-  "youtube_id": null,
-  "video_url": null,
-  "uploaded_at": null
+  "youtube_id": "D_N794VSgZ8",
+  "video_url": "https://www.youtube.com/watch?v=D_N794VSgZ8",
+  "uploaded_at": "2026-12-10T08:05:09.178472+00:00"
 }
