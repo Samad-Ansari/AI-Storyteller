@@ -1,0 +1,439 @@
+{
+  "video_id": "kids_006_olly_owl_library_of_lost_sounds",
+  "title": "Olly the Little Owl and the Library of Lost Sounds | A Bedtime Story for Kids",
+  "description": "Olly discovers a mysterious library where forgotten sounds are kept, and learns that listening carefully can help everyone feel heard.",
+  "category": "kids_story",
+  "language": "en-US",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 5,
+  "educational_lesson": "Listening carefully is a way of showing kindness.",
+  "voiceover_generated": true,
+  "slides_generated": true,
+  "captions_generated": true,
+  "video_generated": true,
+  "uploaded": true,
+  "visual_style": "Colorful cinematic 3D children's storybook animation",
+  "voice_profiles": {
+    "narrator_female": {
+      "provider": "edge_tts",
+      "voice": "en-US-EmmaNeural",
+      "rate": "-8%",
+      "pitch": "+2Hz",
+      "direction": "Warm, expressive, friendly female storyteller. Natural conversational delivery with gentle emotional variation, wonder and excitement."
+    },
+    "friend_voice": {
+      "provider": "edge_tts",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "direction": "Use a gentle, friendly voice for the supporting character. Express kindness, curiosity and encouragement with natural conversational delivery."
+    }
+  },
+  "characters": [
+    {
+      "id": "olly",
+      "name": "Olly",
+      "visual_profile": "Olly is a small fluffy tawny-brown owl with a cream heart-shaped face, oversized golden eyes, tiny orange feet, and a little blue satchel.",
+      "consistency_rules": "Always keep Olly a small tawny-brown owl with a cream face, golden eyes, orange feet and blue satchel. Never give him human hands or change his species.",
+      "personality": "Curious, thoughtful and gentle",
+      "voice_profile_id": "narrator_female",
+      "reference_generation_prompt": "Create a full-body reference of Olly, a small fluffy tawny-brown owl with a cream heart-shaped face, oversized golden eyes, tiny orange feet and a little blue satchel, colorful cinematic 3D children's storybook animation."
+    },
+    {
+      "id": "pipkin",
+      "name": "Pipkin",
+      "visual_profile": "Pipkin is a tiny mint-green tree frog with bright black eyes, rosy cheeks, and a yellow rain hat.",
+      "consistency_rules": "Keep Pipkin a tiny mint-green frog with black eyes, rosy cheeks and yellow rain hat. Preserve frog anatomy.",
+      "personality": "Cheerful, energetic and sometimes impatient",
+      "voice_profile_id": "friend_voice",
+      "reference_generation_prompt": "Create a full-body reference of Pipkin, a tiny mint-green tree frog with bright black eyes, rosy cheeks and a yellow rain hat, colorful cinematic 3D children's storybook animation."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "image_generated": true,
+      "image_prompt": "A quiet forest at twilight, Olly perched outside a hollow oak tree, fireflies glowing around him. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "olly",
+        "pipkin"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "In a peaceful forest where the trees whispered softly at night, lived a young owl named Olly. He loved collecting interesting sounds, from raindrops tapping leaves to crickets singing beneath the moon.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 2,
+      "image_generated": true,
+      "image_prompt": "Olly listening closely to a raindrop falling into a blue flower. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "olly",
+        "pipkin"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "One evening, Olly noticed something strange. The forest sounded quieter than usual. The crickets had stopped chirping, the brook seemed silent, and even the wind barely rustled the branches.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 3,
+      "image_generated": true,
+      "image_prompt": "Olly opening an old wooden door hidden in the roots of a giant tree. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "olly",
+        "pipkin"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Following a faint silver glow, Olly discovered a tiny wooden door beneath an enormous oak. A brass sign above it read, The Library of Lost Sounds, though no sound came from inside.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 4,
+      "image_generated": true,
+      "image_prompt": "Olly entering a magical library filled with floating glass jars glowing in different colors. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "olly",
+        "pipkin"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Inside, shelves stretched higher than the tallest trees. Hundreds of glass jars floated gently in the air, each holding a tiny glowing sound that shimmered like a firefly.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 5,
+      "image_generated": true,
+      "image_prompt": "A wise elderly tortoise librarian greeting Olly beside a tall shelf. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "olly",
+        "pipkin"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "A gentle tortoise librarian named Tilda welcomed him. She explained that sounds sometimes disappeared when nobody listened to them, and the library kept them safe until someone remembered their importance.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "pipkin",
+          "text": "Welcome, little owl. Every sound deserves a place where someone can listen.",
+          "voice_profile_id": "friend_voice"
+        }
+      ]
+    },
+    {
+      "scene_id": 6,
+      "image_generated": true,
+      "image_prompt": "Olly examining a jar containing a tiny golden bird song. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "olly",
+        "pipkin"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Olly peered into a golden jar. Inside danced a little melody, bright and cheerful. Tilda said it was the morning song of a robin who had stopped singing after feeling ignored.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 7,
+      "image_generated": true,
+      "image_prompt": "Pipkin the frog arriving at the library looking worried. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "olly",
+        "pipkin"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Just then, Pipkin the frog hurried inside. He had been trying to tell his friends about a dangerous fallen branch, but everyone had been talking over him.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 8,
+      "image_generated": true,
+      "image_prompt": "Olly sitting beside Pipkin and listening with kind attention. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "olly",
+        "pipkin"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Olly invited Pipkin to explain slowly. This time, he did not interrupt or guess what Pipkin meant. He listened to every word and noticed how worried his friend looked.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 9,
+      "image_generated": true,
+      "image_prompt": "Pipkin describing a fallen branch near a small forest stream, shown in a gentle storybook scene. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "olly",
+        "pipkin"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Pipkin explained that a heavy branch had fallen beside the stream, blocking the little path used by rabbits and hedgehogs. The animals might trip if nobody warned them.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "pipkin",
+          "text": "I saw the branch fall. I was worried someone might get hurt.",
+          "voice_profile_id": "friend_voice"
+        }
+      ]
+    },
+    {
+      "scene_id": 10,
+      "image_generated": true,
+      "image_prompt": "Olly and Pipkin looking through jars for the sound of a warning bell. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "olly",
+        "pipkin"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Tilda searched the shelves and found a jar containing the clear ring of a tiny bell. She said the sound could help alert the forest, but only if they carried it carefully.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 11,
+      "image_generated": true,
+      "image_prompt": "Olly holding the glowing jar while Pipkin points toward the forest path. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "olly",
+        "pipkin"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The friends carried the jar outside. Olly held it gently while Pipkin led the way. They moved slowly, making sure the precious sound did not escape before they reached the stream.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 12,
+      "image_generated": true,
+      "image_prompt": "The friends discovering the fallen branch beside the stream under moonlight. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "olly",
+        "pipkin"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "At the stream, they found the branch exactly where Pipkin had described. Its twigs covered the narrow path, and a family of hedgehogs was approaching from the other side.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 13,
+      "image_generated": true,
+      "image_prompt": "Olly opening the jar as a bright bell sound rings through the forest. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "olly",
+        "pipkin"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Olly opened the jar. A clear, gentle bell rang through the trees, alerting the hedgehogs to stop. They stepped safely away from the blocked path and thanked the friends.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "pipkin",
+          "text": "That bell helped everyone stop safely. Thank you for listening to me.",
+          "voice_profile_id": "friend_voice"
+        }
+      ]
+    },
+    {
+      "scene_id": 14,
+      "image_generated": true,
+      "image_prompt": "Forest animals gathering around Olly and Pipkin, listening to Pipkin explain the danger. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "olly",
+        "pipkin"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Soon, other animals gathered. This time, everyone listened while Pipkin explained what he had seen. They worked together to move the smaller branches and mark the path safely.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 15,
+      "image_generated": true,
+      "image_prompt": "The robin perched on a branch, watching Olly and the forest animals with a hopeful expression. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "olly",
+        "pipkin"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "As the forest became lively again, Olly noticed a robin sitting quietly nearby. The little bird had heard the bell and seemed curious about the glowing library jar.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 16,
+      "image_generated": true,
+      "image_prompt": "Olly listening patiently as the robin speaks from its branch. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "olly",
+        "pipkin"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The robin admitted that it had stopped singing because its friends never seemed to notice its song. Olly listened without rushing, and the robin's feathers slowly relaxed.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 17,
+      "image_generated": true,
+      "image_prompt": "The robin singing while other animals pause to listen beneath a starry sky. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "olly",
+        "pipkin"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "The animals gathered beneath the branch and listened. The robin sang a beautiful tune, soft at first and then stronger, until the whole forest seemed to sparkle with music.",
+          "voice_profile_id": "narrator_female"
+        },
+        {
+          "dialogue_id": "dialogue_002",
+          "speaker_id": "pipkin",
+          "text": "I think I would like to sing again.",
+          "voice_profile_id": "friend_voice"
+        }
+      ]
+    },
+    {
+      "scene_id": 18,
+      "image_generated": true,
+      "image_prompt": "Tilda giving Olly a small silver listening pin as Pipkin smiles. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "olly",
+        "pipkin"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Tilda thanked Olly for helping two sounds return to the forest. She gave him a little silver pin shaped like an ear, reminding him that careful listening can be a gift.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 19,
+      "image_generated": true,
+      "image_prompt": "Olly and Pipkin walking home through a glowing forest, friendly animals waving. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "olly",
+        "pipkin"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "Olly and Pipkin walked home beneath the stars. They had learned that helping did not always mean having the quickest answer. Sometimes the kindest thing was simply making room for someone to speak.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    },
+    {
+      "scene_id": 20,
+      "image_generated": true,
+      "image_prompt": "Olly resting in his tree hollow as the forest sings peacefully outside. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
+      "characters": [
+        "olly",
+        "pipkin"
+      ],
+      "dialogues": [
+        {
+          "dialogue_id": "dialogue_001",
+          "speaker_id": "narrator",
+          "text": "That night, Olly fell asleep to the gentle chorus of crickets, leaves and distant birds. He knew every sound mattered, and every friend deserved to be heard.",
+          "voice_profile_id": "narrator_female"
+        }
+      ]
+    }
+  ],
+  "image_generation": {
+    "provider": "cloudflare",
+    "model": "@cf/black-forest-labs/flux-1-schnell",
+    "generate_character_references": true,
+    "reuse_character_references": true,
+    "regenerate_references_on_profile_change": true,
+    "use_character_references_in_scenes": true,
+    "maximum_references_per_scene": 8,
+    "maintain_character_identity": true,
+    "maintain_visual_style": true,
+    "follow_scene_actions": true,
+    "no_text": true,
+    "no_watermark": true,
+    "composition": "Follow the top-level aspect_ratio value for every generated image.",
+    "reference_image_quality": "high",
+    "scene_image_quality": "high"
+  },
+  "timing_generated": false,
+  "youtube_id": "zmKrI_RRkC4",
+  "video_url": "https://www.youtube.com/watch?v=zmKrI_RRkC4",
+  "uploaded_at": "2026-12-08T08:06:08.590448+00:00"
+}

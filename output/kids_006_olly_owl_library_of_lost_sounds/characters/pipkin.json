@@ -1,0 +1,7 @@
+{
+  "character_id": "pipkin",
+  "character_name": "Pipkin",
+  "signature": "7552df3ab294a1e01f838ff6be65fc37d5843aacc3008eadb140a1a13cf3b986",
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "reference_image": "pipkin.jpg"
+}

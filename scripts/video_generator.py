@@ -249,6 +249,7 @@ def apply_alpha(img, alpha_mult):
     return Image.merge("RGBA", (r, g, b, a))
 
 
+
 def split_words_two_lines(words):
     if len(words) <= 3:
         return [words]
@@ -666,6 +667,10 @@ def process_story(json_path):
     width, height = get_video_dimensions(data)
     video_id = data.get("video_id", json_path.stem)
     title = data.get("title", video_id)
+
+    if bool(data.get("video_generated")):
+        print(f"[SKIP] {video_id}: Marked as video_generated in JSON.")
+        return
 
     story_output = OUTPUT_DIR / video_id
     final_existing = story_output / "final_video.mp4"
