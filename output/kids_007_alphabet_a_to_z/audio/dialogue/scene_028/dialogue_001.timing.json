@@ -1,0 +1,82 @@
+[
+  {
+    "text": "We",
+    "start": 0.1,
+    "end": 0.2766
+  },
+  {
+    "text": "have",
+    "start": 0.2902,
+    "end": 0.4804
+  },
+  {
+    "text": "met",
+    "start": 0.494,
+    "end": 0.7794
+  },
+  {
+    "text": "apples",
+    "start": 0.7929,
+    "end": 1.282
+  },
+  {
+    "text": "balls",
+    "start": 1.3093,
+    "end": 1.744
+  },
+  {
+    "text": "cats",
+    "start": 1.7712,
+    "end": 2.2196
+  },
+  {
+    "text": "ducks",
+    "start": 2.3283,
+    "end": 2.7223
+  },
+  {
+    "text": "and",
+    "start": 2.7359,
+    "end": 2.8989
+  },
+  {
+    "text": "many",
+    "start": 2.9125,
+    "end": 3.1571
+  },
+  {
+    "text": "more",
+    "start": 3.1707,
+    "end": 3.5919
+  },
+  {
+    "text": "Every",
+    "start": 3.9902,
+    "end": 4.3435
+  },
+  {
+    "text": "word",
+    "start": 4.3571,
+    "end": 4.6696
+  },
+  {
+    "text": "starts",
+    "start": 4.6832,
+    "end": 5.1044
+  },
+  {
+    "text": "with",
+    "start": 5.1179,
+    "end": 5.281
+  },
+  {
+    "text": "a",
+    "start": 5.2946,
+    "end": 5.3489
+  },
+  {
+    "text": "letter",
+    "start": 5.3625,
+    "end": 5.8245
+  }
+]

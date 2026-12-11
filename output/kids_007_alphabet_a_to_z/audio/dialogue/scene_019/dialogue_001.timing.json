@@ -1,0 +1,62 @@
+[
+  {
+    "text": "R",
+    "start": 0.1,
+    "end": 0.3038
+  },
+  {
+    "text": "is",
+    "start": 0.3174,
+    "end": 0.4397
+  },
+  {
+    "text": "for",
+    "start": 0.4532,
+    "end": 0.6435
+  },
+  {
+    "text": "rabbit",
+    "start": 0.6571,
+    "end": 1.1055
+  },
+  {
+    "text": "Rabbit",
+    "start": 1.5038,
+    "end": 1.9386
+  },
+  {
+    "text": "begins",
+    "start": 1.9522,
+    "end": 2.3734
+  },
+  {
+    "text": "with",
+    "start": 2.387,
+    "end": 2.5092
+  },
+  {
+    "text": "the",
+    "start": 2.5228,
+    "end": 2.6315
+  },
+  {
+    "text": "sound",
+    "start": 2.6451,
+    "end": 2.9576
+  },
+  {
+    "text": "rrr",
+    "start": 2.9712,
+    "end": 3.6777
+  },
+  {
+    "text": "Rabbits",
+    "start": 4.0717,
+    "end": 4.588
+  },
+  {
+    "text": "hop",
+    "start": 4.6016,
+    "end": 4.982
+  }
+]

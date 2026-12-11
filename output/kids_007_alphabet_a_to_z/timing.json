@@ -1,3047 +1,3482 @@
 [
   {
     "text": "Hello",
-    "start": 0.0,
-    "end": 0.433,
+    "start": 0.1,
+    "end": 0.5212,
     "scene_id": 1,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "friends",
-    "start": 0.433,
-    "end": 1.039,
+    "start": 0.5484,
+    "end": 1.1055,
     "scene_id": 1,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Today",
-    "start": 1.039,
-    "end": 1.471,
+    "start": 1.5038,
+    "end": 1.9114,
     "scene_id": 1,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "we",
-    "start": 1.471,
-    "end": 1.645,
+    "start": 1.925,
+    "end": 2.088,
     "scene_id": 1,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "are",
-    "start": 1.645,
-    "end": 1.904,
+    "start": 2.1016,
+    "end": 2.2239,
     "scene_id": 1,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "going",
-    "start": 1.904,
-    "end": 2.337,
+    "start": 2.2375,
+    "end": 2.5636,
     "scene_id": 1,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "on",
-    "start": 2.337,
-    "end": 2.51,
+    "start": 2.5772,
+    "end": 2.6723,
     "scene_id": 1,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "an",
-    "start": 2.51,
-    "end": 2.683,
+    "start": 2.6859,
+    "end": 2.8082,
     "scene_id": 1,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "alphabet",
-    "start": 2.683,
-    "end": 3.376,
+    "start": 2.8218,
+    "end": 3.3245,
     "scene_id": 1,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "adventure",
-    "start": 3.376,
-    "end": 4.155,
+    "start": 3.338,
+    "end": 3.9766,
     "scene_id": 1,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "We",
-    "start": 4.155,
-    "end": 4.328,
+    "start": 4.3707,
+    "end": 4.5609,
     "scene_id": 1,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "will",
-    "start": 4.328,
-    "end": 4.674,
+    "start": 4.5745,
+    "end": 4.7103,
     "scene_id": 1,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "meet",
-    "start": 4.674,
-    "end": 5.02,
+    "start": 4.7239,
+    "end": 4.9141,
     "scene_id": 1,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "a",
-    "start": 5.02,
-    "end": 5.107,
+    "start": 4.9277,
+    "end": 4.982,
     "scene_id": 1,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "special",
-    "start": 5.107,
-    "end": 5.713,
+    "start": 4.9957,
+    "end": 5.4712,
     "scene_id": 1,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "object",
-    "start": 5.713,
-    "end": 6.232,
+    "start": 5.4848,
+    "end": 5.9467,
     "scene_id": 1,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 6.232,
-    "end": 6.491,
+    "start": 5.9603,
+    "end": 6.1505,
     "scene_id": 1,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "every",
-    "start": 6.491,
-    "end": 6.924,
+    "start": 6.1641,
+    "end": 6.4087,
     "scene_id": 1,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "letter",
-    "start": 6.924,
-    "end": 7.444,
+    "start": 6.4223,
+    "end": 6.8163,
     "scene_id": 1,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "from",
-    "start": 7.444,
-    "end": 7.79,
+    "start": 6.8435,
+    "end": 7.0337,
     "scene_id": 1,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "A",
-    "start": 7.79,
-    "end": 7.876,
+    "start": 7.1152,
+    "end": 7.1967,
     "scene_id": 1,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "to",
-    "start": 7.876,
-    "end": 8.049,
+    "start": 7.2103,
+    "end": 7.3462,
     "scene_id": 1,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Z",
-    "start": 8.049,
-    "end": 8.136,
+    "start": 7.3598,
+    "end": 7.7266,
     "scene_id": 1,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "A",
-    "start": 8.786,
-    "end": 8.9,
+    "start": 8.886,
+    "end": 9.0898,
     "scene_id": 2,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 8.9,
-    "end": 9.128,
+    "start": 9.1034,
+    "end": 9.28,
     "scene_id": 2,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 9.128,
-    "end": 9.47,
+    "start": 9.2936,
+    "end": 9.4974,
     "scene_id": 2,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "apple",
-    "start": 9.47,
-    "end": 10.04,
+    "start": 9.511,
+    "end": 9.973,
     "scene_id": 2,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Apple",
-    "start": 10.04,
-    "end": 10.61,
+    "start": 10.3713,
+    "end": 10.7517,
     "scene_id": 2,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 10.61,
-    "end": 11.294,
+    "start": 10.7653,
+    "end": 11.2273,
     "scene_id": 2,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 11.294,
-    "end": 11.75,
+    "start": 11.2409,
+    "end": 11.3632,
     "scene_id": 2,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 11.75,
-    "end": 12.092,
+    "start": 11.3767,
+    "end": 11.4855,
     "scene_id": 2,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 12.092,
-    "end": 12.662,
+    "start": 11.499,
+    "end": 11.8251,
     "scene_id": 2,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "aaaa",
-    "start": 12.662,
-    "end": 13.118,
+    "start": 11.8931,
+    "end": 12.8577,
     "scene_id": 2,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Can",
-    "start": 13.118,
-    "end": 13.46,
+    "start": 13.2517,
+    "end": 13.4827,
     "scene_id": 2,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "you",
-    "start": 13.46,
-    "end": 13.802,
+    "start": 13.4963,
+    "end": 13.6186,
     "scene_id": 2,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "say",
-    "start": 13.802,
-    "end": 14.144,
+    "start": 13.6322,
+    "end": 13.836,
     "scene_id": 2,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "apple",
-    "start": 14.144,
-    "end": 14.714,
+    "start": 13.8496,
+    "end": 14.3115,
     "scene_id": 2,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "B",
-    "start": 15.364,
-    "end": 15.467,
+    "start": 15.464,
+    "end": 15.6406,
     "scene_id": 3,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 15.467,
-    "end": 15.672,
+    "start": 15.6542,
+    "end": 15.8172,
     "scene_id": 3,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 15.672,
-    "end": 15.98,
+    "start": 15.8308,
+    "end": 15.9939,
     "scene_id": 3,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "ball",
-    "start": 15.98,
-    "end": 16.39,
+    "start": 16.0075,
+    "end": 16.4151,
     "scene_id": 3,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Ball",
-    "start": 16.39,
-    "end": 16.8,
+    "start": 16.8135,
+    "end": 17.1124,
     "scene_id": 3,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 16.8,
-    "end": 17.416,
+    "start": 17.126,
+    "end": 17.5743,
     "scene_id": 3,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 17.416,
-    "end": 17.826,
+    "start": 17.5879,
+    "end": 17.7102,
     "scene_id": 3,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 17.826,
-    "end": 18.134,
+    "start": 17.7238,
+    "end": 17.8189,
     "scene_id": 3,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 18.134,
-    "end": 18.647,
+    "start": 17.8325,
+    "end": 18.1585,
     "scene_id": 3,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "buh",
-    "start": 18.647,
-    "end": 18.955,
+    "start": 18.1722,
+    "end": 18.539,
     "scene_id": 3,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Bounce",
-    "start": 18.955,
-    "end": 19.57,
+    "start": 18.933,
+    "end": 19.3678,
     "scene_id": 3,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "bounce",
-    "start": 19.57,
-    "end": 20.186,
+    "start": 19.395,
+    "end": 19.7754,
     "scene_id": 3,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "ball",
-    "start": 20.186,
-    "end": 20.596,
+    "start": 19.8026,
+    "end": 20.1966,
     "scene_id": 3,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "C",
-    "start": 21.246,
-    "end": 21.368,
+    "start": 21.346,
+    "end": 21.6178,
     "scene_id": 4,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 21.368,
-    "end": 21.611,
+    "start": 21.6313,
+    "end": 21.7944,
     "scene_id": 4,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 21.611,
-    "end": 21.976,
+    "start": 21.808,
+    "end": 21.971,
     "scene_id": 4,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "cat",
-    "start": 21.976,
-    "end": 22.34,
+    "start": 21.9846,
+    "end": 22.4601,
     "scene_id": 4,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Cat",
-    "start": 22.34,
-    "end": 22.705,
+    "start": 22.8585,
+    "end": 23.1574,
     "scene_id": 4,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 22.705,
-    "end": 23.435,
+    "start": 23.171,
+    "end": 23.6194,
     "scene_id": 4,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 23.435,
-    "end": 23.921,
+    "start": 23.633,
+    "end": 23.7417,
     "scene_id": 4,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 23.921,
-    "end": 24.286,
+    "start": 23.7553,
+    "end": 23.864,
     "scene_id": 4,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 24.286,
-    "end": 24.894,
+    "start": 23.8775,
+    "end": 24.2308,
     "scene_id": 4,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "kuh",
-    "start": 24.894,
-    "end": 25.259,
+    "start": 24.2444,
+    "end": 24.6792,
     "scene_id": 4,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "A",
-    "start": 25.259,
-    "end": 25.38,
+    "start": 25.0732,
+    "end": 25.2634,
     "scene_id": 4,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "cat",
-    "start": 25.38,
-    "end": 25.745,
+    "start": 25.277,
+    "end": 25.5487,
     "scene_id": 4,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "says",
-    "start": 25.745,
-    "end": 26.232,
+    "start": 25.5623,
+    "end": 25.8069,
     "scene_id": 4,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "meow",
-    "start": 26.232,
-    "end": 26.718,
+    "start": 25.8205,
+    "end": 26.3232,
     "scene_id": 4,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "D",
-    "start": 27.368,
-    "end": 27.473,
+    "start": 27.468,
+    "end": 27.6582,
     "scene_id": 5,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 27.473,
-    "end": 27.682,
+    "start": 27.6718,
+    "end": 27.8212,
     "scene_id": 5,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 27.682,
-    "end": 27.997,
+    "start": 27.8348,
+    "end": 28.0115,
     "scene_id": 5,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "duck",
-    "start": 27.997,
-    "end": 28.416,
+    "start": 28.0251,
+    "end": 28.4327,
     "scene_id": 5,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Duck",
-    "start": 28.416,
-    "end": 28.835,
+    "start": 28.831,
+    "end": 29.1435,
     "scene_id": 5,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 28.835,
-    "end": 29.463,
+    "start": 29.1571,
+    "end": 29.5512,
     "scene_id": 5,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 29.463,
-    "end": 29.882,
+    "start": 29.5648,
+    "end": 29.6735,
     "scene_id": 5,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 29.882,
-    "end": 30.197,
+    "start": 29.687,
+    "end": 29.7957,
     "scene_id": 5,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 30.197,
-    "end": 30.721,
+    "start": 29.8093,
+    "end": 30.149,
     "scene_id": 5,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "duh",
-    "start": 30.721,
-    "end": 31.035,
+    "start": 30.1626,
+    "end": 30.5022,
     "scene_id": 5,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Ducks",
-    "start": 31.035,
-    "end": 31.559,
+    "start": 30.8962,
+    "end": 31.331,
     "scene_id": 5,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "love",
-    "start": 31.559,
-    "end": 31.978,
+    "start": 31.3446,
+    "end": 31.63,
     "scene_id": 5,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "to",
-    "start": 31.978,
-    "end": 32.187,
+    "start": 31.6435,
+    "end": 31.7794,
     "scene_id": 5,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "splash",
-    "start": 32.187,
-    "end": 32.816,
+    "start": 31.793,
+    "end": 32.418,
     "scene_id": 5,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "E",
-    "start": 33.466,
-    "end": 33.56,
+    "start": 33.566,
+    "end": 33.7834,
     "scene_id": 6,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 33.56,
-    "end": 33.747,
+    "start": 33.797,
+    "end": 33.9736,
     "scene_id": 6,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 33.747,
-    "end": 34.029,
+    "start": 33.9872,
+    "end": 34.191,
     "scene_id": 6,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "elephant",
-    "start": 34.029,
-    "end": 34.779,
+    "start": 34.2046,
+    "end": 34.8432,
     "scene_id": 6,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Elephant",
-    "start": 34.779,
-    "end": 35.529,
+    "start": 35.2415,
+    "end": 35.785,
     "scene_id": 6,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 35.529,
-    "end": 36.092,
+    "start": 35.7986,
+    "end": 36.2063,
     "scene_id": 6,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 36.092,
-    "end": 36.467,
+    "start": 36.2198,
+    "end": 36.3421,
     "scene_id": 6,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 36.467,
-    "end": 36.748,
+    "start": 36.3557,
+    "end": 36.4644,
     "scene_id": 6,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 36.748,
-    "end": 37.217,
+    "start": 36.478,
+    "end": 36.8312,
     "scene_id": 6,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "eh",
-    "start": 37.217,
-    "end": 37.405,
+    "start": 36.8584,
+    "end": 37.1165,
     "scene_id": 6,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Elephants",
-    "start": 37.405,
-    "end": 38.249,
+    "start": 37.5106,
+    "end": 38.0948,
     "scene_id": 6,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "have",
-    "start": 38.249,
-    "end": 38.624,
+    "start": 38.1084,
+    "end": 38.2986,
     "scene_id": 6,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "long",
-    "start": 38.624,
-    "end": 38.999,
+    "start": 38.3122,
+    "end": 38.584,
     "scene_id": 6,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "trunks",
-    "start": 38.999,
-    "end": 39.562,
+    "start": 38.5975,
+    "end": 39.1546,
     "scene_id": 6,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "F",
-    "start": 40.212,
-    "end": 40.324,
+    "start": 40.312,
+    "end": 40.5838,
     "scene_id": 7,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 40.324,
-    "end": 40.547,
+    "start": 40.5973,
+    "end": 40.7332,
     "scene_id": 7,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 40.547,
-    "end": 40.882,
+    "start": 40.7468,
+    "end": 40.8962,
     "scene_id": 7,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "fish",
-    "start": 40.882,
-    "end": 41.329,
+    "start": 40.9098,
+    "end": 41.399,
     "scene_id": 7,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Fish",
-    "start": 41.329,
-    "end": 41.776,
+    "start": 41.7973,
+    "end": 42.1234,
     "scene_id": 7,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 41.776,
-    "end": 42.446,
+    "start": 42.137,
+    "end": 42.599,
     "scene_id": 7,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 42.446,
-    "end": 42.893,
+    "start": 42.6125,
+    "end": 42.7348,
     "scene_id": 7,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 42.893,
-    "end": 43.228,
+    "start": 42.7484,
+    "end": 42.8571,
     "scene_id": 7,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 43.228,
-    "end": 43.787,
+    "start": 42.8707,
+    "end": 43.2104,
     "scene_id": 7,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "fff",
-    "start": 43.787,
-    "end": 44.122,
+    "start": 43.224,
+    "end": 44.0935,
     "scene_id": 7,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Fish",
-    "start": 44.122,
-    "end": 44.569,
+    "start": 44.4875,
+    "end": 44.8,
     "scene_id": 7,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "swim",
-    "start": 44.569,
-    "end": 45.015,
+    "start": 44.8136,
+    "end": 45.2077,
     "scene_id": 7,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "through",
-    "start": 45.015,
-    "end": 45.797,
+    "start": 45.2484,
+    "end": 45.4522,
     "scene_id": 7,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "water",
-    "start": 45.797,
-    "end": 46.356,
+    "start": 45.4658,
+    "end": 45.9413,
     "scene_id": 7,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "G",
-    "start": 47.006,
-    "end": 47.119,
+    "start": 47.106,
+    "end": 47.3506,
     "scene_id": 8,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 47.119,
-    "end": 47.345,
+    "start": 47.3642,
+    "end": 47.5272,
     "scene_id": 8,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 47.345,
-    "end": 47.684,
+    "start": 47.5408,
+    "end": 47.7038,
     "scene_id": 8,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "goat",
-    "start": 47.684,
-    "end": 48.136,
+    "start": 47.7174,
+    "end": 48.1386,
     "scene_id": 8,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Goat",
-    "start": 48.136,
-    "end": 48.588,
+    "start": 48.537,
+    "end": 48.7951,
     "scene_id": 8,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 48.588,
-    "end": 49.266,
+    "start": 48.8087,
+    "end": 49.2027,
     "scene_id": 8,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 49.266,
-    "end": 49.718,
+    "start": 49.2163,
+    "end": 49.3386,
     "scene_id": 8,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 49.718,
-    "end": 50.057,
+    "start": 49.3522,
+    "end": 49.4609,
     "scene_id": 8,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 50.057,
-    "end": 50.622,
+    "start": 49.4745,
+    "end": 49.787,
     "scene_id": 8,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "guh",
-    "start": 50.622,
-    "end": 50.961,
+    "start": 49.8006,
+    "end": 50.5615,
     "scene_id": 8,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Goats",
-    "start": 50.961,
-    "end": 51.526,
+    "start": 50.9555,
+    "end": 51.3223,
     "scene_id": 8,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "can",
-    "start": 51.526,
-    "end": 51.865,
+    "start": 51.3359,
+    "end": 51.5125,
     "scene_id": 8,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "climb",
-    "start": 51.865,
-    "end": 52.43,
+    "start": 51.5261,
+    "end": 52.0288,
     "scene_id": 8,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "H",
-    "start": 53.08,
-    "end": 53.184,
+    "start": 53.18,
+    "end": 53.4925,
     "scene_id": 9,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 53.184,
-    "end": 53.392,
+    "start": 53.5061,
+    "end": 53.6555,
     "scene_id": 9,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 53.392,
-    "end": 53.703,
+    "start": 53.6691,
+    "end": 53.8322,
     "scene_id": 9,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "hat",
-    "start": 53.703,
-    "end": 54.015,
+    "start": 53.8458,
+    "end": 54.2534,
     "scene_id": 9,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Hat",
-    "start": 54.015,
-    "end": 54.326,
+    "start": 54.6517,
+    "end": 54.9235,
     "scene_id": 9,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 54.326,
-    "end": 54.949,
+    "start": 54.9371,
+    "end": 55.3447,
     "scene_id": 9,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 54.949,
-    "end": 55.365,
+    "start": 55.3582,
+    "end": 55.4805,
     "scene_id": 9,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 55.365,
-    "end": 55.676,
+    "start": 55.4941,
+    "end": 55.5893,
     "scene_id": 9,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 55.676,
-    "end": 56.195,
+    "start": 55.6028,
+    "end": 55.9153,
     "scene_id": 9,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "huh",
-    "start": 56.195,
-    "end": 56.507,
+    "start": 55.9289,
+    "end": 56.2957,
     "scene_id": 9,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "We",
-    "start": 56.507,
-    "end": 56.715,
+    "start": 56.6898,
+    "end": 56.88,
     "scene_id": 9,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "wear",
-    "start": 56.715,
-    "end": 57.13,
+    "start": 56.8936,
+    "end": 57.1245,
     "scene_id": 9,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "a",
-    "start": 57.13,
-    "end": 57.234,
+    "start": 57.1382,
+    "end": 57.1789,
     "scene_id": 9,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "hat",
-    "start": 57.234,
-    "end": 57.545,
+    "start": 57.1925,
+    "end": 57.4235,
     "scene_id": 9,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "on",
-    "start": 57.545,
-    "end": 57.753,
+    "start": 57.4371,
+    "end": 57.573,
     "scene_id": 9,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "our",
-    "start": 57.753,
-    "end": 58.065,
+    "start": 57.5865,
+    "end": 57.6952,
     "scene_id": 9,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "head",
-    "start": 58.065,
-    "end": 58.48,
+    "start": 57.7088,
+    "end": 58.0756,
     "scene_id": 9,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "I",
-    "start": 59.13,
-    "end": 59.232,
+    "start": 59.23,
+    "end": 59.4338,
     "scene_id": 10,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 59.232,
-    "end": 59.436,
+    "start": 59.4474,
+    "end": 59.5968,
     "scene_id": 10,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 59.436,
-    "end": 59.741,
+    "start": 59.6104,
+    "end": 59.8006,
     "scene_id": 10,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "ice",
-    "start": 59.741,
-    "end": 60.047,
+    "start": 59.8143,
+    "end": 60.0588,
     "scene_id": 10,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "cream",
-    "start": 60.047,
-    "end": 60.556,
+    "start": 60.0724,
+    "end": 60.4936,
     "scene_id": 10,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Ice",
-    "start": 60.556,
-    "end": 60.862,
+    "start": 60.892,
+    "end": 61.1773,
     "scene_id": 10,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "cream",
-    "start": 60.862,
-    "end": 61.372,
+    "start": 61.1909,
+    "end": 61.4626,
     "scene_id": 10,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 61.372,
-    "end": 61.983,
+    "start": 61.4762,
+    "end": 61.8702,
     "scene_id": 10,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 61.983,
-    "end": 62.39,
+    "start": 61.8838,
+    "end": 62.0061,
     "scene_id": 10,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 62.39,
-    "end": 62.696,
+    "start": 62.0197,
+    "end": 62.1284,
     "scene_id": 10,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 62.696,
-    "end": 63.205,
+    "start": 62.142,
+    "end": 62.4545,
     "scene_id": 10,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "eye",
-    "start": 63.205,
-    "end": 63.511,
+    "start": 62.468,
+    "end": 62.7805,
     "scene_id": 10,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "A",
-    "start": 63.511,
-    "end": 63.613,
+    "start": 63.1746,
+    "end": 63.3648,
     "scene_id": 10,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "cool",
-    "start": 63.613,
-    "end": 64.021,
+    "start": 63.3784,
+    "end": 63.6501,
     "scene_id": 10,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "treat",
-    "start": 64.021,
-    "end": 64.53,
+    "start": 63.6637,
+    "end": 64.1257,
     "scene_id": 10,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "J",
-    "start": 65.18,
-    "end": 65.281,
+    "start": 65.28,
+    "end": 65.5518,
     "scene_id": 11,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 65.281,
-    "end": 65.482,
+    "start": 65.5653,
+    "end": 65.7148,
     "scene_id": 11,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 65.482,
-    "end": 65.784,
+    "start": 65.7284,
+    "end": 65.8914,
     "scene_id": 11,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "jellyfish",
-    "start": 65.784,
-    "end": 66.691,
+    "start": 65.905,
+    "end": 66.7338,
     "scene_id": 11,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Jellyfish",
-    "start": 66.691,
-    "end": 67.597,
+    "start": 67.1322,
+    "end": 67.8251,
     "scene_id": 11,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 67.597,
-    "end": 68.202,
+    "start": 67.8387,
+    "end": 68.2599,
     "scene_id": 11,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 68.202,
-    "end": 68.605,
+    "start": 68.2735,
+    "end": 68.4093,
     "scene_id": 11,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 68.605,
-    "end": 68.907,
+    "start": 68.4229,
+    "end": 68.5316,
     "scene_id": 11,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 68.907,
-    "end": 69.41,
+    "start": 68.5452,
+    "end": 68.8577,
     "scene_id": 11,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "juh",
-    "start": 69.41,
-    "end": 69.712,
+    "start": 68.8713,
+    "end": 69.2245,
     "scene_id": 11,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "It",
-    "start": 69.712,
-    "end": 69.914,
+    "start": 69.6186,
+    "end": 69.8224,
     "scene_id": 11,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "floats",
-    "start": 69.914,
-    "end": 70.518,
+    "start": 69.836,
+    "end": 70.2707,
     "scene_id": 11,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "in",
-    "start": 70.518,
-    "end": 70.72,
+    "start": 70.2843,
+    "end": 70.3659,
     "scene_id": 11,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 70.72,
-    "end": 71.022,
+    "start": 70.3795,
+    "end": 70.4746,
     "scene_id": 11,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sea",
-    "start": 71.022,
-    "end": 71.324,
+    "start": 70.4882,
+    "end": 70.923,
     "scene_id": 11,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "K",
-    "start": 71.974,
-    "end": 72.077,
+    "start": 72.074,
+    "end": 72.3186,
     "scene_id": 12,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 72.077,
-    "end": 72.283,
+    "start": 72.3322,
+    "end": 72.4952,
     "scene_id": 12,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 72.283,
-    "end": 72.592,
+    "start": 72.5088,
+    "end": 72.6582,
     "scene_id": 12,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "kite",
-    "start": 72.592,
-    "end": 73.004,
+    "start": 72.6718,
+    "end": 73.1338,
     "scene_id": 12,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Kite",
-    "start": 73.004,
-    "end": 73.416,
+    "start": 73.5322,
+    "end": 73.8447,
     "scene_id": 12,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 73.416,
-    "end": 74.034,
+    "start": 73.8582,
+    "end": 74.2659,
     "scene_id": 12,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 74.034,
-    "end": 74.446,
+    "start": 74.2794,
+    "end": 74.3881,
     "scene_id": 12,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 74.446,
-    "end": 74.755,
+    "start": 74.4017,
+    "end": 74.5104,
     "scene_id": 12,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 74.755,
-    "end": 75.269,
+    "start": 74.524,
+    "end": 74.8772,
     "scene_id": 12,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "kuh",
-    "start": 75.269,
-    "end": 75.578,
+    "start": 74.8908,
+    "end": 75.312,
     "scene_id": 12,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "A",
-    "start": 75.578,
-    "end": 75.681,
+    "start": 75.7061,
+    "end": 75.8827,
     "scene_id": 12,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "kite",
-    "start": 75.681,
-    "end": 76.093,
+    "start": 75.8963,
+    "end": 76.1545,
     "scene_id": 12,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "dances",
-    "start": 76.093,
-    "end": 76.711,
+    "start": 76.168,
+    "end": 76.6164,
     "scene_id": 12,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "in",
-    "start": 76.711,
-    "end": 76.917,
+    "start": 76.63,
+    "end": 76.7115,
     "scene_id": 12,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 76.917,
-    "end": 77.226,
+    "start": 76.7251,
+    "end": 76.8066,
     "scene_id": 12,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "wind",
-    "start": 77.226,
-    "end": 77.638,
+    "start": 76.8202,
+    "end": 77.2414,
     "scene_id": 12,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "L",
-    "start": 78.288,
-    "end": 78.407,
+    "start": 78.388,
+    "end": 78.6462,
     "scene_id": 13,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 78.407,
-    "end": 78.645,
+    "start": 78.6598,
+    "end": 78.8092,
     "scene_id": 13,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 78.645,
-    "end": 79.003,
+    "start": 78.8228,
+    "end": 78.9722,
     "scene_id": 13,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "lion",
-    "start": 79.003,
-    "end": 79.479,
+    "start": 78.9858,
+    "end": 79.4478,
     "scene_id": 13,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Lion",
-    "start": 79.479,
-    "end": 79.956,
+    "start": 79.8462,
+    "end": 80.2674,
     "scene_id": 13,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 79.956,
-    "end": 80.67,
+    "start": 80.2809,
+    "end": 80.7293,
     "scene_id": 13,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 80.67,
-    "end": 81.147,
+    "start": 80.7429,
+    "end": 80.8787,
     "scene_id": 13,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 81.147,
-    "end": 81.504,
+    "start": 80.8923,
+    "end": 81.001,
     "scene_id": 13,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 81.504,
-    "end": 82.1,
+    "start": 81.0146,
+    "end": 81.3543,
     "scene_id": 13,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "lll",
-    "start": 82.1,
-    "end": 82.457,
+    "start": 81.3679,
+    "end": 82.088,
     "scene_id": 13,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "A",
-    "start": 82.457,
-    "end": 82.576,
+    "start": 82.482,
+    "end": 82.6587,
     "scene_id": 13,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "lion",
-    "start": 82.576,
-    "end": 83.052,
+    "start": 82.6722,
+    "end": 83.0255,
     "scene_id": 13,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "has",
-    "start": 83.052,
-    "end": 83.41,
+    "start": 83.0391,
+    "end": 83.27,
     "scene_id": 13,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "a",
-    "start": 83.41,
-    "end": 83.529,
+    "start": 83.2837,
+    "end": 83.3652,
     "scene_id": 13,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "fluffy",
-    "start": 83.529,
-    "end": 84.244,
+    "start": 83.3787,
+    "end": 83.8543,
     "scene_id": 13,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "mane",
-    "start": 84.244,
-    "end": 84.72,
+    "start": 83.8679,
+    "end": 84.3162,
     "scene_id": 13,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "M",
-    "start": 85.37,
-    "end": 85.483,
+    "start": 85.47,
+    "end": 85.7146,
     "scene_id": 14,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 85.483,
-    "end": 85.708,
+    "start": 85.7282,
+    "end": 85.864,
     "scene_id": 14,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 85.708,
-    "end": 86.046,
+    "start": 85.8776,
+    "end": 86.0271,
     "scene_id": 14,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "moon",
-    "start": 86.046,
-    "end": 86.497,
+    "start": 86.0407,
+    "end": 86.4755,
     "scene_id": 14,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Moon",
-    "start": 86.497,
-    "end": 86.947,
+    "start": 86.8738,
+    "end": 87.1863,
     "scene_id": 14,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 86.947,
-    "end": 87.623,
+    "start": 87.1999,
+    "end": 87.6211,
     "scene_id": 14,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 87.623,
-    "end": 88.074,
+    "start": 87.6347,
+    "end": 87.757,
     "scene_id": 14,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 88.074,
-    "end": 88.412,
+    "start": 87.7705,
+    "end": 87.8657,
     "scene_id": 14,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 88.412,
-    "end": 88.975,
+    "start": 87.8793,
+    "end": 88.2189,
     "scene_id": 14,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "mmm",
-    "start": 88.975,
-    "end": 89.313,
+    "start": 88.2325,
+    "end": 88.9254,
     "scene_id": 14,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "We",
-    "start": 89.313,
-    "end": 89.538,
+    "start": 89.3195,
+    "end": 89.5368,
     "scene_id": 14,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "see",
-    "start": 89.538,
-    "end": 89.876,
+    "start": 89.5504,
+    "end": 89.7814,
     "scene_id": 14,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "it",
-    "start": 89.876,
-    "end": 90.101,
+    "start": 89.795,
+    "end": 89.9037,
     "scene_id": 14,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "at",
-    "start": 90.101,
-    "end": 90.327,
+    "start": 89.9173,
+    "end": 90.0124,
     "scene_id": 14,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "night",
-    "start": 90.327,
-    "end": 90.89,
+    "start": 90.026,
+    "end": 90.4879,
     "scene_id": 14,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "N",
-    "start": 91.54,
-    "end": 91.658,
+    "start": 91.64,
+    "end": 91.871,
     "scene_id": 15,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 91.658,
-    "end": 91.894,
+    "start": 91.8846,
+    "end": 92.034,
     "scene_id": 15,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 91.894,
-    "end": 92.248,
+    "start": 92.0476,
+    "end": 92.1971,
     "scene_id": 15,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "nest",
-    "start": 92.248,
-    "end": 92.72,
+    "start": 92.2107,
+    "end": 92.727,
     "scene_id": 15,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Nest",
-    "start": 92.72,
-    "end": 93.193,
+    "start": 93.1253,
+    "end": 93.5194,
     "scene_id": 15,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 93.193,
-    "end": 93.901,
+    "start": 93.5329,
+    "end": 93.9813,
     "scene_id": 15,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 93.901,
-    "end": 94.373,
+    "start": 93.9949,
+    "end": 94.1307,
     "scene_id": 15,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 94.373,
-    "end": 94.727,
+    "start": 94.1443,
+    "end": 94.253,
     "scene_id": 15,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 94.727,
-    "end": 95.317,
+    "start": 94.2666,
+    "end": 94.6063,
     "scene_id": 15,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "nnn",
-    "start": 95.317,
-    "end": 95.671,
+    "start": 94.6199,
+    "end": 95.2313,
     "scene_id": 15,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Birds",
-    "start": 95.671,
-    "end": 96.262,
+    "start": 95.6253,
+    "end": 96.0601,
     "scene_id": 15,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "make",
-    "start": 96.262,
-    "end": 96.734,
+    "start": 96.0737,
+    "end": 96.3047,
     "scene_id": 15,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "nests",
-    "start": 96.734,
-    "end": 97.324,
+    "start": 96.3182,
+    "end": 96.9297,
     "scene_id": 15,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "O",
-    "start": 97.974,
-    "end": 98.079,
+    "start": 98.074,
+    "end": 98.3322,
     "scene_id": 16,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 98.079,
-    "end": 98.289,
+    "start": 98.3458,
+    "end": 98.4952,
     "scene_id": 16,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 98.289,
-    "end": 98.604,
+    "start": 98.5088,
+    "end": 98.699,
     "scene_id": 16,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "orange",
-    "start": 98.604,
-    "end": 99.235,
+    "start": 98.7126,
+    "end": 99.2425,
     "scene_id": 16,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Orange",
-    "start": 99.235,
-    "end": 99.865,
+    "start": 99.6408,
+    "end": 100.062,
     "scene_id": 16,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 99.865,
-    "end": 100.495,
+    "start": 100.0756,
+    "end": 100.5104,
     "scene_id": 16,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 100.495,
-    "end": 100.916,
+    "start": 100.524,
+    "end": 100.6463,
     "scene_id": 16,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 100.916,
-    "end": 101.231,
+    "start": 100.6599,
+    "end": 100.7686,
     "scene_id": 16,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 101.231,
-    "end": 101.756,
+    "start": 100.7822,
+    "end": 101.1218,
     "scene_id": 16,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "oh",
-    "start": 101.756,
-    "end": 101.966,
+    "start": 101.1897,
+    "end": 101.4615,
     "scene_id": 16,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "It",
-    "start": 101.966,
-    "end": 102.176,
+    "start": 101.8555,
+    "end": 102.0457,
     "scene_id": 16,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 102.176,
-    "end": 102.386,
+    "start": 102.0593,
+    "end": 102.168,
     "scene_id": 16,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "a",
-    "start": 102.386,
-    "end": 102.491,
+    "start": 102.1816,
+    "end": 102.2632,
     "scene_id": 16,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "juicy",
-    "start": 102.491,
-    "end": 103.017,
+    "start": 102.2767,
+    "end": 102.6435,
     "scene_id": 16,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "fruit",
-    "start": 103.017,
-    "end": 103.542,
+    "start": 102.6572,
+    "end": 103.1327,
     "scene_id": 16,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "P",
-    "start": 104.192,
-    "end": 104.29,
+    "start": 104.292,
+    "end": 104.523,
     "scene_id": 17,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 104.29,
-    "end": 104.487,
+    "start": 104.5366,
+    "end": 104.686,
     "scene_id": 17,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 104.487,
-    "end": 104.782,
+    "start": 104.6996,
+    "end": 104.8491,
     "scene_id": 17,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "penguin",
-    "start": 104.782,
-    "end": 105.47,
+    "start": 104.8627,
+    "end": 105.379,
     "scene_id": 17,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Penguin",
-    "start": 105.47,
-    "end": 106.158,
+    "start": 105.7773,
+    "end": 106.1985,
     "scene_id": 17,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 106.158,
-    "end": 106.748,
+    "start": 106.2121,
+    "end": 106.6333,
     "scene_id": 17,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 106.748,
-    "end": 107.142,
+    "start": 106.6469,
+    "end": 106.7692,
     "scene_id": 17,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 107.142,
-    "end": 107.437,
+    "start": 106.7827,
+    "end": 106.8915,
     "scene_id": 17,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 107.437,
-    "end": 107.928,
+    "start": 106.905,
+    "end": 107.2311,
     "scene_id": 17,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "puh",
-    "start": 107.928,
-    "end": 108.223,
+    "start": 107.2447,
+    "end": 107.6659,
     "scene_id": 17,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Penguins",
-    "start": 108.223,
-    "end": 109.01,
+    "start": 108.0599,
+    "end": 108.6034,
     "scene_id": 17,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "waddle",
-    "start": 109.01,
-    "end": 109.6,
+    "start": 108.617,
+    "end": 109.1061,
     "scene_id": 17,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "and",
-    "start": 109.6,
-    "end": 109.895,
+    "start": 109.1197,
+    "end": 109.3507,
     "scene_id": 17,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "swim",
-    "start": 109.895,
-    "end": 110.288,
+    "start": 109.3643,
+    "end": 109.8806,
     "scene_id": 17,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Q",
-    "start": 110.938,
-    "end": 111.053,
+    "start": 111.038,
+    "end": 111.3505,
     "scene_id": 18,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 111.053,
-    "end": 111.282,
+    "start": 111.3641,
+    "end": 111.5271,
     "scene_id": 18,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 111.282,
-    "end": 111.625,
+    "start": 111.5407,
+    "end": 111.7037,
     "scene_id": 18,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "queen",
-    "start": 111.625,
-    "end": 112.198,
+    "start": 111.7173,
+    "end": 112.1929,
     "scene_id": 18,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Queen",
-    "start": 112.198,
-    "end": 112.771,
+    "start": 112.5913,
+    "end": 112.9445,
     "scene_id": 18,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 112.771,
-    "end": 113.458,
+    "start": 112.9581,
+    "end": 113.3929,
     "scene_id": 18,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 113.458,
-    "end": 113.917,
+    "start": 113.4065,
+    "end": 113.5287,
     "scene_id": 18,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 113.917,
-    "end": 114.26,
+    "start": 113.5423,
+    "end": 113.651,
     "scene_id": 18,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 114.26,
-    "end": 114.833,
+    "start": 113.6646,
+    "end": 113.9907,
     "scene_id": 18,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "kw",
-    "start": 114.833,
-    "end": 115.062,
+    "start": 114.0043,
+    "end": 114.8059,
     "scene_id": 18,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "A",
-    "start": 115.062,
-    "end": 115.177,
+    "start": 115.2,
+    "end": 115.3766,
     "scene_id": 18,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "queen",
-    "start": 115.177,
-    "end": 115.75,
+    "start": 115.3902,
+    "end": 115.7162,
     "scene_id": 18,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "wears",
-    "start": 115.75,
-    "end": 116.323,
+    "start": 115.7298,
+    "end": 116.0287,
     "scene_id": 18,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "a",
-    "start": 116.323,
-    "end": 116.437,
+    "start": 116.0423,
+    "end": 116.1102,
     "scene_id": 18,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "crown",
-    "start": 116.437,
-    "end": 117.01,
+    "start": 116.1239,
+    "end": 116.613,
     "scene_id": 18,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "R",
-    "start": 117.66,
-    "end": 117.77,
+    "start": 117.76,
+    "end": 117.9638,
     "scene_id": 19,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 117.77,
-    "end": 117.991,
+    "start": 117.9774,
+    "end": 118.0997,
     "scene_id": 19,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 117.991,
-    "end": 118.321,
+    "start": 118.1132,
+    "end": 118.3035,
     "scene_id": 19,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "rabbit",
-    "start": 118.321,
-    "end": 118.982,
+    "start": 118.3171,
+    "end": 118.7655,
     "scene_id": 19,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Rabbit",
-    "start": 118.982,
-    "end": 119.644,
+    "start": 119.1638,
+    "end": 119.5986,
     "scene_id": 19,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 119.644,
-    "end": 120.305,
+    "start": 119.6122,
+    "end": 120.0334,
     "scene_id": 19,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 120.305,
-    "end": 120.746,
+    "start": 120.047,
+    "end": 120.1692,
     "scene_id": 19,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 120.746,
-    "end": 121.076,
+    "start": 120.1828,
+    "end": 120.2915,
     "scene_id": 19,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 121.076,
-    "end": 121.627,
+    "start": 120.3051,
+    "end": 120.6176,
     "scene_id": 19,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "rrr",
-    "start": 121.627,
-    "end": 121.958,
+    "start": 120.6312,
+    "end": 121.3377,
     "scene_id": 19,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Rabbits",
-    "start": 121.958,
-    "end": 122.729,
+    "start": 121.7317,
+    "end": 122.248,
     "scene_id": 19,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "hop",
-    "start": 122.729,
-    "end": 123.06,
+    "start": 122.2616,
+    "end": 122.642,
     "scene_id": 19,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "S",
-    "start": 123.71,
-    "end": 123.827,
+    "start": 123.81,
+    "end": 124.1089,
     "scene_id": 20,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 123.827,
-    "end": 124.06,
+    "start": 124.1225,
+    "end": 124.2584,
     "scene_id": 20,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 124.06,
-    "end": 124.41,
+    "start": 124.272,
+    "end": 124.435,
     "scene_id": 20,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sun",
-    "start": 124.41,
-    "end": 124.76,
+    "start": 124.4486,
+    "end": 124.8562,
     "scene_id": 20,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Sun",
-    "start": 124.76,
-    "end": 125.11,
+    "start": 125.2546,
+    "end": 125.5535,
     "scene_id": 20,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 125.11,
-    "end": 125.811,
+    "start": 125.5671,
+    "end": 126.0019,
     "scene_id": 20,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 125.811,
-    "end": 126.278,
+    "start": 126.0154,
+    "end": 126.1513,
     "scene_id": 20,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 126.278,
-    "end": 126.628,
+    "start": 126.1649,
+    "end": 126.2736,
     "scene_id": 20,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 126.628,
-    "end": 127.211,
+    "start": 126.2872,
+    "end": 126.6268,
     "scene_id": 20,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sss",
-    "start": 127.211,
-    "end": 127.561,
+    "start": 126.6404,
+    "end": 127.4828,
     "scene_id": 20,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "The",
-    "start": 127.561,
-    "end": 127.911,
+    "start": 127.8768,
+    "end": 128.0806,
     "scene_id": 20,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sun",
-    "start": 127.911,
-    "end": 128.262,
+    "start": 128.0942,
+    "end": 128.366,
     "scene_id": 20,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "gives",
-    "start": 128.262,
-    "end": 128.845,
+    "start": 128.3796,
+    "end": 128.6242,
     "scene_id": 20,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "us",
-    "start": 128.845,
-    "end": 129.078,
+    "start": 128.6377,
+    "end": 128.8007,
     "scene_id": 20,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "light",
-    "start": 129.078,
-    "end": 129.662,
+    "start": 128.8143,
+    "end": 129.2627,
     "scene_id": 20,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "T",
-    "start": 130.312,
-    "end": 130.411,
+    "start": 130.412,
+    "end": 130.6838,
     "scene_id": 21,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 130.411,
-    "end": 130.61,
+    "start": 130.6973,
+    "end": 130.8604,
     "scene_id": 21,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 130.61,
-    "end": 130.908,
+    "start": 130.874,
+    "end": 131.0098,
     "scene_id": 21,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "turtle",
-    "start": 130.908,
-    "end": 131.504,
+    "start": 131.0234,
+    "end": 131.5261,
     "scene_id": 21,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Turtle",
-    "start": 131.504,
-    "end": 132.101,
+    "start": 131.9245,
+    "end": 132.3593,
     "scene_id": 21,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 132.101,
-    "end": 132.697,
+    "start": 132.3729,
+    "end": 132.8077,
     "scene_id": 21,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 132.697,
-    "end": 133.094,
+    "start": 132.8213,
+    "end": 132.9435,
     "scene_id": 21,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 133.094,
-    "end": 133.392,
+    "start": 132.9571,
+    "end": 133.0658,
     "scene_id": 21,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 133.392,
-    "end": 133.889,
+    "start": 133.0794,
+    "end": 133.3919,
     "scene_id": 21,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "tuh",
-    "start": 133.889,
-    "end": 134.187,
+    "start": 133.4055,
+    "end": 133.7315,
     "scene_id": 21,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Turtles",
-    "start": 134.187,
-    "end": 134.883,
+    "start": 134.1256,
+    "end": 134.6555,
     "scene_id": 21,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "carry",
-    "start": 134.883,
-    "end": 135.38,
+    "start": 134.6691,
+    "end": 135.0223,
     "scene_id": 21,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "a",
-    "start": 135.38,
-    "end": 135.479,
+    "start": 135.0359,
+    "end": 135.0902,
     "scene_id": 21,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "shell",
-    "start": 135.479,
-    "end": 135.976,
+    "start": 135.1038,
+    "end": 135.5658,
     "scene_id": 21,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "U",
-    "start": 136.626,
-    "end": 136.727,
+    "start": 136.726,
+    "end": 136.9434,
     "scene_id": 22,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 136.727,
-    "end": 136.93,
+    "start": 136.957,
+    "end": 137.1064,
     "scene_id": 22,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 136.93,
-    "end": 137.234,
+    "start": 137.12,
+    "end": 137.2831,
     "scene_id": 22,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "umbrella",
-    "start": 137.234,
-    "end": 138.045,
+    "start": 137.2967,
+    "end": 137.8673,
     "scene_id": 22,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Umbrella",
-    "start": 138.045,
-    "end": 138.855,
+    "start": 138.2657,
+    "end": 138.8771,
     "scene_id": 22,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 138.855,
-    "end": 139.463,
+    "start": 138.8907,
+    "end": 139.2847,
     "scene_id": 22,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 139.463,
-    "end": 139.869,
+    "start": 139.2983,
+    "end": 139.407,
     "scene_id": 22,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 139.869,
-    "end": 140.173,
+    "start": 139.4206,
+    "end": 139.5293,
     "scene_id": 22,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 140.173,
-    "end": 140.679,
+    "start": 139.5428,
+    "end": 139.8825,
     "scene_id": 22,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "uh",
-    "start": 140.679,
-    "end": 140.882,
+    "start": 139.8961,
+    "end": 140.1407,
     "scene_id": 22,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "It",
-    "start": 140.882,
-    "end": 141.085,
+    "start": 140.5347,
+    "end": 140.7521,
     "scene_id": 22,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "keeps",
-    "start": 141.085,
-    "end": 141.591,
+    "start": 140.7657,
+    "end": 141.0646,
     "scene_id": 22,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "us",
-    "start": 141.591,
-    "end": 141.794,
+    "start": 141.0782,
+    "end": 141.214,
     "scene_id": 22,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "dry",
-    "start": 141.794,
-    "end": 142.098,
+    "start": 141.2276,
+    "end": 141.7032,
     "scene_id": 22,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "V",
-    "start": 142.748,
-    "end": 142.868,
+    "start": 142.848,
+    "end": 143.079,
     "scene_id": 23,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 142.868,
-    "end": 143.108,
+    "start": 143.0926,
+    "end": 143.242,
     "scene_id": 23,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 143.108,
-    "end": 143.468,
+    "start": 143.2556,
+    "end": 143.4458,
     "scene_id": 23,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "van",
-    "start": 143.468,
-    "end": 143.828,
+    "start": 143.4594,
+    "end": 143.9621,
     "scene_id": 23,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Van",
-    "start": 143.828,
-    "end": 144.188,
+    "start": 144.3605,
+    "end": 144.6594,
     "scene_id": 23,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 144.188,
-    "end": 144.908,
+    "start": 144.673,
+    "end": 145.0942,
     "scene_id": 23,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 144.908,
-    "end": 145.388,
+    "start": 145.1078,
+    "end": 145.2301,
     "scene_id": 23,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 145.388,
-    "end": 145.748,
+    "start": 145.2437,
+    "end": 145.3524,
     "scene_id": 23,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 145.748,
-    "end": 146.348,
+    "start": 145.3659,
+    "end": 145.6784,
     "scene_id": 23,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "vvv",
-    "start": 146.348,
-    "end": 146.708,
+    "start": 145.692,
+    "end": 146.4393,
     "scene_id": 23,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "A",
-    "start": 146.708,
-    "end": 146.828,
+    "start": 146.8333,
+    "end": 146.9828,
     "scene_id": 23,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "van",
-    "start": 146.828,
-    "end": 147.188,
+    "start": 146.9964,
+    "end": 147.3768,
     "scene_id": 23,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "can",
-    "start": 147.188,
-    "end": 147.548,
+    "start": 147.3904,
+    "end": 147.5806,
     "scene_id": 23,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "carry",
-    "start": 147.548,
-    "end": 148.148,
+    "start": 147.5942,
+    "end": 147.9203,
     "scene_id": 23,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "people",
-    "start": 148.148,
-    "end": 148.868,
+    "start": 147.9339,
+    "end": 148.4637,
     "scene_id": 23,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "W",
-    "start": 149.518,
-    "end": 149.617,
+    "start": 149.618,
+    "end": 150.1207,
     "scene_id": 24,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 149.617,
-    "end": 149.814,
+    "start": 150.1343,
+    "end": 150.2973,
     "scene_id": 24,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 149.814,
-    "end": 150.109,
+    "start": 150.3109,
+    "end": 150.4875,
     "scene_id": 24,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "whale",
-    "start": 150.109,
-    "end": 150.602,
+    "start": 150.5012,
+    "end": 150.9224,
     "scene_id": 24,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Whale",
-    "start": 150.602,
-    "end": 151.094,
+    "start": 151.3207,
+    "end": 151.6196,
     "scene_id": 24,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 151.094,
-    "end": 151.686,
+    "start": 151.6332,
+    "end": 152.0544,
     "scene_id": 24,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 151.686,
-    "end": 152.08,
+    "start": 152.068,
+    "end": 152.1903,
     "scene_id": 24,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 152.08,
-    "end": 152.375,
+    "start": 152.2039,
+    "end": 152.299,
     "scene_id": 24,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 152.375,
-    "end": 152.868,
+    "start": 152.3126,
+    "end": 152.6387,
     "scene_id": 24,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "wuh",
-    "start": 152.868,
-    "end": 153.163,
+    "start": 152.6523,
+    "end": 152.924,
     "scene_id": 24,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Whales",
-    "start": 153.163,
-    "end": 153.755,
+    "start": 153.318,
+    "end": 153.7392,
     "scene_id": 24,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "live",
-    "start": 153.755,
-    "end": 154.149,
+    "start": 153.7528,
+    "end": 153.9702,
     "scene_id": 24,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "in",
-    "start": 154.149,
-    "end": 154.346,
+    "start": 153.9837,
+    "end": 154.0517,
     "scene_id": 24,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 154.346,
-    "end": 154.641,
+    "start": 154.0653,
+    "end": 154.174,
     "scene_id": 24,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "ocean",
-    "start": 154.641,
-    "end": 155.134,
+    "start": 154.1876,
+    "end": 154.7175,
     "scene_id": 24,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "X",
-    "start": 155.784,
-    "end": 155.886,
+    "start": 155.884,
+    "end": 156.2508,
     "scene_id": 25,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 155.886,
-    "end": 156.09,
+    "start": 156.2644,
+    "end": 156.4139,
     "scene_id": 25,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 156.09,
-    "end": 156.395,
+    "start": 156.4275,
+    "end": 156.5769,
     "scene_id": 25,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "xylophone",
-    "start": 156.395,
-    "end": 157.313,
+    "start": 156.5905,
+    "end": 157.3786,
     "scene_id": 25,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Xylophone",
-    "start": 157.313,
-    "end": 158.23,
+    "start": 157.7769,
+    "end": 158.5242,
     "scene_id": 25,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 158.23,
-    "end": 158.841,
+    "start": 158.5378,
+    "end": 158.9726,
     "scene_id": 25,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 158.841,
-    "end": 159.249,
+    "start": 158.9862,
+    "end": 159.1085,
     "scene_id": 25,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 159.249,
-    "end": 159.555,
+    "start": 159.122,
+    "end": 159.2307,
     "scene_id": 25,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 159.555,
-    "end": 160.064,
+    "start": 159.2443,
+    "end": 159.5568,
     "scene_id": 25,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "zye",
-    "start": 160.064,
-    "end": 160.37,
+    "start": 159.5704,
+    "end": 159.9916,
     "scene_id": 25,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "It",
-    "start": 160.37,
-    "end": 160.574,
+    "start": 160.3856,
+    "end": 160.5758,
     "scene_id": 25,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "makes",
-    "start": 160.574,
-    "end": 161.083,
+    "start": 160.5894,
+    "end": 160.8883,
     "scene_id": 25,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "musical",
-    "start": 161.083,
-    "end": 161.797,
+    "start": 160.9019,
+    "end": 161.3775,
     "scene_id": 25,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sounds",
-    "start": 161.797,
-    "end": 162.408,
+    "start": 161.3911,
+    "end": 162.0025,
     "scene_id": 25,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Y",
-    "start": 163.058,
-    "end": 163.164,
+    "start": 163.158,
+    "end": 163.389,
     "scene_id": 26,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 163.164,
-    "end": 163.375,
+    "start": 163.4026,
+    "end": 163.5656,
     "scene_id": 26,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 163.375,
-    "end": 163.692,
+    "start": 163.5792,
+    "end": 163.7558,
     "scene_id": 26,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "yo-yo",
-    "start": 163.692,
-    "end": 164.221,
+    "start": 163.7694,
+    "end": 164.2721,
     "scene_id": 26,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Yo-yo",
-    "start": 164.221,
-    "end": 164.749,
+    "start": 164.6705,
+    "end": 165.1325,
     "scene_id": 26,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 164.749,
-    "end": 165.383,
+    "start": 165.146,
+    "end": 165.608,
     "scene_id": 26,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 165.383,
-    "end": 165.806,
+    "start": 165.6216,
+    "end": 165.7439,
     "scene_id": 26,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 165.806,
-    "end": 166.123,
+    "start": 165.7575,
+    "end": 165.8526,
     "scene_id": 26,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 166.123,
-    "end": 166.652,
+    "start": 165.8662,
+    "end": 166.1922,
     "scene_id": 26,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "yuh",
-    "start": 166.652,
-    "end": 166.969,
+    "start": 166.2058,
+    "end": 166.5047,
     "scene_id": 26,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Up",
-    "start": 166.969,
-    "end": 167.18,
+    "start": 166.8987,
+    "end": 167.1297,
     "scene_id": 26,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "and",
-    "start": 167.18,
-    "end": 167.497,
+    "start": 167.1433,
+    "end": 167.2385,
     "scene_id": 26,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "down",
-    "start": 167.497,
-    "end": 167.92,
+    "start": 167.252,
+    "end": 167.4966,
     "scene_id": 26,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "it",
-    "start": 167.92,
-    "end": 168.131,
+    "start": 167.5102,
+    "end": 167.6053,
     "scene_id": 26,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "goes",
-    "start": 168.131,
-    "end": 168.554,
+    "start": 167.6189,
+    "end": 168.1487,
     "scene_id": 26,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Z",
-    "start": 169.204,
-    "end": 169.32,
+    "start": 169.304,
+    "end": 169.6572,
     "scene_id": 27,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "is",
-    "start": 169.32,
-    "end": 169.551,
+    "start": 169.6708,
+    "end": 169.8339,
     "scene_id": 27,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "for",
-    "start": 169.551,
-    "end": 169.897,
+    "start": 169.8475,
+    "end": 170.0105,
     "scene_id": 27,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "zebra",
-    "start": 169.897,
-    "end": 170.475,
+    "start": 170.0241,
+    "end": 170.554,
     "scene_id": 27,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Zebra",
-    "start": 170.475,
-    "end": 171.053,
+    "start": 170.9524,
+    "end": 171.4143,
     "scene_id": 27,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "begins",
-    "start": 171.053,
-    "end": 171.746,
+    "start": 171.4279,
+    "end": 171.9035,
     "scene_id": 27,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 171.746,
-    "end": 172.208,
+    "start": 171.917,
+    "end": 172.0393,
     "scene_id": 27,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 172.208,
-    "end": 172.555,
+    "start": 172.0529,
+    "end": 172.1616,
     "scene_id": 27,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "sound",
-    "start": 172.555,
-    "end": 173.133,
+    "start": 172.1752,
+    "end": 172.5013,
     "scene_id": 27,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "zzz",
-    "start": 173.133,
-    "end": 173.48,
+    "start": 172.5149,
+    "end": 173.2893,
     "scene_id": 27,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Zebras",
-    "start": 173.48,
-    "end": 174.173,
+    "start": 173.6833,
+    "end": 174.2132,
     "scene_id": 27,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "have",
-    "start": 174.173,
-    "end": 174.635,
+    "start": 174.2268,
+    "end": 174.4306,
     "scene_id": 27,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "stripes",
-    "start": 174.635,
-    "end": 175.444,
+    "start": 174.4442,
+    "end": 175.042,
     "scene_id": 27,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "We",
-    "start": 176.094,
-    "end": 176.283,
+    "start": 176.194,
+    "end": 176.3706,
     "scene_id": 28,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "have",
-    "start": 176.283,
-    "end": 176.661,
+    "start": 176.3842,
+    "end": 176.5744,
     "scene_id": 28,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "met",
-    "start": 176.661,
-    "end": 176.945,
+    "start": 176.588,
+    "end": 176.8734,
     "scene_id": 28,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "apples",
-    "start": 176.945,
-    "end": 177.512,
+    "start": 176.8869,
+    "end": 177.376,
     "scene_id": 28,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "balls",
-    "start": 177.512,
-    "end": 177.985,
+    "start": 177.4033,
+    "end": 177.838,
     "scene_id": 28,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "cats",
-    "start": 177.985,
-    "end": 178.363,
+    "start": 177.8652,
+    "end": 178.3136,
     "scene_id": 28,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "ducks",
-    "start": 178.363,
-    "end": 178.836,
+    "start": 178.4223,
+    "end": 178.8163,
     "scene_id": 28,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "and",
-    "start": 178.836,
-    "end": 179.119,
+    "start": 178.8299,
+    "end": 178.9929,
     "scene_id": 28,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "many",
-    "start": 179.119,
-    "end": 179.498,
+    "start": 179.0065,
+    "end": 179.2511,
     "scene_id": 28,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "more",
-    "start": 179.498,
-    "end": 179.876,
+    "start": 179.2647,
+    "end": 179.6859,
     "scene_id": 28,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Every",
-    "start": 179.876,
-    "end": 180.349,
+    "start": 180.0842,
+    "end": 180.4375,
     "scene_id": 28,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "word",
-    "start": 180.349,
-    "end": 180.727,
+    "start": 180.4511,
+    "end": 180.7636,
     "scene_id": 28,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "starts",
-    "start": 180.727,
-    "end": 181.294,
+    "start": 180.7772,
+    "end": 181.1984,
     "scene_id": 28,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 181.294,
-    "end": 181.672,
+    "start": 181.2119,
+    "end": 181.375,
     "scene_id": 28,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "a",
-    "start": 181.672,
-    "end": 181.767,
+    "start": 181.3886,
+    "end": 181.4429,
     "scene_id": 28,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "letter",
-    "start": 181.767,
-    "end": 182.334,
+    "start": 181.4565,
+    "end": 181.9185,
     "scene_id": 28,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "You",
-    "start": 182.984,
-    "end": 183.21,
+    "start": 183.084,
+    "end": 183.3014,
     "scene_id": 29,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "learned",
-    "start": 183.21,
-    "end": 183.738,
+    "start": 183.315,
+    "end": 183.5595,
     "scene_id": 29,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 183.738,
-    "end": 183.964,
+    "start": 183.5731,
+    "end": 183.6547,
     "scene_id": 29,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "alphabet",
-    "start": 183.964,
-    "end": 184.566,
+    "start": 183.6683,
+    "end": 184.2253,
     "scene_id": 29,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "from",
-    "start": 184.566,
-    "end": 184.868,
+    "start": 184.2389,
+    "end": 184.4155,
     "scene_id": 29,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "A",
-    "start": 184.868,
-    "end": 184.943,
+    "start": 184.497,
+    "end": 184.5922,
     "scene_id": 29,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "to",
-    "start": 184.943,
-    "end": 185.094,
+    "start": 184.6058,
+    "end": 184.728,
     "scene_id": 29,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Z",
-    "start": 185.094,
-    "end": 185.169,
+    "start": 184.7416,
+    "end": 185.1085,
     "scene_id": 29,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "Say",
-    "start": 185.169,
-    "end": 185.395,
+    "start": 185.6519,
+    "end": 185.8014,
     "scene_id": 29,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "the",
-    "start": 185.395,
-    "end": 185.621,
+    "start": 185.815,
+    "end": 185.9372,
     "scene_id": 29,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "letters",
-    "start": 185.621,
-    "end": 186.149,
+    "start": 185.9508,
+    "end": 186.2905,
     "scene_id": 29,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "again",
-    "start": 186.149,
-    "end": 186.526,
+    "start": 186.3041,
+    "end": 186.5759,
     "scene_id": 29,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "with",
-    "start": 186.526,
-    "end": 186.827,
+    "start": 186.5894,
+    "end": 186.7389,
     "scene_id": 29,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "a",
-    "start": 186.827,
-    "end": 186.902,
+    "start": 186.7525,
+    "end": 186.8068,
     "scene_id": 29,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "grown-up",
-    "start": 186.902,
-    "end": 187.505,
+    "start": 186.8204,
+    "end": 187.3911,
     "scene_id": 29,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "and",
-    "start": 187.505,
-    "end": 187.731,
+    "start": 187.5133,
+    "end": 187.6085,
     "scene_id": 29,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "have",
-    "start": 187.731,
-    "end": 188.033,
+    "start": 187.622,
+    "end": 187.8394,
     "scene_id": 29,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "fun",
-    "start": 188.033,
-    "end": 188.259,
+    "start": 187.853,
+    "end": 188.1112,
     "scene_id": 29,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "finding",
-    "start": 188.259,
-    "end": 188.786,
+    "start": 188.1247,
+    "end": 188.5188,
     "scene_id": 29,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "letters",
-    "start": 188.786,
-    "end": 189.314,
+    "start": 188.5324,
+    "end": 188.9128,
     "scene_id": 29,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "around",
-    "start": 189.314,
-    "end": 189.766,
+    "start": 188.9264,
+    "end": 189.266,
     "scene_id": 29,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   },
   {
     "text": "you",
-    "start": 189.766,
-    "end": 189.992,
+    "start": 189.2797,
+    "end": 189.5786,
     "scene_id": 29,
-    "dialogue_id": "dialogue_001"
+    "dialogue_id": "dialogue_001",
+    "timing_source": "edge_tts_word_boundary_v1"
   }
 ]

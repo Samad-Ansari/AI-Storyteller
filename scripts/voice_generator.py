@@ -2,6 +2,7 @@ import argparse
 import asyncio
 import json
 import re
+import shutil
 import sys
 from pathlib import Path
 from typing import Any
@@ -58,8 +59,17 @@ async def generate_dialogue_audio(
     overwrite: bool,
     retries: int,
 ) -> bool:
-    if output_path.exists() and output_path.stat().st_size > 0 and not overwrite:
-        print(f"  [REUSE] {output_path.name}")
+    """Generate dialogue MP3 and save Edge TTS word-boundary timestamps beside it."""
+    timing_path = output_path.with_suffix(".timing.json")
+
+    if (
+        output_path.exists()
+        and output_path.stat().st_size > 0
+        and timing_path.exists()
+        and timing_path.stat().st_size > 0
+        and not overwrite
+    ):
+        print(f"  [REUSE] {output_path.name} (audio + word timings)")
         return False
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
@@ -71,13 +81,55 @@ async def generate_dialogue_audio(
                 voice=profile["voice"],
                 rate=profile.get("rate", "+0%"),
                 pitch=profile.get("pitch", "+0Hz"),
+                boundary="WordBoundary",
             )
-            await communicate.save(str(output_path))
 
-            if not output_path.exists() or output_path.stat().st_size == 0:
-                raise RuntimeError("Audio file was not created.")
+            audio_parts = []
+            word_boundaries = []
 
-            print(f"  [OK] {output_path.name}")
+            async for chunk in communicate.stream():
+                chunk_type = chunk.get("type")
+
+                if chunk_type == "audio":
+                    audio_parts.append(chunk.get("data", b""))
+                elif chunk_type == "WordBoundary":
+                    try:
+                        offset_ticks = int(chunk["offset"])
+                        duration_ticks = int(chunk["duration"])
+                        word_text = str(chunk.get("text", "")).strip()
+                    except (KeyError, TypeError, ValueError):
+                        continue
+
+                    if word_text and duration_ticks > 0:
+                        # Edge TTS offsets/durations use 100-nanosecond ticks.
+                        word_boundaries.append({
+                            "text": word_text,
+                            "start": round(offset_ticks / 10_000_000, 4),
+                            "end": round((offset_ticks + duration_ticks) / 10_000_000, 4),
+                        })
+
+            if not audio_parts:
+                raise RuntimeError("Edge TTS returned no audio data.")
+            if not word_boundaries:
+                raise RuntimeError(
+                    "Edge TTS returned no WordBoundary events; refusing to create estimated timings."
+                )
+
+            temp_audio = output_path.with_suffix(".tmp.mp3")
+            with temp_audio.open("wb") as audio_file:
+                for part in audio_parts:
+                    audio_file.write(part)
+            temp_audio.replace(output_path)
+
+            temp_timing = timing_path.with_suffix(".tmp")
+            with temp_timing.open("w", encoding="utf-8") as timing_file:
+                json.dump(word_boundaries, timing_file, indent=2, ensure_ascii=False)
+            temp_timing.replace(timing_path)
+
+            print(
+                f"  [OK] {output_path.name} | "
+                f"{len(word_boundaries)} word boundaries"
+            )
             return True
 
         except Exception as error:
@@ -118,32 +170,53 @@ def combine_audio_files(
 
 def add_dialogue_word_timings(
     timings: list[dict],
-    dialogue_text: str,
-    dialogue_duration_ms: int,
+    dialogue_audio_path: Path,
     offset_ms: int,
     scene_id: int,
     dialogue_id: str,
 ) -> None:
-    words = WORD_PATTERN.findall(str(dialogue_text or ""))
-    if not words:
-        return
+    """Append actual Edge TTS word boundaries shifted onto the full-story timeline."""
+    timing_path = dialogue_audio_path.with_suffix(".timing.json")
+    if not timing_path.exists():
+        raise FileNotFoundError(
+            f"Missing word-boundary sidecar: {timing_path}. "
+            "Regenerate this dialogue audio with the updated voice generator."
+        )
 
-    weights = [max(1, len(word)) for word in words]
-    total_weight = sum(weights)
-    cursor = 0.0
+    with timing_path.open("r", encoding="utf-8") as file:
+        local_timings = json.load(file)
 
-    for word, weight in zip(words, weights):
-        start_ms = offset_ms + cursor
-        cursor += dialogue_duration_ms * weight / total_weight
-        end_ms = offset_ms + cursor
+    if not isinstance(local_timings, list) or not local_timings:
+        raise RuntimeError(f"No word boundaries found in {timing_path}")
+
+    offset_seconds = offset_ms / 1000.0
+    for item in local_timings:
+        word = str(item.get("text", "")).strip()
+        try:
+            local_start = float(item["start"])
+            local_end = float(item["end"])
+        except (KeyError, TypeError, ValueError):
+            continue
+
+        if not word or local_start < 0 or local_end <= local_start:
+            continue
 
         timings.append({
             "text": word,
-            "start": round(start_ms / 1000, 3),
-            "end": round(end_ms / 1000, 3),
+            "start": round(offset_seconds + local_start, 4),
+            "end": round(offset_seconds + local_end, 4),
             "scene_id": scene_id,
             "dialogue_id": dialogue_id,
+            "timing_source": "edge_tts_word_boundary_v1",
         })
+
+    if not any(
+        item.get("scene_id") == scene_id and item.get("dialogue_id") == dialogue_id
+        for item in timings
+    ):
+        raise RuntimeError(
+            f"No valid aligned words for scene {scene_id}, dialogue {dialogue_id}."
+        )
 
 
 async def run(args: argparse.Namespace) -> None:
@@ -156,169 +229,207 @@ async def run(args: argparse.Namespace) -> None:
 
     story = load_story(json_path)
 
-    if story.get("voiceover_generated", False) and not args.overwrite:
-        print(f"[SKIP] Voiceover already generated: {story.get('title', json_path.stem)}")
+    if (
+        story.get("voiceover_generated", False)
+        and story.get("timing_version") == "edge_tts_word_boundary_v1"
+        and not args.overwrite
+        and not args.realign
+    ):
+        print(f"[SKIP] Voiceover and aligned timings already generated: {story.get('title', json_path.stem)}")
         return
 
-    voice_profiles: dict[str, dict] = story.get("voice_profiles", {})
-    default_profile_id = next(iter(voice_profiles), None)
-    if not default_profile_id:
-        raise ValueError("No voice profiles defined in story JSON.")
+    if not shutil.which("ffmpeg"):
+        raise RuntimeError("FFmpeg is not installed or not available in PATH.")
 
-    video_slug = safe_name(story.get("video_id"), json_path.stem)
-    story_out_dir = OUTPUT_DIR / video_slug / "audio"
-    dialogues_dir = story_out_dir / "dialogues"
-    scenes_dir = story_out_dir / "scenes"
-    output_dir = OUTPUT_DIR / video_slug 
+    video_id = safe_name(story["video_id"], "story")
+    story_output = OUTPUT_DIR / video_id
+    dialogue_root = story_output / "audio" / "dialogue"
+    scene_root = story_output / "audio" / "scenes"
 
-    timings: list[dict] = []
-    scene_audio_files: list[Path] = []
-    cursor_ms = 0
+    story_output.mkdir(parents=True, exist_ok=True)
 
-    for scene in story.get("scenes", []):
-        scene_id = scene.get("scene_id", 0)
-        scene_tag = f"scene_{int(scene_id):03d}" if str(scene_id).isdigit() else safe_name(scene_id, "scene")
-        dialogue_files: list[Path] = []
+    final_output = story_output / "voiceover.mp3"
+    timing_path = story_output / "timing.json"
 
-        for idx, dialogue in enumerate(scene.get("dialogues", []), start=1):
+    story["voiceover_generated"] = False
+    save_story(json_path, story)
+
+    print(f"\nStory: {story.get('title', video_id)}")
+    print(f"Output: {story_output}")
+    print("-" * 50)
+
+    scene_audio_files = []
+    timings = []
+    global_offset_ms = 0
+    valid_scene_count = 0
+
+    for scene_position, scene in enumerate(story["scenes"], start=1):
+        scene_id = int(scene.get("scene_id", scene_position))
+        scene_name = f"scene_{scene_id:03d}"
+        dialogues = scene.get("dialogues", [])
+
+        if not dialogues:
+            print(f"[SKIP] {scene_name}: no dialogues")
+            continue
+
+        print(f"\nGenerating {scene_name}")
+        dialogue_files = []
+        valid_dialogues = []
+
+        for dialogue in dialogues:
+            dialogue_id = safe_name(dialogue.get("dialogue_id"), "dialogue")
             text = str(dialogue.get("text", "")).strip()
+
             if not text:
+                print(f"  [SKIP] {dialogue_id}: empty dialogue")
                 continue
 
-            profile_id = dialogue.get("voice_profile_id") or default_profile_id
-            profile = voice_profiles.get(profile_id)
-            if not profile:
-                raise KeyError(f"Voice profile '{profile_id}' not found in voice_profiles.")
+            profile_id = dialogue.get("voice_profile_id")
+            profile = story["voice_profiles"].get(profile_id)
 
-            dialogue_id = safe_name(dialogue.get("dialogue_id"), f"dialogue_{idx:03d}")
-            dialogue_path = dialogues_dir / f"{scene_tag}_{dialogue_id}.mp3"
+            if not profile:
+                raise ValueError(
+                    f"Voice profile '{profile_id}' not found "
+                    f"in {scene_name}/{dialogue_id}."
+                )
+
+            output_file = dialogue_root / scene_name / f"{dialogue_id}.mp3"
 
             await generate_dialogue_audio(
                 text=text,
                 profile=profile,
-                output_path=dialogue_path,
+                output_path=output_file,
                 overwrite=args.overwrite,
                 retries=args.retries,
             )
 
-            duration_ms = audio_duration_ms(dialogue_path)
+            duration_ms = audio_duration_ms(output_file)
+            dialogue_files.append(output_file)
+            valid_dialogues.append({
+                "id": dialogue_id,
+                "text": text,
+                "duration_ms": duration_ms,
+                "audio_path": output_file,
+            })
+
+        if not dialogue_files:
+            print(f"[SKIP] {scene_name}: no usable dialogue audio")
+            continue
+
+        # Rebuild scene audio from the dialogue clips so its pauses always
+        # match the timeline written below, even when dialogue MP3s are reused.
+        scene_output = scene_root / f"{scene_name}.mp3"
+        combine_audio_files(
+            input_files=dialogue_files,
+            output_file=scene_output,
+            pause_ms=args.dialogue_pause_ms,
+        )
+        scene_audio_files.append(scene_output)
+        valid_scene_count += 1
+
+        scene_offset_ms = global_offset_ms
+
+        for dialogue_index, item in enumerate(valid_dialogues):
             add_dialogue_word_timings(
                 timings=timings,
-                dialogue_text=text,
-                dialogue_duration_ms=duration_ms,
-                offset_ms=cursor_ms,
+                dialogue_audio_path=item["audio_path"],
+                offset_ms=global_offset_ms,
                 scene_id=scene_id,
-                dialogue_id=dialogue.get("dialogue_id", dialogue_id),
+                dialogue_id=item["id"],
             )
 
-            dialogue_files.append(dialogue_path)
-            cursor_ms += duration_ms + max(0, args.dialogue_pause_ms)
+            global_offset_ms += item["duration_ms"]
 
-        if dialogue_files:
-            scene_combined_path = scenes_dir / f"{scene_tag}.mp3"
-            combine_audio_files(
-                input_files=dialogue_files,
-                output_file=scene_combined_path,
-                pause_ms=args.dialogue_pause_ms,
+            if dialogue_index < len(valid_dialogues) - 1:
+                global_offset_ms += args.dialogue_pause_ms
+
+        scene_duration_ms = audio_duration_ms(scene_output)
+        expected_scene_duration = global_offset_ms - scene_offset_ms
+
+        if abs(scene_duration_ms - expected_scene_duration) > 100:
+            raise RuntimeError(
+                f"{scene_name} timeline mismatch: audio={scene_duration_ms}ms, "
+                f"timeline={expected_scene_duration}ms."
             )
-            scene_audio_files.append(scene_combined_path)
 
-            if args.dialogue_pause_ms > 0:
-                cursor_ms -= args.dialogue_pause_ms
-            cursor_ms += max(0, args.scene_pause_ms)
+        # Add the same inter-scene silence used when combining scene MP3s.
+        if scene_position < len(story["scenes"]):
+            later_scenes = story["scenes"][scene_position:]
+            if any(scene_item.get("dialogues") for scene_item in later_scenes):
+                global_offset_ms += args.scene_pause_ms
 
     if not scene_audio_files:
-        raise RuntimeError("No dialogue audio was generated; check scene dialogues.")
+        raise RuntimeError("No scene audio was generated. Check your JSON dialogues.")
 
-    full_audio_path = OUTPUT_DIR / video_slug / "voiceover.mp3"
+    # Rebuild the final voiceover from the scene files. This guarantees that
+    # timing.json and voiceover.mp3 use the same scene-pause configuration.
     combine_audio_files(
         input_files=scene_audio_files,
-        output_file=full_audio_path,
+        output_file=final_output,
         pause_ms=args.scene_pause_ms,
     )
 
-    timing_path = output_dir / "timing.json"
+    if not final_output.exists() or final_output.stat().st_size == 0:
+        raise RuntimeError("Final voiceover MP3 was not created.")
+
+    actual_duration_ms = audio_duration_ms(final_output)
+    if abs(actual_duration_ms - global_offset_ms) > 150:
+        raise RuntimeError(
+            f"Final timing mismatch: voiceover={actual_duration_ms}ms, "
+            f"timeline={global_offset_ms}ms."
+        )
+
     save_timing(timing_path, timings)
-    print(f"[OK] Saved timings to {timing_path}")
+
+    if not timings:
+        raise RuntimeError("No word timings were generated.")
 
     story["voiceover_generated"] = True
+    story["timing_generated"] = True
+    story["timing_version"] = "edge_tts_word_boundary_v1"
+    story["captions_generated"] = False
+    story["video_generated"] = False
     save_story(json_path, story)
-    print(f"[OK] Updated voiceover_generated=true in {json_path.name}")
+
+    print("\n" + "=" * 50)
+    print("VOICEOVER GENERATION COMPLETE")
+    print(f"Final audio: {final_output}")
+    print(f"Timing file: {timing_path}")
+    print(f"Word timing entries: {len(timings)}")
+    print(f"Audio duration: {actual_duration_ms / 1000:.2f}s")
+    print("JSON flags updated: voiceover_generated = true, timing_generated = true")
+    print("Word timings: captured from Edge TTS WordBoundary events (not estimated).")
+    print("=" * 50)
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Generate story voiceovers and word timings."
+        description="Generate story voiceover audio and accurate Edge TTS word-boundary timings."
     )
-    group = parser.add_mutually_exclusive_group()
-    group.add_argument("--input", help="Process a specific story JSON.")
-    group.add_argument(
-        "--auto",
-        action="store_true",
-        help="Automatically find and process pending stories.",
+    parser.add_argument(
+        "--input",
+        default="data/kids_001_leo_magical_star.json",
+        help="Story JSON file.",
     )
-    parser.add_argument("--max-stories", type=int, default=1)
     parser.add_argument("--dialogue-pause-ms", type=int, default=350)
     parser.add_argument("--scene-pause-ms", type=int, default=650)
     parser.add_argument("--retries", type=int, default=3)
     parser.add_argument(
         "--overwrite",
         action="store_true",
-        help="Regenerate existing dialogue audio files.",
+        help="Regenerate existing dialogue audio files and word-boundary timings.",
     )
-    args = parser.parse_args()
-
-    if args.max_stories < 1:
-        parser.error("--max-stories must be at least 1.")
-
-    if not args.auto and not args.input:
-        parser.error("Provide --input or use --auto.")
-
-    return args
-
-
-def find_pending_stories() -> list[Path]:
-    pending: list[Path] = []
-
-    for file in sorted(DATA_DIR.glob("kids_*.json")):
-        story = load_story(file)
-
-        if story.get("voiceover_generated", False):
-            print(f"[SKIP] Already generated: {file.name}")
-            continue
-
-        pending.append(file)
-
-    return pending
-
-
-async def main() -> None:
-    args = parse_args()
-
-    if args.auto:
-        pending = find_pending_stories()[:args.max_stories]
-
-        if not pending:
-            print("[INFO] No pending stories found.")
-            return
-
-        print(f"Found {len(pending)} pending story/stories (processing up to {args.max_stories}).")
-
-        for file in pending:
-            print("\n" + "=" * 50)
-            print(f"Processing: {file.name}")
-            print("=" * 50)
-
-            args.input = str(file)
-            await run(args)
-
-    else:
-        await run(args)
+    parser.add_argument(
+        "--realign",
+        action="store_true",
+        help="Rebuild the full voiceover and word timings from cached dialogue audio; missing boundary sidecars are regenerated.",
+    )
+    return parser.parse_args()
 
 
 if __name__ == "__main__":
     try:
-        asyncio.run(main())
+        asyncio.run(run(parse_args()))
     except KeyboardInterrupt:
         print("\nInterrupted. Existing audio files have been kept.")
         raise SystemExit(130)

@@ -1,0 +1,117 @@
+[
+  {
+    "text": "Hello",
+    "start": 0.1,
+    "end": 0.5212
+  },
+  {
+    "text": "friends",
+    "start": 0.5484,
+    "end": 1.1055
+  },
+  {
+    "text": "Today",
+    "start": 1.5038,
+    "end": 1.9114
+  },
+  {
+    "text": "we",
+    "start": 1.925,
+    "end": 2.088
+  },
+  {
+    "text": "are",
+    "start": 2.1016,
+    "end": 2.2239
+  },
+  {
+    "text": "going",
+    "start": 2.2375,
+    "end": 2.5636
+  },
+  {
+    "text": "on",
+    "start": 2.5772,
+    "end": 2.6723
+  },
+  {
+    "text": "an",
+    "start": 2.6859,
+    "end": 2.8082
+  },
+  {
+    "text": "alphabet",
+    "start": 2.8218,
+    "end": 3.3245
+  },
+  {
+    "text": "adventure",
+    "start": 3.338,
+    "end": 3.9766
+  },
+  {
+    "text": "We",
+    "start": 4.3707,
+    "end": 4.5609
+  },
+  {
+    "text": "will",
+    "start": 4.5745,
+    "end": 4.7103
+  },
+  {
+    "text": "meet",
+    "start": 4.7239,
+    "end": 4.9141
+  },
+  {
+    "text": "a",
+    "start": 4.9277,
+    "end": 4.982
+  },
+  {
+    "text": "special",
+    "start": 4.9957,
+    "end": 5.4712
+  },
+  {
+    "text": "object",
+    "start": 5.4848,
+    "end": 5.9467
+  },
+  {
+    "text": "for",
+    "start": 5.9603,
+    "end": 6.1505
+  },
+  {
+    "text": "every",
+    "start": 6.1641,
+    "end": 6.4087
+  },
+  {
+    "text": "letter",
+    "start": 6.4223,
+    "end": 6.8163
+  },
+  {
+    "text": "from",
+    "start": 6.8435,
+    "end": 7.0337
+  },
+  {
+    "text": "A",
+    "start": 7.1152,
+    "end": 7.1967
+  },
+  {
+    "text": "to",
+    "start": 7.2103,
+    "end": 7.3462
+  },
+  {
+    "text": "Z",
+    "start": 7.3598,
+    "end": 7.7266
+  }
+]

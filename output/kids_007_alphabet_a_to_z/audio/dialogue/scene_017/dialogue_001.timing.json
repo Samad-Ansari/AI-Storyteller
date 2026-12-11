@@ -1,0 +1,72 @@
+[
+  {
+    "text": "P",
+    "start": 0.1,
+    "end": 0.331
+  },
+  {
+    "text": "is",
+    "start": 0.3446,
+    "end": 0.494
+  },
+  {
+    "text": "for",
+    "start": 0.5076,
+    "end": 0.6571
+  },
+  {
+    "text": "penguin",
+    "start": 0.6707,
+    "end": 1.187
+  },
+  {
+    "text": "Penguin",
+    "start": 1.5853,
+    "end": 2.0065
+  },
+  {
+    "text": "begins",
+    "start": 2.0201,
+    "end": 2.4413
+  },
+  {
+    "text": "with",
+    "start": 2.4549,
+    "end": 2.5772
+  },
+  {
+    "text": "the",
+    "start": 2.5907,
+    "end": 2.6995
+  },
+  {
+    "text": "sound",
+    "start": 2.713,
+    "end": 3.0391
+  },
+  {
+    "text": "puh",
+    "start": 3.0527,
+    "end": 3.4739
+  },
+  {
+    "text": "Penguins",
+    "start": 3.8679,
+    "end": 4.4114
+  },
+  {
+    "text": "waddle",
+    "start": 4.425,
+    "end": 4.9141
+  },
+  {
+    "text": "and",
+    "start": 4.9277,
+    "end": 5.1587
+  },
+  {
+    "text": "swim",
+    "start": 5.1723,
+    "end": 5.6886
+  }
+]

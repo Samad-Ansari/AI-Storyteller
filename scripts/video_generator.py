@@ -28,7 +28,7 @@ VIDEO_CRF = 23
 VIDEO_PRESET = "medium"
 MAX_VIDEOS_PER_RUN = 3
 
-OVERLAY_MARKER = "kids_word_by_word_min5_v6"
+OVERLAY_MARKER = "kids_audio_synced_edge_boundaries_v7"
 MUSIC_EXTENSIONS = {".mp3", ".wav", ".m4a", ".aac", ".ogg", ".flac"}
 
 
@@ -130,41 +130,66 @@ def get_scene_images(scenes, story_output):
 
 
 def get_scene_durations(scenes, timing_path, audio_duration):
-    timings = []
-    if timing_path.exists():
+    """Set each still-image duration from the first spoken word in each scene."""
+    if not timing_path.exists():
+        raise FileNotFoundError(f"Missing aligned timing file: {timing_path}")
+
+    timings = load_json(timing_path)
+    if not isinstance(timings, list) or not timings:
+        raise ValueError("timing.json is empty or invalid.")
+
+    if any(item.get("timing_source") != "edge_tts_word_boundary_v1" for item in timings if isinstance(item, dict)):
+        raise ValueError(
+            "timing.json contains old estimated timestamps. "
+            "Run voice_generator.py --realign for this story before video generation."
+        )
+
+    scene_first_word = {}
+    for item in timings:
+        if not isinstance(item, dict):
+            continue
+        if item.get("scene_id") is None:
+            continue
         try:
-            timings = load_json(timing_path)
-        except Exception as e:
-            print(f"[WARNING] Could not read timing.json: {e}")
+            start = float(item["start"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        key = str(item["scene_id"])
+        scene_first_word[key] = min(start, scene_first_word.get(key, start))
 
-    word_counts = [
-        len(re.findall(r"\b[\w’'-]+\b", str(scene.get("narration", ""))))
-        for scene in scenes
-    ]
-    total_words = sum(word_counts)
+    scene_starts = [0.0]
+    for scene in scenes[1:]:
+        scene_id = str(scene.get("scene_id"))
+        if scene_id not in scene_first_word:
+            raise ValueError(
+                f"Scene {scene_id} has no aligned dialogue timestamps. "
+                "Every rendered scene must contain at least one spoken dialogue."
+            )
+        scene_starts.append(scene_first_word[scene_id])
 
-    if not timings or not total_words:
-        raw = [audio_duration * c / max(total_words, 1) for c in word_counts]
-    else:
-        boundaries = [0.0]
-        cumulative = 0
-        for count in word_counts[:-1]:
-            cumulative += count
-            idx = min(max(round(cumulative / total_words * len(timings)), 0), len(timings) - 1)
-            try:
-                boundary = float(timings[idx]["start"])
-            except (KeyError, TypeError, ValueError):
-                boundary = audio_duration * cumulative / total_words
-            boundary = min(max(boundary, boundaries[-1] + 0.1), max(0.2, audio_duration - 0.1))
-            boundaries.append(boundary)
-        boundaries.append(audio_duration)
-        raw = [boundaries[i + 1] - boundaries[i] for i in range(len(scenes))]
+    if scenes:
+        first_id = str(scenes[0].get("scene_id"))
+        if first_id not in scene_first_word:
+            raise ValueError(f"First scene {first_id} has no aligned dialogue timestamps.")
 
-    # Ensure every scene has a positive duration so trim/xfade never see 0.000
-    min_dur = min(0.5, audio_duration / max(len(scenes) * 2, 1))
-    clamped = [max(min_dur, d) for d in raw]
-    total = sum(clamped)
-    return [d * audio_duration / total for d in clamped]
+    # Use the first scene's actual first word as the anchor, but preserve any
+    # initial silence from the beginning of the voiceover.
+    scene_starts[0] = 0.0
+    boundaries = scene_starts + [float(audio_duration)]
+
+    durations = []
+    for index in range(len(scenes)):
+        duration = boundaries[index + 1] - boundaries[index]
+        if duration <= 0.15:
+            raise ValueError(
+                f"Scene {scenes[index].get('scene_id')} has an invalid display duration: {duration:.3f}s."
+            )
+        durations.append(duration)
+
+    # The durations must cover the voiceover exactly; no proportional rescaling.
+    if abs(sum(durations) - audio_duration) > 0.05:
+        raise RuntimeError("Scene durations do not add up to the voiceover duration.")
+    return durations
 
 
 def hex_to_rgba(hex_str, alpha=255):
@@ -540,12 +565,11 @@ def build_video(
         prev = "[v0]"
         elapsed = 0.0
         for idx in range(1, count):
-            step_dur = max(0.1, durations[idx - 1])
+            elapsed += durations[idx - 1]
             out_lbl = f"[x{idx}]"
             filters.append(
                 f"{prev}[v{idx}]xfade=transition=fade:duration={TRANSITION}:offset={elapsed:.3f}{out_lbl}"
             )
-            elapsed += step_dur
             prev = out_lbl
         cur_label = prev
 
@@ -602,7 +626,11 @@ def prepare_captions(data, video_id, story_output):
         existing = load_json(caption_path)
         existing_captions = existing.get("captions", [])
 
-        if existing.get("style_name") not in CAPTION_STYLES or not existing_captions:
+        if (
+            existing.get("style_name") not in CAPTION_STYLES
+            or not existing_captions
+            or existing.get("timing_source") != "edge_tts_word_boundary_v1"
+        ):
             need_regen = True
         else:
             need_regen = any(
@@ -639,8 +667,17 @@ def process_story(json_path):
     video_id = data.get("video_id", json_path.stem)
     title = data.get("title", video_id)
 
-    if bool(data.get("video_generated")):
-        print(f"[SKIP] {video_id}: Marked as video_generated in JSON.")
+    story_output = OUTPUT_DIR / video_id
+    final_existing = story_output / "final_video.mp4"
+    marker_existing = story_output / ".caption_overlay_version"
+    if (
+        bool(data.get("video_generated"))
+        and final_existing.exists()
+        and final_existing.stat().st_size > 0
+        and marker_existing.is_file()
+        and marker_existing.read_text(encoding="utf-8").strip() == OVERLAY_MARKER
+    ):
+        print(f"[SKIP] {video_id}: Video already uses the current audio-sync version.")
         return
 
     story_output = OUTPUT_DIR / video_id
@@ -666,8 +703,8 @@ def process_story(json_path):
 
     images = get_scene_images(scenes, story_output)
     audio_duration = get_audio_duration(audio_path)
-    durations = get_scene_durations(scenes, timing_path, audio_duration)
     caption_data = prepare_captions(data, video_id, story_output)
+    durations = get_scene_durations(scenes, timing_path, audio_duration)
 
     print(f"\n[VIDEO] Processing: {title} ({width}x{height})")
     print(f"[CAPTIONS] Style: {caption_data.get('style_name')} | Font: {caption_data.get('font', {}).get('filename')}")
@@ -730,7 +767,18 @@ def main(filename=None):
             continue
         try:
             data = load_json(json_path)
-            if bool(data.get("video_generated")):
+            video_id = data.get("video_id", json_path.stem)
+
+            final_path = OUTPUT_DIR / video_id / "final_video.mp4"
+            marker_path = OUTPUT_DIR / video_id / ".caption_overlay_version"
+            is_current = (
+                bool(data.get("video_generated"))
+                and final_path.exists()
+                and final_path.stat().st_size > 0
+                and marker_path.is_file()
+                and marker_path.read_text(encoding="utf-8").strip() == OVERLAY_MARKER
+            )
+            if is_current:
                 continue
 
             if data.get("slides_generated") and data.get("voiceover_generated"):

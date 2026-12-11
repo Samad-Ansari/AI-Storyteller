@@ -1,0 +1,72 @@
+[
+  {
+    "text": "A",
+    "start": 0.1,
+    "end": 0.3038
+  },
+  {
+    "text": "is",
+    "start": 0.3174,
+    "end": 0.494
+  },
+  {
+    "text": "for",
+    "start": 0.5076,
+    "end": 0.7114
+  },
+  {
+    "text": "apple",
+    "start": 0.725,
+    "end": 1.187
+  },
+  {
+    "text": "Apple",
+    "start": 1.5853,
+    "end": 1.9657
+  },
+  {
+    "text": "begins",
+    "start": 1.9793,
+    "end": 2.4413
+  },
+  {
+    "text": "with",
+    "start": 2.4549,
+    "end": 2.5772
+  },
+  {
+    "text": "the",
+    "start": 2.5907,
+    "end": 2.6995
+  },
+  {
+    "text": "sound",
+    "start": 2.713,
+    "end": 3.0391
+  },
+  {
+    "text": "aaaa",
+    "start": 3.1071,
+    "end": 4.0717
+  },
+  {
+    "text": "Can",
+    "start": 4.4657,
+    "end": 4.6967
+  },
+  {
+    "text": "you",
+    "start": 4.7103,
+    "end": 4.8326
+  },
+  {
+    "text": "say",
+    "start": 4.8462,
+    "end": 5.05
+  },
+  {
+    "text": "apple",
+    "start": 5.0636,
+    "end": 5.5255
+  }
+]
