@@ -8,7 +8,7 @@
   "target_duration_minutes": 5,
   "educational_lesson": "Working together makes difficult things possible.",
   "voiceover_generated": true,
-  "slides_generated": false,
+  "slides_generated": true,
   "captions_generated": false,
   "video_generated": false,
   "uploaded": false,
@@ -52,7 +52,7 @@
   "scenes": [
     {
       "scene_id": 1,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Nora standing in a sunny jungle clearing beside a sparkling river. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "nora",
@@ -69,7 +69,7 @@
     },
     {
       "scene_id": 2,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Nora waving to animals across the river as sunlight sparkles on water. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "nora",
@@ -86,7 +86,7 @@
     },
     {
       "scene_id": 3,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "A heavy rainstorm swelling the river and washing away stepping stones. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "nora",
@@ -103,7 +103,7 @@
     },
     {
       "scene_id": 4,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Nora looking concerned as a little rabbit waits on the opposite bank. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "nora",
@@ -120,7 +120,7 @@
     },
     {
       "scene_id": 5,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Toto the monkey swinging down beside Nora with a thoughtful expression. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "nora",
@@ -143,7 +143,7 @@
     },
     {
       "scene_id": 6,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Nora and Toto looking at strong vines, fallen branches and broad leaves. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "nora",
@@ -160,7 +160,7 @@
     },
     {
       "scene_id": 7,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Nora asking a family of beavers for advice beside a small pond. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "nora",
@@ -177,7 +177,7 @@
     },
     {
       "scene_id": 8,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Colorful parrots carrying long vines through the jungle canopy. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "nora",
@@ -194,7 +194,7 @@
     },
     {
       "scene_id": 9,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Toto tying vines while Nora carefully places thick branches along the riverbank. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "nora",
@@ -217,7 +217,7 @@
     },
     {
       "scene_id": 10,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Nora listening to a wise old turtle explaining how to make the bridge stable. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "nora",
@@ -234,7 +234,7 @@
     },
     {
       "scene_id": 11,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "The jungle animals working together on a broad wooden bridge. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "nora",
@@ -251,7 +251,7 @@
     },
     {
       "scene_id": 12,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "A sudden gust of wind loosening a section of the unfinished bridge. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "nora",
@@ -268,7 +268,7 @@
     },
     {
       "scene_id": 13,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Nora encouraging the animals as they gather the fallen branches again. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "nora",
@@ -291,7 +291,7 @@
     },
     {
       "scene_id": 14,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "The bridge becoming sturdy as sunlight breaks through the clouds. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "nora",
@@ -308,7 +308,7 @@
     },
     {
       "scene_id": 15,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "The little rabbit cautiously crossing the bridge toward Nora. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "nora",
@@ -325,7 +325,7 @@
     },
     {
       "scene_id": 16,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Animals from both sides meeting in the middle of the bridge. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "nora",
@@ -342,7 +342,7 @@
     },
     {
       "scene_id": 17,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Nora and Toto looking at a rainbow appearing over the new bridge. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "nora",
@@ -365,7 +365,7 @@
     },
     {
       "scene_id": 18,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "The animals celebrating with a friendly jungle picnic beside the bridge. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "nora",
@@ -382,7 +382,7 @@
     },
     {
       "scene_id": 19,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Nora watching the bridge as friends cross safely in both directions. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "nora",
@@ -399,7 +399,7 @@
     },
     {
       "scene_id": 20,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Nora and Toto resting beneath a tree at sunset, rainbow fading gently. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "nora",

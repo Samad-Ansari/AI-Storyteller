@@ -1,0 +1,7 @@
+{
+  "character_id": "toto",
+  "character_name": "Toto",
+  "signature": "be2f5215c97ce76c95b886cddda25f1161f400c0c79be7ed30ec6b4946cd6007",
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "reference_image": "toto.jpg"
+}

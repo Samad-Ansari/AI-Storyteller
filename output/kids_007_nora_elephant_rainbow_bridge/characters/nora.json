@@ -1,0 +1,7 @@
+{
+  "character_id": "nora",
+  "character_name": "Nora",
+  "signature": "6fd87d82198e9346a70d168c9ad98d94b4f6eb10c8be79d4df2cc05d9e030f9a",
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "reference_image": "nora.jpg"
+}
