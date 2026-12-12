@@ -6,7 +6,7 @@
   "language": "en-US",
   "aspect_ratio": "16:9",
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "captions_generated": false,
   "video_generated": false,
   "uploaded": false,
@@ -34,7 +34,7 @@
   "scenes": [
     {
       "scene_id": 1,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Sunny wearing a tiny diver helmet beside a bright underwater reef, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -50,7 +50,7 @@
     },
     {
       "scene_id": 2,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "A bright orange clownfish swimming beside a sea anemone, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -66,7 +66,7 @@
     },
     {
       "scene_id": 3,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "A golden goldfish swimming in a clean home aquarium with plants, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -82,7 +82,7 @@
     },
     {
       "scene_id": 4,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "A tiny seahorse curled around a swaying sea grass stem, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -98,7 +98,7 @@
     },
     {
       "scene_id": 5,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "A blue tang fish swimming near coral, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -114,7 +114,7 @@
     },
     {
       "scene_id": 6,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "A round pufferfish floating near colorful reef rocks, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -130,7 +130,7 @@
     },
     {
       "scene_id": 7,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "A gentle-looking reef shark gliding through clear ocean water, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -146,7 +146,7 @@
     },
     {
       "scene_id": 8,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "A spotted stingray gliding over a sandy sea floor, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -162,7 +162,7 @@
     },
     {
       "scene_id": 9,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "A moray eel peeking from a rocky reef crevice, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -178,7 +178,7 @@
     },
     {
       "scene_id": 10,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "A shimmering school of small sardines moving together, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -194,7 +194,7 @@
     },
     {
       "scene_id": 11,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "A salmon swimming in a clear river, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -210,7 +210,7 @@
     },
     {
       "scene_id": 12,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "A mother and baby seahorse among sea grass, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -226,7 +226,7 @@
     },
     {
       "scene_id": 13,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "A colorful coral reef filled with different small fish, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -242,7 +242,7 @@
     },
     {
       "scene_id": 14,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "A close view of a fish swimming with its gill covers visible, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -258,7 +258,7 @@
     },
     {
       "scene_id": 15,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "A fish turning gently to show its fins and tail, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -274,7 +274,7 @@
     },
     {
       "scene_id": 16,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "A child watching fish from a clean beach without touching them, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -290,7 +290,7 @@
     },
     {
       "scene_id": 17,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Sunny looking at a thriving coral reef with many fish swimming freely, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
@@ -306,7 +306,7 @@
     },
     {
       "scene_id": 18,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Sunny waving beside a clean blue ocean with fish in the distance, colorful cinematic 3D children's storybook animation, consistent character designs, expressive friendly faces, no text, no watermark, 16:9 horizontal composition",
       "characters": [
         "narrator_guide"
