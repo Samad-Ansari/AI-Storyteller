@@ -8,7 +8,7 @@
   "target_duration_minutes": 5,
   "educational_lesson": "Good things often need time, care and patience.",
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "captions_generated": false,
   "video_generated": false,
   "uploaded": false,
@@ -52,7 +52,7 @@
   "scenes": [
     {
       "scene_id": 1,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Milo watering tiny plants outside a cozy garden shed at dusk. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "milo",
@@ -69,7 +69,7 @@
     },
     {
       "scene_id": 2,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Milo noticing a faint silver glow beyond the tall grass. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "milo",
@@ -86,7 +86,7 @@
     },
     {
       "scene_id": 3,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Milo following glowing stepping stones toward a hidden garden gate. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "milo",
@@ -103,7 +103,7 @@
     },
     {
       "scene_id": 4,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Luma the moth floating above a garden filled with silver leaves. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "milo",
@@ -120,7 +120,7 @@
     },
     {
       "scene_id": 5,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Luma showing Milo a single unopened moonflower in a round patch of soil. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "milo",
@@ -143,7 +143,7 @@
     },
     {
       "scene_id": 6,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Milo eagerly offering to help the moonflower bloom. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "milo",
@@ -160,7 +160,7 @@
     },
     {
       "scene_id": 7,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "The moonflower drooping slightly as Milo realizes he watered too much. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "milo",
@@ -177,7 +177,7 @@
     },
     {
       "scene_id": 8,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Milo carefully loosening the soil around the moonflower with a tiny garden tool. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "milo",
@@ -194,7 +194,7 @@
     },
     {
       "scene_id": 9,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Milo sitting beside the flower under a starry sky, looking thoughtful. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "milo",
@@ -217,7 +217,7 @@
     },
     {
       "scene_id": 10,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "A curious rabbit trying to nibble a leaf while Milo gently protects the garden. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "milo",
@@ -234,7 +234,7 @@
     },
     {
       "scene_id": 11,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Luma and Milo placing a small protective fence around the flower patch. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "milo",
@@ -251,7 +251,7 @@
     },
     {
       "scene_id": 12,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Milo noticing a tiny green shoot appearing beside the moonflower. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "milo",
@@ -268,7 +268,7 @@
     },
     {
       "scene_id": 13,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Milo resisting the urge to pull the flower open, watching patiently. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "milo",
@@ -291,7 +291,7 @@
     },
     {
       "scene_id": 14,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "A gentle rain falling over the moon garden as Milo shelters beneath a leaf. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "milo",
@@ -308,7 +308,7 @@
     },
     {
       "scene_id": 15,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "The moonflower beginning to glow faintly at the center of its closed petals. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "milo",
@@ -325,7 +325,7 @@
     },
     {
       "scene_id": 16,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Milo and Luma watching the moonflower slowly opening beneath the full moon. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "milo",
@@ -342,7 +342,7 @@
     },
     {
       "scene_id": 17,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "The open moonflower illuminating nearby plants and smiling garden creatures. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "milo",
@@ -365,7 +365,7 @@
     },
     {
       "scene_id": 18,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Milo smiling proudly beside the blooming moonflower. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "milo",
@@ -382,7 +382,7 @@
     },
     {
       "scene_id": 19,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Luma giving Milo a small moon-shaped seed to plant in his own garden. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "milo",
@@ -399,7 +399,7 @@
     },
     {
       "scene_id": 20,
-      "image_generated": false,
+      "image_generated": true,
       "image_prompt": "Milo planting the seed near his shed as dawn begins to brighten the meadow. Colorful cinematic 3D children's storybook animation, premium polished family-friendly illustration, consistent character designs, expressive friendly faces, soft cinematic lighting, rich but gentle colors, clear composition, no text, no watermark, 16:9 horizontal composition.",
       "characters": [
         "milo",

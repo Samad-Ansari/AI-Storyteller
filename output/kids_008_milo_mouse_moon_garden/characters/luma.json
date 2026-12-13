@@ -1,0 +1,7 @@
+{
+  "character_id": "luma",
+  "character_name": "Luma",
+  "signature": "b6a10e29280e0e369e2176f66a7fc721316d3baed6b47744205eecf19b79ec77",
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "reference_image": "luma.jpg"
+}

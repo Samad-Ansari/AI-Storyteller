@@ -1,0 +1,7 @@
+{
+  "character_id": "milo",
+  "character_name": "Milo",
+  "signature": "46300475ba32abf5626cf21ff579c04fb4570402bf834b3b61f6620b109a7f27",
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "reference_image": "milo.jpg"
+}
