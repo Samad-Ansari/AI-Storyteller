@@ -219,10 +219,37 @@ def add_dialogue_word_timings(
         )
 
 
-async def run(args: argparse.Namespace) -> None:
-    json_path = Path(args.input)
-    if not json_path.is_absolute():
-        json_path = BASE_DIR / json_path
+def discover_pending_stories() -> list[Path]:
+    """Find story JSON files whose images are ready but voiceover is pending."""
+    candidates = sorted(DATA_DIR.rglob("*.json"))
+    pending: list[Path] = []
+
+    for json_path in candidates:
+        # Ignore generated metadata/timing files and malformed/non-story JSON.
+        try:
+            with json_path.open("r", encoding="utf-8") as file:
+                story = json.load(file)
+        except (OSError, json.JSONDecodeError) as error:
+            print(f"[SKIP] {json_path.relative_to(BASE_DIR)}: cannot read JSON ({error})")
+            continue
+
+        if not isinstance(story, dict):
+            continue
+        if not all(field in story for field in ("video_id", "voice_profiles", "scenes")):
+            continue
+
+        if story.get("image_generated") is not True:
+            continue
+        if story.get("voiceover_generated") is True:
+            continue
+
+        pending.append(json_path)
+
+    return pending
+
+
+async def run_story(json_path: Path, args: argparse.Namespace) -> bool:
+    json_path = json_path.resolve() if json_path.is_absolute() else (BASE_DIR / json_path).resolve()
 
     if not json_path.is_file():
         raise FileNotFoundError(f"Story JSON not found: {json_path}")
@@ -400,16 +427,52 @@ async def run(args: argparse.Namespace) -> None:
     print("JSON flags updated: voiceover_generated = true, timing_generated = true")
     print("Word timings: captured from Edge TTS WordBoundary events (not estimated).")
     print("=" * 50)
+    return True
+
+
+async def run(args: argparse.Namespace) -> None:
+    if args.auto:
+        if not DATA_DIR.is_dir():
+            raise FileNotFoundError(f"Story data directory not found: {DATA_DIR}")
+
+        pending = discover_pending_stories()
+        if not pending:
+            print("[INFO] No stories are ready for voiceover generation.")
+            return
+
+        selected = pending[:args.max_stories]
+        print(f"Found {len(pending)} pending story/stories; processing {len(selected)}.")
+
+        for index, json_path in enumerate(selected, start=1):
+            print(f"\n[{index}/{len(selected)}] Processing: {json_path.relative_to(BASE_DIR)}")
+            await run_story(json_path, args)
+        return
+
+    if not args.input:
+        raise ValueError("Provide --input STORY.json or use --auto.")
+
+    await run_story(Path(args.input), args)
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Generate story voiceover audio and accurate Edge TTS word-boundary timings."
+        description="Generate story voiceovers and accurate Edge TTS word-boundary timings."
+    )
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument(
+        "--input",
+        help="Process one specific story JSON file.",
+    )
+    mode.add_argument(
+        "--auto",
+        action="store_true",
+        help="Automatically process stories with images generated and voiceover pending.",
     )
     parser.add_argument(
-        "--input",
-        default="data/kids_001_leo_magical_star.json",
-        help="Story JSON file.",
+        "--max-stories",
+        type=int,
+        default=1,
+        help="Maximum number of pending stories to process in automatic mode (default: 1).",
     )
     parser.add_argument("--dialogue-pause-ms", type=int, default=350)
     parser.add_argument("--scene-pause-ms", type=int, default=650)
@@ -422,9 +485,16 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--realign",
         action="store_true",
-        help="Rebuild the full voiceover and word timings from cached dialogue audio; missing boundary sidecars are regenerated.",
+        help="Rebuild the full voiceover and word timings from cached dialogue audio.",
     )
-    return parser.parse_args()
+    args = parser.parse_args()
+
+    if args.max_stories < 1:
+        parser.error("--max-stories must be at least 1")
+    if not args.auto and args.max_stories != 1:
+        parser.error("--max-stories can only be used with --auto")
+
+    return args
 
 
 if __name__ == "__main__":
