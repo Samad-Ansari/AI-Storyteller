@@ -1,0 +1,7 @@
+{
+  "character_id": "benny",
+  "character_name": "Benny",
+  "signature": "ae7fceea2a7e302556260f249cb7f53b68d5072fd7784fa2a83e786dfd6e9176",
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "reference_image": "benny.jpg"
+}

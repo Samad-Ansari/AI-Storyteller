@@ -1,0 +1,7 @@
+{
+  "character_id": "hazel",
+  "character_name": "Hazel",
+  "signature": "15e12cfeffa941504c5548fb288aaff8eb3d0c4ee81815ab2bdeb3d3a774d44e",
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "reference_image": "hazel.jpg"
+}
